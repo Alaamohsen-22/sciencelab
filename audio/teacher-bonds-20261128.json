@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "lesson": "bonds",
+  "source": {
+    "file": "assets/audio/teacher/bonds-20261128/source.m4a",
+    "original_name": "AUD-20261128-WA0000.m4a",
+    "sha256": "c6df46492e9f46032c49bc9848a079e37ce96103a18bf6b104780b4e1d89af40",
+    "duration": 99.72
+  },
+  "processing": "Local faster-whisper small / CPU int8 Arabic transcription, reviewed with silence boundaries; local ffmpeg cuts, no speech generation or external transcription.",
+  "excluded": [
+    {
+      "start": 0,
+      "end": 3.44,
+      "text": "الدرس الأول، الروابط الكيميائية",
+      "reason": "عنوان تنظيمي؛ محفوظ في الأصل وغير مربوط بالتشغيل التعليمي"
+    }
+  ],
+  "unmatched": [],
+  "clips": [
+    {
+      "id": "bond-intro-welcome",
+      "lesson": "bonds",
+      "page": 0,
+      "gate": "page",
+      "title": "الترحيب وطريقة التعلم",
+      "start": 3.44,
+      "end": 27.435,
+      "duration": 24.048,
+      "text": "أهلًا بك في درس الروابط الكيميائية. انظر إلى المواد من حولك. كيف ترتبط الذرات مع بعضها لتكوّن هذه المواد؟ في هذه الرحلة سنتعرف إلى الروابط الكيميائية، ونشاهد انتقال الإلكترونات ومشاركتها، ثم نمثّل تكوّن الروابط بأنفسنا. ابدأ بالمفهوم، ثم شاهد المثال عندما ترغب، وبعد ذلك يأتي دورك في التطبيق.",
+      "file": "assets/audio/teacher/bonds-20261128/bond-intro-welcome.mp3",
+      "sha256": "32b6b7a8283a9976c02cf7de8f5adcf9e69d66f1f9ef98247aa14836d28d35cf"
+    },
+    {
+      "id": "bond-intro-goals",
+      "lesson": "bonds",
+      "page": 0,
+      "gate": "page",
+      "title": "الأهداف التعليمية الستة",
+      "start": 27.435,
+      "end": 51.897,
+      "duration": 24.528,
+      "text": "في نهاية هذه الرحلة يتوقع منك أن تستطيع توضيح مفهوم الرابطة الكيميائية، وتفسير تكوّن الرابطة الأيونية، وتمثيل انتقال الإلكترونات وتكوّن الأيونات. وستتعلم أيضًا تفسير تكوّن الرابطة التساهمية، وتمثيل مشاركة الإلكترونات في جزيئات بسيطة، والتمييز بين الرابطتين الأيونية والتساهمية.",
+      "file": "assets/audio/teacher/bonds-20261128/bond-intro-goals.mp3",
+      "sha256": "1f90f9a62f7d03ee0ec732d9663a96813f73176b7cfc6483bb27a910550debb3"
+    },
+    {
+      "id": "bond-intro-concept",
+      "lesson": "bonds",
+      "page": 0,
+      "gate": "page",
+      "title": "مفهوم الرابطة الكيميائية",
+      "start": 51.897,
+      "end": 70.908,
+      "duration": 19.08,
+      "text": "الرابطة الكيميائية قوة تربط الذرات أو الأيونات في المواد. سنتعرف في هذا الدرس إلى نوعين من الروابط: الرابطة الأيونية والرابطة التساهمية. راقب في كل مثال ما يحدث لإلكترونات التكافؤ، فهي الإلكترونات الموجودة في مستوى الطاقة الأخير للذرة.",
+      "file": "assets/audio/teacher/bonds-20261128/bond-intro-concept.mp3",
+      "sha256": "15fa8505e6faa0d036934c76c94ad1a4de7d5a31236b835b66c779199dff53f7"
+    },
+    {
+      "id": "bond-check-intro-question",
+      "lesson": "bonds",
+      "page": 0,
+      "gate": "question:bond-intro-check",
+      "title": "سؤال البداية وخياراته دون التصحيح",
+      "start": 70.908,
+      "end": 88.603,
+      "duration": 17.76,
+      "text": "ما الذي سنفسره باستخدام الروابط الكيميائية؟ الخيار الأول: كيف ترتبط الذرات أو الأيونات لتكوين المواد؟ الخيار الثاني: كيف تختفي الذرات؟ الخيار الثالث: كيف تتغير أسماء العناصر؟ فكّر ثم اختر إجابتك.",
+      "file": "assets/audio/teacher/bonds-20261128/bond-check-intro-question.mp3",
+      "sha256": "c546896ea06ff7a66f9bb4dcc208d0e426695bbc2592e0bef07c26e2b25f602a"
+    },
+    {
+      "id": "bond-check-intro-feedback",
+      "lesson": "bonds",
+      "page": 0,
+      "gate": "graded:bond-intro-check",
+      "title": "تفسير سؤال البداية بعد التصحيح فقط",
+      "start": 88.603,
+      "end": 99.72,
+      "duration": 11.184,
+      "text": "الرابطة الكيميائية تفسر ارتباط الذرات أو الأيونات في المواد. الذرات لا تختفي، ولا يتغير اسم العنصر لمجرد تكوّن الرابطة.",
+      "file": "assets/audio/teacher/bonds-20261128/bond-check-intro-feedback.mp3",
+      "sha256": "7de589ad6f47d2bf76bee7bde91aad58cd1aa73ee38b4f423f24b0d2d0da0517"
+    }
+  ],
+  "page_playlist": {
+    "id": "bonds-page-0",
+    "clips": [
+      "bond-intro-welcome",
+      "bond-intro-goals",
+      "bond-intro-concept"
+    ],
+    "gate": "page",
+    "control": ".lab-guide [data-guide-listen]"
+  },
+  "question_control": "#bond-intro-check .question-listen",
+  "feedback_control": "#bond-intro-check [data-recorded-feedback]"
+}
