@@ -52,3 +52,17 @@
 | شهادة الإنجاز | certificate.mp3 |
 
 تستخدم هذه الشرائح أيقونة الشرح الموحّدة نفسها، دون تشغيل تلقائي أو واجهة رفع ملفات للطالب. الملفات مطابقة لمرفقات المعلمة دون تعديل. توجد التعزيزات الستة الحقيقية في rewards، وتفاصيل ربطها واختيارها في rewards/README.md. لا تتأثر التسجيلات السابقة أو تسجيل الترحيب بهذه الإضافة.
+
+## مقاطع صوت Aoede (اختيار المعلمة)
+
+المقاطع الـ87 في `assets/audio/teacher/aoede-20261201/` **مولّدة بصوت اصطناعي اسمه Aoede، وليست تسجيلات المعلمة الحقيقية**. اختارت المعلمة هذا الصوت بنفسها بدل رفع تسجيلاتها الأصلية لهذه المقاطع. يبقى الترحيب والمقاطع الأخرى المنشورة سابقًا بصوت المعلمة الحقيقي دون تغيير.
+
+كل معرّف هو ملف MP3 مستقل باسم المعرّف نفسه، ومربوط في `core/narration-assets.js` (الحقل `voice: "Aoede"`). التشغيل بالضغط، والضغط مرة ثانية يوقف مؤقتًا ثم يستكمل، وتشغيل مقطع جديد يوقف السابق، والانتقال أو إعادة النشاط يوقفان الصوت. الاستماع لا يمنح نقاطًا ولا نجومًا.
+
+| الدرس | المعرّفات |
+| --- | --- |
+| الروابط (MgCl₂، H₂، HCl، O₂) | `bond-result-mgcl2`، `bond-practice-mgcl2`، `bond-check-mgcl2-*`، `bond-extra-ionic-*`، `bonds-page-3`، `bond-stage-h2-0..3`، `bond-result-h2`، `bond-practice-h2`، `bond-check-h2-*`، `bond-intro-hcl`، `bond-stage-hcl-0..3`، `bond-practice-hcl`، `bond-result-hcl`، `bonds-page-4`، `bond-stage-o2-0..4` |
+| التفاعل الكيميائي | `reaction-guide-flash`، `reaction-observation-flash-question`، `reaction-result-flash`، `reaction-map-concept/balance/evidence`، `reaction-post-0..6-question/feedback` |
+| المركبات | `compound-intro`، `compound-acid/base/salt/oxide`، `compound-map`، `compound-pre1..4-*`، `compound-post1..10-*`، `compound-post14-feedback`، `compound-post15..16-*` |
+
+أضيفت قائمة مراحل (`bond-stage-list`) لبطاقة HCl حتى يكون لكل مرحلة مكان لزر الاستماع، بالشكل نفسه المستخدم في بقية الأمثلة.
