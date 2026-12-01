@@ -1,0 +1,1051 @@
+{
+  "sources": [
+    {
+      "id": "f3848ae680",
+      "file": "assets/audio/teacher/reaction-20261201/source-f3848ae680.mpeg",
+      "name": "WhatsApp Audio 2026-11-30 at 11.30.42 PM.mpeg",
+      "sha256": "f3848ae680d3f8ea92593d4c6094c960e5ef13a3075439d9ede3b92a2c9d2a8e",
+      "offset": 0,
+      "duration": 84.528
+    },
+    {
+      "id": "baf31e27cc",
+      "file": "assets/audio/teacher/reaction-20261201/source-baf31e27cc.mpeg",
+      "name": "WhatsApp Audio 2026-11-30 at 11.30.43 PM (2).mpeg",
+      "sha256": "baf31e27cca60299a8b717924da2f7023be289f3d814e0552f0dee0242ed67dc",
+      "offset": 84.48,
+      "duration": 90.264
+    },
+    {
+      "id": "f8a40dab8c",
+      "file": "assets/audio/teacher/reaction-20261201/source-f8a40dab8c.mpeg",
+      "name": "WhatsApp Audio 2026-11-30 at 11.30.43 PM.mpeg",
+      "sha256": "f8a40dab8ce3050de9d7cc15cf3fc72667b7d38dc03de95e93db420dd9c7dc54",
+      "offset": 174.68,
+      "duration": 99.984
+    },
+    {
+      "id": "2ce2061410",
+      "file": "assets/audio/teacher/reaction-20261201/source-2ce2061410.mpeg",
+      "name": "WhatsApp Audio 2026-11-30 at 11.31.35 PM (2).mpeg",
+      "sha256": "2ce2061410f619337a9e20d4ca79d77373c788cf67ce4747f28307c62ed1ae0d",
+      "offset": 274.6,
+      "duration": 85.896
+    },
+    {
+      "id": "05c3befe4b",
+      "file": "assets/audio/teacher/reaction-20261201/source-05c3befe4b.mpeg",
+      "name": "WhatsApp Audio 2026-11-30 at 11.31.36 PM.mpeg",
+      "sha256": "05c3befe4be5e31e0bdf2eda9aab5baedcb713e115ab4be7026c2a371e404f34",
+      "offset": 360.44000000000005,
+      "duration": 125.808
+    },
+    {
+      "id": "44bd06d4cd",
+      "file": "assets/audio/teacher/reaction-20261201/source-44bd06d4cd.mpeg",
+      "name": "WhatsApp Audio 2026-11-30 at 11.32.31 PM (2).mpeg",
+      "sha256": "44bd06d4cd8831b8f28fb7c57478065ab84553d006899904a456420d8ae8905e",
+      "offset": 486.20000000000005,
+      "duration": 94.896
+    },
+    {
+      "id": "bc91316224",
+      "file": "assets/audio/teacher/reaction-20261201/source-bc91316224.mpeg",
+      "name": "WhatsApp Audio 2026-11-30 at 11.32.31 PM.mpeg",
+      "sha256": "bc91316224da57c57c28506967afd9dd35ad3a9078933e9a5c7260c0d88ede64",
+      "offset": 581.0400000000001,
+      "duration": 128.208
+    }
+  ],
+  "clips": [
+    {
+      "id": "reaction-pre-0-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-pre-0-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 0,
+      "selector": "#pretest .quiz-item:nth-child(1)",
+      "gate": "visible",
+      "text": "أي من ما يأتي يعد تغييرا كيميائيا الخيار الأول انصهار الجليد الخيار الثاني صدأ الحديد الخيار الثالث تقطيع الورق",
+      "start": 1.95,
+      "end": 14.84,
+      "duration": 12.89,
+      "match_score": 1.0,
+      "sha256": "255d1963399b7a164f9f3853da11c4394df934a140dc3cb652bf54ec338b5616",
+      "source_ranges": [
+        {
+          "source": "f3848ae680",
+          "start": 1.95,
+          "end": 14.84
+        }
+      ]
+    },
+    {
+      "id": "reaction-pre-0-feedback",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-pre-0-feedback.mp3",
+      "lesson": "reaction",
+      "kind": "feedback",
+      "page": 0,
+      "selector": "#pretest .quiz-item:nth-child(1)",
+      "gate": "graded",
+      "text": "صدأ الحديد تغيير كيميائي تتكون فيه مادة جديدة بينما انصهار الجليد وتقطيع الورق لا ينتجان مادة جديدة في هذه المثالين",
+      "start": 17.41,
+      "end": 28.5,
+      "duration": 11.09,
+      "match_score": 1.0,
+      "sha256": "d6ab9cbf1995c6cb0efc8eaa7915c87e4e2bdab790f7d864c6eec1ceffd16ae4",
+      "source_ranges": [
+        {
+          "source": "f3848ae680",
+          "start": 17.41,
+          "end": 28.5
+        }
+      ]
+    },
+    {
+      "id": "reaction-pre-1-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-pre-1-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 0,
+      "selector": "#pretest .quiz-item:nth-child(2)",
+      "gate": "visible",
+      "text": "ماذا نسمي المواد الموجود قبل حدوث التفاعل الكيميائي الخيار الأول المواد الناتجة الخيار الثاني المواد المتفاعل الخيار الثالث المواد مترسبة",
+      "start": 30.74,
+      "end": 45.45,
+      "duration": 14.710000000000004,
+      "match_score": 1.0,
+      "sha256": "fa8a2a004a41c5005f6d3b554d76e1329c024ff7b35849172e5f15682c3bf706",
+      "source_ranges": [
+        {
+          "source": "f3848ae680",
+          "start": 30.74,
+          "end": 45.45
+        }
+      ]
+    },
+    {
+      "id": "reaction-pre-1-feedback",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-pre-1-feedback.mp3",
+      "lesson": "reaction",
+      "kind": "feedback",
+      "page": 0,
+      "selector": "#pretest .quiz-item:nth-child(2)",
+      "gate": "graded",
+      "text": "المواد التي تبدأ التفاعل تسمى المواد المتفاعل أما المواد التي تتكون بعده فتسمى المواد الناتجة",
+      "start": 48.05,
+      "end": 57.45,
+      "duration": 9.400000000000006,
+      "match_score": 1.0,
+      "sha256": "5b91f837297eab62c9024534c8f3926dc7a9d3ef3c064829f9e58668e273a9d4",
+      "source_ranges": [
+        {
+          "source": "f3848ae680",
+          "start": 48.05,
+          "end": 57.45
+        }
+      ]
+    },
+    {
+      "id": "reaction-pre-2-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-pre-2-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 0,
+      "selector": "#pretest .quiz-item:nth-child(3)",
+      "gate": "visible",
+      "text": "ماذا قد يدل ظهور فقاعات غازية عند تفاعل مدتين؟ الخيار الأول، حدوث تفاعل كيميائي، الخيار الثاني، غليان الماء دائمًا، الخيار الثالث، عدم حدوث أي تغير",
+      "start": 60.05,
+      "end": 75.3,
+      "duration": 15.25,
+      "match_score": 1.0,
+      "sha256": "d29099922383f0ee57b33f575c26a4e564bc083a476a2445dbe24b262c1535fb",
+      "source_ranges": [
+        {
+          "source": "f3848ae680",
+          "start": 60.05,
+          "end": 75.3
+        }
+      ]
+    },
+    {
+      "id": "reaction-pre-2-feedback",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-pre-2-feedback.mp3",
+      "lesson": "reaction",
+      "kind": "feedback",
+      "page": 0,
+      "selector": "#pretest .quiz-item:nth-child(3)",
+      "gate": "graded",
+      "text": "قد يدل تصاعد الغاز في سياق تفاعل المادتين على حدوث تفاعل كيميائي لكن الفقاعات وحدها ليس الدليل قاطعاً في كل حالة فقد تظهر أيضاً عند الغليان لذلك نربط الملاحظة بظروفها وبقية الأدلة",
+      "start": 78.16000000000001,
+      "end": 94.95,
+      "duration": 16.789999999999992,
+      "match_score": 1.0,
+      "sha256": "2c7c8b0d4d50ed9014114046e041d48f8b798b3e3a005a608290acb7032a45dc",
+      "source_ranges": [
+        {
+          "source": "f3848ae680",
+          "start": 78.16,
+          "end": 84.48
+        },
+        {
+          "source": "baf31e27cc",
+          "start": 0.0,
+          "end": 10.47
+        }
+      ]
+    },
+    {
+      "id": "reaction-pre-3-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-pre-3-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 0,
+      "selector": "#pretest .quiz-item:nth-child(4)",
+      "gate": "visible",
+      "text": "لماذا نوازن المعادلة الكيميائية الخيار الأول لجعل أسماء المواد متشابها الخيار الثاني لزيادة عدد المواد الناتجة الخيار الثالث لتحقيق تساوي عدد ذرات كل عنصر في طرفي المعادلة",
+      "start": 96.89000000000001,
+      "end": 113.55,
+      "duration": 16.659999999999982,
+      "match_score": 1.0,
+      "sha256": "9f7200a6e447f30908ef6dea0731bc46a85fc910e9a512c92d3934584669658b",
+      "source_ranges": [
+        {
+          "source": "baf31e27cc",
+          "start": 12.41,
+          "end": 29.07
+        }
+      ]
+    },
+    {
+      "id": "reaction-pre-3-feedback",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-pre-3-feedback.mp3",
+      "lesson": "reaction",
+      "kind": "feedback",
+      "page": 0,
+      "selector": "#pretest .quiz-item:nth-child(4)",
+      "gate": "graded",
+      "text": "تحقق الموازنة تساوي عدد ذرات كل عنصر في طرفي المعادلة دون تغيير صيغ المواد",
+      "start": 115.52000000000001,
+      "end": 122.65,
+      "duration": 7.1299999999999955,
+      "match_score": 1.0,
+      "sha256": "d037c72be9d65a3431873ad880e0bddce6e4cfaeea1790b017c30509d2ea3425",
+      "source_ranges": [
+        {
+          "source": "baf31e27cc",
+          "start": 31.04,
+          "end": 38.17
+        }
+      ]
+    },
+    {
+      "id": "reaction-guide-rust",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-guide-rust.mp3",
+      "lesson": "reaction",
+      "kind": "procedure",
+      "page": 2,
+      "selector": ".rust-workbench",
+      "gate": "visible",
+      "text": "إبدأ بالمسمار اللامع في المحاكاة إضغط لإضافة الماء ثم عرض المسمار للهواء وبعد ذلك تابع مرور الزمن المسرع راقب سطح المسمار وقار مظهره في البداية بمظهره في النهاية المحاكاة تسرع الزمن للتوضيح فالصدأ يحتاج إلى وقت بوجود الأكسيجين والرطوبة",
+      "start": 124.52000000000001,
+      "end": 145.5,
+      "duration": 20.97999999999999,
+      "match_score": 1.0,
+      "sha256": "9d5ea8268c99262da9acfe87bd8eb95309686c7cfcb8357e9002692ab74fc727",
+      "source_ranges": [
+        {
+          "source": "baf31e27cc",
+          "start": 40.04,
+          "end": 61.02
+        }
+      ]
+    },
+    {
+      "id": "runtime-rust-question",
+      "file": "assets/audio/teacher/reaction-20261201/runtime-rust-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 2,
+      "selector": "#rust-question",
+      "gate": "visible",
+      "text": "هل تغير شكل الحديد فقط أم تكونت مادة جديدة الخيار الأول تغير شكل الحديد فقط الخيار الثاني تكونت مادة جديدة",
+      "start": 146.79000000000002,
+      "end": 157.8,
+      "duration": 11.009999999999991,
+      "match_score": 1.0,
+      "sha256": "0fbb64ea266e92435b70125aaaf95edb5a9fe983822cd2c90d1f017ff420a356",
+      "source_ranges": [
+        {
+          "source": "baf31e27cc",
+          "start": 62.31,
+          "end": 73.32
+        }
+      ]
+    },
+    {
+      "id": "runtime-rust-feedback",
+      "file": "assets/audio/teacher/reaction-20261201/runtime-rust-feedback.mp3",
+      "lesson": "reaction",
+      "kind": "feedback",
+      "page": 2,
+      "selector": "#rust-question",
+      "gate": "graded",
+      "text": "تكونت مادة جديدة هي الصدأ وتختلف عن الحديد اللامع ينتج الصدأ عن تفاعل الحديد مع الأكسيجين بوجود الرطوبة ولذلك يعد ما حدث تغييراً كيميائياً.",
+      "start": 159.71,
+      "end": 172.48,
+      "duration": 12.769999999999982,
+      "match_score": 1.0,
+      "sha256": "b9238aba10b8a2cb99f9aa09c2a85a36aef2a9f0585ac50560522dafb26d8129",
+      "source_ranges": [
+        {
+          "source": "baf31e27cc",
+          "start": 75.23,
+          "end": 88.0
+        }
+      ]
+    },
+    {
+      "id": "reaction-guide-atom-inference",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-guide-atom-inference.mp3",
+      "lesson": "reaction",
+      "kind": "procedure",
+      "page": 2,
+      "selector": "#atom-discovery",
+      "gate": "visible",
+      "text": "تتبع الذرات نفسها أثناء الحركة الألوان والرموز تساعدك على تمييز كل عنصر لاحظ الروابط قبل التفاعل ثم راقب كيف تتغير عند تكون المواد الناتجة قارن عدد الذرات كل عنصر قبل التفاعل وبعده",
+      "start": 174.61,
+      "end": 192.9,
+      "duration": 18.289999999999992,
+      "match_score": 1.0,
+      "sha256": "edc6997da87e5627286709b3d1bf40ca087927742c77893eda8ce5cd0671c5f3",
+      "source_ranges": [
+        {
+          "source": "baf31e27cc",
+          "start": 90.13,
+          "end": 90.2
+        },
+        {
+          "source": "f8a40dab8c",
+          "start": 0.0,
+          "end": 18.22
+        }
+      ]
+    },
+    {
+      "id": "runtime-atom-inference-question",
+      "file": "assets/audio/teacher/reaction-20261201/runtime-atom-inference-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 2,
+      "selector": "#atoms-question",
+      "gate": "visible",
+      "text": "ماذا حدث للذرات عند تكون المادة الجديدة الخيار الأول الذرات محفوظة وتغيرت الروابط بينها الخيار الثاني اختفت الذرات",
+      "start": 194.33,
+      "end": 206.5,
+      "duration": 12.169999999999987,
+      "match_score": 1.0,
+      "sha256": "5a457759e983242732c974352351f646b882f593d6141b22040eef62966b534f",
+      "source_ranges": [
+        {
+          "source": "f8a40dab8c",
+          "start": 19.65,
+          "end": 31.82
+        }
+      ]
+    },
+    {
+      "id": "runtime-atom-inference-feedback",
+      "file": "assets/audio/teacher/reaction-20261201/runtime-atom-inference-feedback.mp3",
+      "lesson": "reaction",
+      "kind": "feedback",
+      "page": 2,
+      "selector": "#atoms-question",
+      "gate": "graded",
+      "text": "لم تختف الذرات أعيد ترتيبها وتغيرت الروابط بينها فتكونت مواد جديدة في التفاعل الكيميائي تبقى ذرات العناصر محفوظة",
+      "start": 209.10000000000002,
+      "end": 220.25,
+      "duration": 11.149999999999977,
+      "match_score": 1.0,
+      "sha256": "1b9261a586a251313625c3a7497d50a217053d3b43fe23bbdaa44aecbb4a6180",
+      "source_ranges": [
+        {
+          "source": "f8a40dab8c",
+          "start": 34.42,
+          "end": 45.57
+        }
+      ]
+    },
+    {
+      "id": "reaction-guide-balance-inference",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-guide-balance-inference.mp3",
+      "lesson": "reaction",
+      "kind": "procedure",
+      "page": 4,
+      "selector": "#content .card:has(#water)",
+      "gate": "visible",
+      "text": "تأمل طرفي المعادلة ثم عدة ذرات الهيدروجين والاكسجين في كل طرف غير المعامل أمام صيغة الماء وقار عدد الذرات من جديد غير المعاملات أمام الصيغ ولا تغير الأرقام الموجودة داخل الصيغة الكيميائية",
+      "start": 222.47000000000003,
+      "end": 239.7,
+      "duration": 17.22999999999996,
+      "match_score": 1.0,
+      "sha256": "dd9a545f417415e52af15bf204a77ff5d802d2045c43c2f633356cc6220bd085",
+      "source_ranges": [
+        {
+          "source": "f8a40dab8c",
+          "start": 47.79,
+          "end": 65.02
+        }
+      ]
+    },
+    {
+      "id": "runtime-balance-inference-question",
+      "file": "assets/audio/teacher/reaction-20261201/runtime-balance-inference-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 4,
+      "selector": "[data-extra-question=\"balance-inference\"]",
+      "gate": "visible",
+      "text": "لماذا استقر الميزان عند معامل الماء إثنان الخيار الأول لتساوي عدد ذرات كل عنصر في الطرفين الخيار الثاني لأن الذرات اختفت الخيار الثالث لأن الماء عنصر",
+      "start": 241.38,
+      "end": 256.35,
+      "duration": 14.970000000000027,
+      "match_score": 1.0,
+      "sha256": "d5bc0861b7c91a58c09556370f0afb78d3e24f25264714efe0e0b2458e36af81",
+      "source_ranges": [
+        {
+          "source": "f8a40dab8c",
+          "start": 66.7,
+          "end": 81.67
+        }
+      ]
+    },
+    {
+      "id": "runtime-balance-inference-feedback",
+      "file": "assets/audio/teacher/reaction-20261201/runtime-balance-inference-feedback.mp3",
+      "lesson": "reaction",
+      "kind": "feedback",
+      "page": 4,
+      "selector": "[data-extra-question=\"balance-inference\"]",
+      "gate": "graded",
+      "text": "عند الموازنة تتساوى أعداد ذرات الهيدروجين والاكسيجين في طرفي المعادلة يتفاعل جزيئان من الهيدروجين مع جزيء اكسيجين فيتكوّن جزيئان من الماء الذرات محفوظة ولم تتغير هوية الماء",
+      "start": 258.73,
+      "end": 274.34,
+      "duration": 15.609999999999957,
+      "match_score": 1.0,
+      "sha256": "79f7f9e228dc4d1672df8a6dee6af9c05f2f78a33e149e6058869d7998199255",
+      "source_ranges": [
+        {
+          "source": "f8a40dab8c",
+          "start": 84.05,
+          "end": 99.66
+        }
+      ]
+    },
+    {
+      "id": "reaction-guide-equation-inference",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-guide-equation-inference.mp3",
+      "lesson": "reaction",
+      "kind": "procedure",
+      "page": 5,
+      "selector": "#content .card:has(#balance)",
+      "gate": "visible",
+      "text": "إقرأ المعادلة ثم عدة ذرات الكالسيوم والإكسوجين في الطرفين عدّل المعامل أمام الكالسيوم والمعامل أمام أكسيد الكالسيوم أعد العدة بعد كل تعديل وحافظ على صيغة أكسيد الكالسيوم كما هي",
+      "start": 277.15000000000003,
+      "end": 292.1,
+      "duration": 14.949999999999989,
+      "match_score": 1.0,
+      "sha256": "8b2a1b1d4269fd04dcc1f2f2471b1e06aa531a814d7532f65ee74a4177ccf5aa",
+      "source_ranges": [
+        {
+          "source": "2ce2061410",
+          "start": 2.55,
+          "end": 17.5
+        }
+      ]
+    },
+    {
+      "id": "runtime-equation-inference-question",
+      "file": "assets/audio/teacher/reaction-20261201/runtime-equation-inference-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 5,
+      "selector": "[data-extra-question=\"equation-inference\"]",
+      "gate": "visible",
+      "text": "لماذا غيرنا المعاملات ولم نغير صيغة أكسيد الكالسيوم الخيار الأول لأن تغير الصيغة يغير المادة الخيار الثاني لإخفاء الأكسوجين الخيار الثالث لزيادة أنواع العناصر",
+      "start": 294.23,
+      "end": 309.75,
+      "duration": 15.519999999999982,
+      "match_score": 1.0,
+      "sha256": "64e4cfe4124365964ad75e2588a354daf32e89c352d8d87b93cdb9c45ac6408f",
+      "source_ranges": [
+        {
+          "source": "2ce2061410",
+          "start": 19.63,
+          "end": 35.15
+        }
+      ]
+    },
+    {
+      "id": "runtime-equation-inference-feedback",
+      "file": "assets/audio/teacher/reaction-20261201/runtime-equation-inference-feedback.mp3",
+      "lesson": "reaction",
+      "kind": "feedback",
+      "page": 5,
+      "selector": "[data-extra-question=\"equation-inference\"]",
+      "gate": "graded",
+      "text": "المعامل يغير عدد الذرات أو الوحدات التي تشارك في التفاعل أما تغير الصيغة فيغير هوية المادة نفسها لذلك نوازن باستخدام المعاملات ولا نغير الصيغ",
+      "start": 312.17,
+      "end": 324.4,
+      "duration": 12.229999999999961,
+      "match_score": 1.0,
+      "sha256": "a3d61e070b684aec0c5f671688b68d999ef1859a44b898edbdeb607a14482fe9",
+      "source_ranges": [
+        {
+          "source": "2ce2061410",
+          "start": 37.57,
+          "end": 49.8
+        }
+      ]
+    },
+    {
+      "id": "reaction-guide-ammonia-inference",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-guide-ammonia-inference.mp3",
+      "lesson": "reaction",
+      "kind": "procedure",
+      "page": 5,
+      "selector": "#ammonia-activity",
+      "gate": "visible",
+      "text": "حدّد صيغ المواد المتفاعل والمادة الناتجة رتب نايتروجين والهيدروجين في طرف المتفاعلات والأمونيا في طرف النواتج بعد ذلك عدل المعاملات حتى يتساوى عدد ذرات كل عنصر في الطرفين",
+      "start": 326.45000000000005,
+      "end": 340.5,
+      "duration": 14.049999999999955,
+      "match_score": 1.0,
+      "sha256": "0c1cd45d7e02fa7d6ddf5bda85299e029c22a3946ff1233b1dd2d2844a074027",
+      "source_ranges": [
+        {
+          "source": "2ce2061410",
+          "start": 51.85,
+          "end": 65.9
+        }
+      ]
+    },
+    {
+      "id": "runtime-ammonia-inference-question",
+      "file": "assets/audio/teacher/reaction-20261201/runtime-ammonia-inference-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 5,
+      "selector": "[data-extra-question=\"ammonia-inference\"]",
+      "gate": "visible",
+      "text": "ما تفسير تساوي ذرات النيتروجين والهيدروجين في طرفي المعادلة الخيار الأول الذرات يعاد ترتيبها وتبقى محفوظة الخيار الثاني تختف الذرات الخيار الثالث تتحور الذرات إلى أنواع أخرى",
+      "start": 342.47,
+      "end": 358.4,
+      "duration": 15.92999999999995,
+      "match_score": 1.0,
+      "sha256": "b274a6ee84ec449ce2ab0dc47f63f49ad2ffae57d191740dc5e8369f92d5c727",
+      "source_ranges": [
+        {
+          "source": "2ce2061410",
+          "start": 67.87,
+          "end": 83.8
+        }
+      ]
+    },
+    {
+      "id": "runtime-ammonia-inference-feedback",
+      "file": "assets/audio/teacher/reaction-20261201/runtime-ammonia-inference-feedback.mp3",
+      "lesson": "reaction",
+      "kind": "feedback",
+      "page": 5,
+      "selector": "[data-extra-question=\"ammonia-inference\"]",
+      "gate": "graded",
+      "text": "يحفظ التفاعل ذرات العناصر ويعيد ترتيبها في المعادلة الموزونة يتفاعل جزيء نيتروجين مع ثلاثة جزيات هدروجين فيتكوّن جزيئان من الأمونيا يبقى عدد ذرات النيتروجين الثنين وعدد ذرات الهيدروجين ستًا في كل طرف",
+      "start": 360.37000000000006,
+      "end": 378.6,
+      "duration": 18.22999999999996,
+      "match_score": 1.0,
+      "sha256": "095f88220e9ee6bb2bf1d8a434701566fa8a37e4ddeb933287736d24e441ec9f",
+      "source_ranges": [
+        {
+          "source": "2ce2061410",
+          "start": 85.77,
+          "end": 85.84
+        },
+        {
+          "source": "05c3befe4b",
+          "start": 0.0,
+          "end": 18.16
+        }
+      ]
+    },
+    {
+      "id": "reaction-predict-balloon-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-predict-balloon-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 6,
+      "selector": ".lab-prediction",
+      "gate": "visible",
+      "text": "قبل التجربة أي ملاحظة تتوقعها الخيار الأول يتكوّن غاز يملأ البالون الخيار الثاني تدخل قطعة الخارصين إلى البالون فتجعله ينتفخ اختر توقعك ثم نفذ المحاكاة",
+      "start": 382.07000000000005,
+      "end": 398.5,
+      "duration": 16.42999999999995,
+      "match_score": 1.0,
+      "sha256": "1a17e64a74675bec45e63c93db0fb4430f14cae933886e89ff3913c9cc5d24ae",
+      "source_ranges": [
+        {
+          "source": "05c3befe4b",
+          "start": 21.63,
+          "end": 38.06
+        }
+      ]
+    },
+    {
+      "id": "reaction-guide-balloon",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-guide-balloon.mp3",
+      "lesson": "reaction",
+      "kind": "procedure",
+      "page": 6,
+      "selector": ".zinc-lab",
+      "gate": "visible",
+      "text": "أضف قطعة الخارصين إلى الدورق الافطراضي أضف حمض الهيدروكلوريك المخفف باستخدام أدات المحاكاة ثبت البالون ثم راقب ما يحدث داخل الدورق وما يحدث للبالون هذه خطوات داخل مختبر رقمي وليس التعليمات الإجراء التجربة خارج المختبر",
+      "start": 401.00000000000006,
+      "end": 420.95,
+      "duration": 19.949999999999932,
+      "match_score": 1.0,
+      "sha256": "6a5d3e01bf1375029b089d00cfe6c28c19ffd858e32d8929e2b4fc9059f86457",
+      "source_ranges": [
+        {
+          "source": "05c3befe4b",
+          "start": 40.56,
+          "end": 60.51
+        }
+      ]
+    },
+    {
+      "id": "reaction-observation-balloon-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-observation-balloon-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 6,
+      "selector": "#content article:has(> #feedback)",
+      "gate": "visible",
+      "text": "ما الذي يجعل البالون ينتفخ؟ الخيار الأول، غاز الهيدروجين الناتج الخيار الثاني، دخول قطعة الخارصين إلى البالون",
+      "start": 423.30000000000007,
+      "end": 433.6,
+      "duration": 10.299999999999955,
+      "match_score": 1.0,
+      "sha256": "5dd95835a47c6df8b310c8404d80ecd40c6b4ba5e2b7b3362b6dbe4bd466c31b",
+      "source_ranges": [
+        {
+          "source": "05c3befe4b",
+          "start": 62.86,
+          "end": 73.16
+        }
+      ]
+    },
+    {
+      "id": "reaction-result-balloon",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-result-balloon.mp3",
+      "lesson": "reaction",
+      "kind": "result",
+      "page": 6,
+      "selector": "#explain",
+      "gate": "visible",
+      "text": "يتآكل الخارصين تدريجياً وينتج غاز الهيدروجين الذي يملأ البالون تكوانت مواد جديدة تختلف عن المواد المتفاعلة وهذا من أدلة حدوث التفاعل الكيميائي",
+      "start": 437.3500000000001,
+      "end": 450.9,
+      "duration": 13.549999999999898,
+      "match_score": 1.0,
+      "sha256": "46b79fc7724a9f65aa6e05aa993a4bf33a97635164f7a83ebe4a17f04a5e74a6",
+      "source_ranges": [
+        {
+          "source": "05c3befe4b",
+          "start": 76.91,
+          "end": 90.46
+        }
+      ]
+    },
+    {
+      "id": "reaction-predict-heat-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-predict-heat-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 7,
+      "selector": ".lab-prediction",
+      "gate": "visible",
+      "text": "أي ملاحظة تتوقعها عند تفاعل الألمنيوم ما حمد الكبريتيك المخفف؟ غاز وانطلاق حرارة الخيار الثاني تشكل راسبا فقط",
+      "start": 453.83000000000004,
+      "end": 467.6,
+      "duration": 13.769999999999982,
+      "match_score": 1.0,
+      "sha256": "eae3459b5a3dac4de8cddacddeb5fbd90ec3c3101b4fb424d185f5fb4794b655",
+      "source_ranges": [
+        {
+          "source": "05c3befe4b",
+          "start": 93.39,
+          "end": 107.16
+        }
+      ]
+    },
+    {
+      "id": "reaction-guide-heat",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-guide-heat.mp3",
+      "lesson": "reaction",
+      "kind": "procedure",
+      "page": 7,
+      "selector": "#experiment",
+      "gate": "visible",
+      "text": "اختر قطعة الألمنيوم في المحاكاة استخدم الملقطة الخشبي الافتراضي ثم أضيف الحمض المخفف وفق ترتيب الأزرار رقب الفقاعات وقار مؤشر الحرار قبل التفاعل وبعدها",
+      "start": 470.8500000000001,
+      "end": 486.1,
+      "duration": 15.249999999999943,
+      "match_score": 1.0,
+      "sha256": "eaf59d5c55dc8893540cde7d1a60da78e0051090e893f5a5bf5c598e3643339a",
+      "source_ranges": [
+        {
+          "source": "05c3befe4b",
+          "start": 110.41,
+          "end": 125.66
+        }
+      ]
+    },
+    {
+      "id": "reaction-observation-heat-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-observation-heat-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 7,
+      "selector": "#content article:has(> #feedback)",
+      "gate": "visible",
+      "text": "ما دلالتا حدوث التفاعل الخيار الأول تصاعد غاز وانطلاق حرارة الخيار الثاني تشكل راسبا فقط",
+      "start": 487.81000000000006,
+      "end": 498.2,
+      "duration": 10.38999999999993,
+      "match_score": 1.0,
+      "sha256": "3cf47d5f2910173037c9cf03c6c6c2ce0b6edea4687ac175972e4460db5b030a",
+      "source_ranges": [
+        {
+          "source": "44bd06d4cd",
+          "start": 1.61,
+          "end": 12.0
+        }
+      ]
+    },
+    {
+      "id": "reaction-result-heat",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-result-heat.mp3",
+      "lesson": "reaction",
+      "kind": "result",
+      "page": 7,
+      "selector": "#explain",
+      "gate": "visible",
+      "text": "تصاعد غاز الهيدروجين وارتفاع الحرارة دليلان على حدوث التفاعل في هذا المثال ينتج محلول كبريتات الألمنيوم وغاز الهيدروجين",
+      "start": 501.78000000000003,
+      "end": 512.3,
+      "duration": 10.519999999999925,
+      "match_score": 1.0,
+      "sha256": "7505f9d078fd4c557f9c4fdc85869e5aede4e9eee91689bdaa4657d2f3f042b1",
+      "source_ranges": [
+        {
+          "source": "44bd06d4cd",
+          "start": 15.58,
+          "end": 26.1
+        }
+      ]
+    },
+    {
+      "id": "reaction-predict-iodine-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-predict-iodine-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 8,
+      "selector": ".lab-prediction",
+      "gate": "visible",
+      "text": "قبل إضافة اليود أي ملاحظة تتوقعها الخيار الأول يتغير لون الخبز إلى بنفسجياً غامق مائلاً إلى الأسود الخيار الثاني يتغير لون الحليب إلى الأخطر",
+      "start": 514.91,
+      "end": 528.1,
+      "duration": 13.190000000000055,
+      "match_score": 1.0,
+      "sha256": "4b09183294e393015ee73bc0f4a44a2153033e78a1f5db607dbdd622acb7abac",
+      "source_ranges": [
+        {
+          "source": "44bd06d4cd",
+          "start": 28.71,
+          "end": 41.9
+        }
+      ]
+    },
+    {
+      "id": "reaction-guide-iodine",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-guide-iodine.mp3",
+      "lesson": "reaction",
+      "kind": "procedure",
+      "page": 8,
+      "selector": "#experiment",
+      "gate": "visible",
+      "text": "اختر عينة الخبز ثم أضف محلول اليود افتراضياً قارن اللون قبل الإضافة وبعدها أعد التجربة باستخدام الحليب ثم قارن بين نتيجتي العينتين",
+      "start": 530.89,
+      "end": 543.05,
+      "duration": 12.159999999999968,
+      "match_score": 1.0,
+      "sha256": "e0adf3b4050709680eafdb0c9cf9d12549be25f756095b4640c8aede78eda1d1",
+      "source_ranges": [
+        {
+          "source": "44bd06d4cd",
+          "start": 44.69,
+          "end": 56.85
+        }
+      ]
+    },
+    {
+      "id": "reaction-observation-iodine-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-observation-iodine-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 8,
+      "selector": "#content article:has(> #feedback)",
+      "gate": "visible",
+      "text": "أي العينتين تغير لونها عند إضافة اليود الخيار الأول الخبز إلى بنفسجي غامق مائلاً إلى الأسود الخيار الثاني الحليب إلى اللون الأخضر",
+      "start": 544.56,
+      "end": 557.0,
+      "duration": 12.440000000000055,
+      "match_score": 1.0,
+      "sha256": "5f692b1cdbc930e1baff9b02a78a25dd371123a7d154896a91dc8132ad1d650e",
+      "source_ranges": [
+        {
+          "source": "44bd06d4cd",
+          "start": 58.36,
+          "end": 70.8
+        }
+      ]
+    },
+    {
+      "id": "reaction-result-iodine",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-result-iodine.mp3",
+      "lesson": "reaction",
+      "kind": "result",
+      "page": 8,
+      "selector": "#explain",
+      "gate": "visible",
+      "text": "يتغير لون الخبز إلى البنفسجي الغامق المائل إلى الأسود عند إضافة اليود بسبب وجود النشا فيه أما الحليب في هذه المحاكى فلا يظهر هذا التغير",
+      "start": 560.58,
+      "end": 571.95,
+      "duration": 11.370000000000005,
+      "match_score": 1.0,
+      "sha256": "5d97a30f8e07afdffab575f5be16209c9b8d31143de468d94605bed620872e6b",
+      "source_ranges": [
+        {
+          "source": "44bd06d4cd",
+          "start": 74.38,
+          "end": 85.75
+        }
+      ]
+    },
+    {
+      "id": "reaction-predict-precipitate-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-predict-precipitate-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 9,
+      "selector": ".lab-prediction",
+      "gate": "visible",
+      "text": "أي ملاحظة تتوقعها عند مسج محلول نترات الفضة بمحلول ملح الطعام الخيار الأول ظهور راسب أبيض الخيار الثاني تصاعد غاز الهيدروجين",
+      "start": 573.8100000000001,
+      "end": 587.5,
+      "duration": 13.68999999999994,
+      "match_score": 1.0,
+      "sha256": "9404cf9469d78150b7d388d58869d902da951a3cdbb8423c22a0375384c9349d",
+      "source_ranges": [
+        {
+          "source": "44bd06d4cd",
+          "start": 87.61,
+          "end": 94.84
+        },
+        {
+          "source": "bc91316224",
+          "start": 0.0,
+          "end": 6.46
+        }
+      ]
+    },
+    {
+      "id": "reaction-guide-precipitate",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-guide-precipitate.mp3",
+      "lesson": "reaction",
+      "kind": "procedure",
+      "page": 9,
+      "selector": "#experiment",
+      "gate": "visible",
+      "text": "أضف ملح الطعام إلى الكأس الافتراضي أضف الماء المقطر ثم حرك المحلولة بالأدات المخصصة أضف محلول نترات الفضة وراقب المحلولة وقاع الكأس",
+      "start": 589.59,
+      "end": 601.25,
+      "duration": 11.659999999999968,
+      "match_score": 1.0,
+      "sha256": "6b91d79fe3703375eedf8b2781690d1c98c325b8afb1cd191fabc83b22a9ded1",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 8.55,
+          "end": 20.21
+        }
+      ]
+    },
+    {
+      "id": "reaction-observation-precipitate-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-observation-precipitate-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 9,
+      "selector": "#content article:has(> #feedback)",
+      "gate": "visible",
+      "text": "ما الراسب المتكون وما لونه الخيار الأول كلوريد الفضة ولونه أبيض الخيار ثاني غاز الهيدروجين وهو عديم اللون",
+      "start": 602.7900000000001,
+      "end": 613.55,
+      "duration": 10.759999999999877,
+      "match_score": 1.0,
+      "sha256": "dc7d0c4cdabbd5c9583befa4136f437cfc5686d50d5e617c9e7808d6c0d1692e",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 21.75,
+          "end": 32.51
+        }
+      ]
+    },
+    {
+      "id": "reaction-result-precipitate",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-result-precipitate.mp3",
+      "lesson": "reaction",
+      "kind": "result",
+      "page": 9,
+      "selector": "#explain",
+      "gate": "visible",
+      "text": "يتكون راسب أبيض من كلوريد الفضة عند تفاعل محلول نترات الفضة مع محلول ملح الطعام الراسب مادة غير ذائبة في الماء وتشكله من دلالات حدوث التفاعل",
+      "start": 617.61,
+      "end": 629.0,
+      "duration": 11.389999999999986,
+      "match_score": 1.0,
+      "sha256": "0f5b23e20d9a6bc40cea934cea7becd04667ecf7fa27785750c9b78691395920",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 36.57,
+          "end": 47.96
+        }
+      ]
+    },
+    {
+      "id": "reaction-predict-cabbage-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-predict-cabbage-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 10,
+      "selector": ".lab-prediction",
+      "gate": "visible",
+      "text": "كيف تتوقع أن يتغير ماء الملفف الأحمر مع الحمض والقاعدة الخيار الأول يصبح أحمر مع الحمد وأخضر مع القاعدة الخيار الثاني يصبح أخضر مع الحمد وأحمر مع القاعدة",
+      "start": 631.75,
+      "end": 647.0,
+      "duration": 15.25,
+      "match_score": 1.0,
+      "sha256": "acf92164959247dcfa46df3ee9e1fe10a1b50e705145dca4a7bc80844838873b",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 50.71,
+          "end": 65.96
+        }
+      ]
+    },
+    {
+      "id": "reaction-guide-cabbage",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-guide-cabbage.mp3",
+      "lesson": "reaction",
+      "kind": "procedure",
+      "page": 10,
+      "selector": "#experiment",
+      "gate": "visible",
+      "text": "الكاشف الطبيعي محضر ومبرد وجاهز في المحاكى اختر الوسط الحمضي ثم أضف ماء الملفوف الأحمر وراق باللون عادي التجربة باستخدام محلول بكربونات الصوديوم ثم قارن النتيجتين",
+      "start": 649.2900000000001,
+      "end": 662.9,
+      "duration": 13.6099999999999,
+      "match_score": 1.0,
+      "sha256": "c7b2cef0429daf1c8d2a189bbea8d1729207a586c19ea57cb2b0b38bcff31b68",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 68.25,
+          "end": 81.86
+        }
+      ]
+    },
+    {
+      "id": "reaction-observation-cabbage-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-observation-cabbage-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 10,
+      "selector": "#content article:has(> #feedback)",
+      "gate": "visible",
+      "text": "كيف نميز الحمض من القاعدة بما الملفوف؟ الخيار الأول أحمر مع الحمض وأخضر مع القاعدة الخيار الثاني أخضر مع الحمض وأحمر مع القاعدة",
+      "start": 665.25,
+      "end": 676.95,
+      "duration": 11.700000000000045,
+      "match_score": 1.0,
+      "sha256": "908f54406ec5d3503b9c8d4030df8cc6142cbd688c613e8d394fc4aed0eae442",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 84.21,
+          "end": 95.91
+        }
+      ]
+    },
+    {
+      "id": "reaction-result-cabbage",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-result-cabbage.mp3",
+      "lesson": "reaction",
+      "kind": "result",
+      "page": 10,
+      "selector": "#explain",
+      "gate": "visible",
+      "text": "يتغير لون كاشف الملفوف الأحمر إلى الأحمر مع الحمض وإلى الأخضر مع القاعدة في هذا النموذج ومحلول الشاي مثال أخر لكاشف طبيعي",
+      "start": 680.5300000000001,
+      "end": 692.5,
+      "duration": 11.969999999999914,
+      "match_score": 1.0,
+      "sha256": "95c7bb07591a2fafa4bc0021e283eed0d354ebbd6cf7ebafea54b87b69e4e1fc",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 99.49,
+          "end": 111.46
+        }
+      ]
+    },
+    {
+      "id": "reaction-predict-flash-question",
+      "file": "assets/audio/teacher/reaction-20261201/reaction-predict-flash-question.mp3",
+      "lesson": "reaction",
+      "kind": "question",
+      "page": 11,
+      "selector": ".lab-prediction",
+      "gate": "visible",
+      "text": "أي ملاحظة تتوقعها عند تسخين شريط المغنيس في المحاكاة الخيار الأول ضوء ووميض وتكون مادة بيضاء الخيار الثاني ظهور راسب أخضر من الخارصين",
+      "start": 695.21,
+      "end": 709.0,
+      "duration": 13.789999999999964,
+      "match_score": 1.0,
+      "sha256": "b1aa0cae8fb7f811e13bd0b01565d918116c5dd5cacef74ef7c86787d727320d",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 114.17,
+          "end": 127.96
+        }
+      ]
+    }
+  ],
+  "review": []
+}

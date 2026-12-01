@@ -1,0 +1,377 @@
+{
+  "sources": [
+    {
+      "file": "assets/audio/teacher/bonds-20261201/source-a11097762d.mpeg",
+      "sha256": "a11097762d01202cb2cb581999f53e9f2eec06b0db9bc0ad8a5c7a5c1ee7d5c0",
+      "original_name": "WhatsApp Audio 2026-11-30 at 11.25.04 PM.mpeg"
+    },
+    {
+      "file": "assets/audio/teacher/bonds-20261201/source-6c986d1824.mpeg",
+      "sha256": "6c986d18246b8b1a62c36ddddba513a65613f0573792b3f4d83dd67365d8b7fa",
+      "original_name": "WhatsApp Audio 2026-11-30 at 11.25.26 PM.mpeg"
+    }
+  ],
+  "clips": [
+    {
+      "source": "a11097762d",
+      "id": "bond-ionic-concept",
+      "start": 2.725,
+      "end": 36.814,
+      "kind": "page",
+      "page": 1,
+      "gate": "page",
+      "selector": ".bond-concept",
+      "text": "تتكوّن الرابطة الأيونية عندما تنتقل إلكترونات من ذرة إلى أخرى، فتتكوّن أيونات مختلفة الشحنة. الذرة التي تفقد إلكترونًا تصبح أيونًا موجبًا، والذرة التي تكتسب إلكترونًا تصبح أيونًا سالبًا. ينشأ تجاذب كهربائي بين الأيون الموجب والأيون السالب، وهذا التجاذب هو الرابطة الأيونية. سنراقب إلكترونات التكافؤ، وهي إلكترونات مستوى الطاقة الأخير، لنتعرف إلى كيفية تكوّن هذه الرابطة.",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-ionic-concept.mp3",
+      "lesson": "bonds",
+      "duration": 34.089,
+      "sha256": "8b9d4f59e92feebaa27e010e9ae3d42d582bda2ab31e2e6804ad3612fc8cb32e"
+    },
+    {
+      "source": "a11097762d",
+      "id": "bonds-page-1",
+      "start": 40.199,
+      "end": 61.035,
+      "kind": "page",
+      "page": 1,
+      "gate": "page",
+      "selector": ".bond-example",
+      "text": "أمامك ذرة ليثيوم وذرة فلور. التوزيع الإلكتروني لليثيوم اثنان، واحد؛ وللفلور اثنان، سبعة. تتبّع الإلكترون الموجود في مستوى الطاقة الأخير لليثيوم. اضغط زر المشاهدة عندما تكون مستعدًا، ثم نفّذ النشاط بنفسك.",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bonds-page-1.mp3",
+      "lesson": "bonds",
+      "duration": 20.836,
+      "sha256": "e65766fb355cbf528993fcdabe45649c786e3495251a8713d67335cddd2a0cb8"
+    },
+    {
+      "source": "a11097762d",
+      "id": "bond-predict-lif-question",
+      "start": 64.402,
+      "end": 80.581,
+      "kind": "question",
+      "page": 1,
+      "gate": "visible",
+      "selector": ".lab-prediction",
+      "text": "توقع طريقة الارتباط في فلوريد الليثيوم الخيار الأول انتقال إلكترونات ثم تجاذب أيونات الخيار الثاني مشاركة إلكترونات بين الذرات سجل توقعك ثم اختبره بالمحاكات",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-predict-lif-question.mp3",
+      "lesson": "bonds",
+      "duration": 16.179,
+      "sha256": "06cd0d3e284694cdc62f2b4cdab6ccf59dade00d072f0c5582b41d0b5cd153c1"
+    },
+    {
+      "source": "a11097762d",
+      "id": "bond-stage-lif-0",
+      "start": 84.261,
+      "end": 90.042,
+      "kind": "step",
+      "page": 1,
+      "gate": "stage:lif:0",
+      "selector": ".bond-stage-list [data-stage=\"0\"]",
+      "text": "تظهر ذراتال ليثيوم والفلور من فصلاتين ولكل منهما توزيعها الإلكتروني",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-stage-lif-0.mp3",
+      "lesson": "bonds",
+      "duration": 5.781,
+      "sha256": "c941fdda8442dfe3f663df2f8c740e404b59392d7ca71b2fbffc21136cb29403"
+    },
+    {
+      "source": "a11097762d",
+      "id": "bond-stage-lif-1",
+      "start": 90.206,
+      "end": 93.558,
+      "kind": "step",
+      "page": 1,
+      "gate": "stage:lif:1",
+      "selector": ".bond-stage-list [data-stage=\"1\"]",
+      "text": "نحدد الإلكترون التكافؤ في ذرات الليثيوم",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-stage-lif-1.mp3",
+      "lesson": "bonds",
+      "duration": 3.352,
+      "sha256": "f3d2bfdc0f773581ce66475c4ec9f39c3abeff39e424ea00261ad68336a5f95b"
+    },
+    {
+      "source": "a11097762d",
+      "id": "bond-stage-lif-2",
+      "start": 93.817,
+      "end": 96.967,
+      "kind": "step",
+      "page": 1,
+      "gate": "stage:lif:2",
+      "selector": ".bond-stage-list [data-stage=\"2\"]",
+      "text": "ينتقل الإلكترون من الليثيوم إلى الفلور",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-stage-lif-2.mp3",
+      "lesson": "bonds",
+      "duration": 3.15,
+      "sha256": "df226952898033edd4d8b292b5c3fd2778fa6c8ce77ea96dfc6ce4e77263a52f"
+    },
+    {
+      "source": "a11097762d",
+      "id": "bond-stage-lif-3",
+      "start": 97.555,
+      "end": 105.595,
+      "kind": "step",
+      "page": 1,
+      "gate": "stage:lif:3",
+      "selector": ".bond-stage-list [data-stage=\"3\"]",
+      "text": "يفقد الليثيوم إلكترونا فيصبح أيون موجبا ويكتسبه لفلور فيصبح أيون سالبا",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-stage-lif-3.mp3",
+      "lesson": "bonds",
+      "duration": 8.04,
+      "sha256": "ca016c44f86420f6ad31143146ee0a007421e9e09f383b7d2a4465f835936df7"
+    },
+    {
+      "source": "a11097762d",
+      "id": "bond-stage-lif-4",
+      "start": 105.595,
+      "end": 113.327,
+      "kind": "step",
+      "page": 1,
+      "gate": "stage:lif:4",
+      "selector": ".bond-stage-list [data-stage=\"4\"]",
+      "text": "يتجاذب الأيونان المختلفة في الشحنة ويتكون فلوريد الليثيوم وصيغته LIF",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-stage-lif-4.mp3",
+      "lesson": "bonds",
+      "duration": 7.732,
+      "sha256": "fe41739c79eea151620b30559e250286d1a87df8efa7f0c94726703a82d9cacc"
+    },
+    {
+      "source": "a11097762d",
+      "id": "bond-result-lif",
+      "start": 117.234,
+      "end": 139.468,
+      "kind": "result",
+      "page": 1,
+      "gate": "watched:lif",
+      "selector": "[data-explanation]",
+      "text": "انتقل إلكترون من الليثيوم إلى الفلور لذلك أصبح أيون الليثيوم موجباً وأصبح أيون الفلوريد سالباً التجاذ بين الشحنتين المختلفتين هو الرابطة الأيونية تعبر روسيغة فلوريد الليثيوم عن نسبة الأيونات في المركب ولا تعني وجود جزيء أيوني منفصلاً بالضرورة",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-result-lif.mp3",
+      "lesson": "bonds",
+      "duration": 22.234,
+      "sha256": "522582f8f929eda506b9fe13268bfea22c0cb7fd3d44e2fb807a93848519104d"
+    },
+    {
+      "source": "6c986d1824",
+      "id": "bond-practice-lif",
+      "start": 2.559,
+      "end": 21.373,
+      "kind": "practice",
+      "page": 1,
+      "gate": "page",
+      "selector": ".bond-practice",
+      "text": "الآن دورك يا عالم! اختر إلكترون التكافؤ من ذرة الليثيوم، ثم اضغط الذرة المستقبلة، أو اسحب الإلكترون إليها. تتبّع الإلكترون والشحنات الناتجة. بعد إكمال النقل اضغط تحقق من الرابطة. يمكنك إعادة النشاط لتجربة الخطوات مرة أخرى.",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-practice-lif.mp3",
+      "lesson": "bonds",
+      "duration": 18.814,
+      "sha256": "b54ab297d8ec41eab2c07a23957d4a8efe11fa9424bfda5f46a2860133d13f60"
+    },
+    {
+      "source": "6c986d1824",
+      "id": "bond-check-lif-question",
+      "start": 24.062,
+      "end": 43.481,
+      "kind": "question",
+      "page": 1,
+      "gate": "visible",
+      "selector": "[data-check=\"lif\"]",
+      "text": "ما شحنتها الأيونين الناتجين الخيار الأول أيون الليثيوم موجب و أيون الفلوريد سالب الخيار الثاني أيون الليثيوم سالب و أيون الفلور موجب الخيار الثالث تبقى الذرتان متعادلتين فكر في أثر فقد الإلكترون و اقتصابه ثم اختر إجابتك",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-check-lif-question.mp3",
+      "lesson": "bonds",
+      "duration": 19.419,
+      "sha256": "d54c239f642e3312d521963bb2deb0cdc9a39d9ff1896c9a1a139a2592d503d1"
+    },
+    {
+      "source": "6c986d1824",
+      "id": "bond-check-lif-feedback",
+      "start": 47.573,
+      "end": 60.741,
+      "kind": "feedback",
+      "page": 1,
+      "gate": "graded",
+      "selector": "[data-check=\"lif\"]",
+      "text": "فقد الليثيوم إلكترونًا فأصبح أيونًا موجبًا، واكتسب الفلور إلكترونًا فأصبح أيونًا سالبًا. فقد الإلكترونات يؤدي إلى شحنة موجبة، واكتسابها يؤدي إلى شحنة سالبة.",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-check-lif-feedback.mp3",
+      "lesson": "bonds",
+      "duration": 13.168,
+      "sha256": "87b10daa28e8c75e404b4a87eb9d9bab1704e364776a0fb74f9181b9d7029c7b"
+    },
+    {
+      "source": "6c986d1824",
+      "id": "bonds-page-2",
+      "start": 64.168,
+      "end": 83.527,
+      "kind": "page",
+      "page": 2,
+      "gate": "page",
+      "selector": ".bond-example",
+      "text": "أمامك ذرة مغنيسيوم وذرة تا كلور التوزيع الإلكتروني للمغنيسيوم إثنان ثمانية إثنان والتوزيع الإلكتروني لكل ذرة كلور إثنان ثمانية سبعة راقب إلكتروني التكافؤ في المغنيسيوم وتتبع ما يحدث لكل واحد منهم عند تشغيل المثال",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bonds-page-2.mp3",
+      "lesson": "bonds",
+      "duration": 19.359,
+      "sha256": "06fcd6ebd0dfe2f035474fa2cf116ba9f639cfd66e86d12834db26f67b86faa6"
+    },
+    {
+      "source": "6c986d1824",
+      "id": "bond-predict-mgcl2-question",
+      "start": 86.526,
+      "end": 101.777,
+      "kind": "question",
+      "page": 2,
+      "gate": "visible",
+      "selector": ".lab-prediction",
+      "text": "توقع طريقة الارتباط في كلوريد المغنيسيوم الخيار الأول انتقال الإلكترونات ثم تجاذب أيونات الخيار الثاني مشاركت الإلكترونات بين الذرات احتفظ بتوقعك ثم قارنه بما تراه",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-predict-mgcl2-question.mp3",
+      "lesson": "bonds",
+      "duration": 15.251,
+      "sha256": "89989832e19325595fc296e62a5204c3173d8d147575145a0a4663e3d04f4156"
+    },
+    {
+      "source": "6c986d1824",
+      "id": "bond-stage-mgcl2-0",
+      "start": 105.172,
+      "end": 109.361,
+      "kind": "step",
+      "page": 2,
+      "gate": "stage:mgcl2:0",
+      "selector": ".bond-stage-list [data-stage=\"0\"]",
+      "text": "تظهر ذرة المغنيسيوم وذرتال كلور قبل انتقال الإلكترونات",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-stage-mgcl2-0.mp3",
+      "lesson": "bonds",
+      "duration": 4.189,
+      "sha256": "05d7a986db97990c0ea117d3feedd9df964c9066c95a962a7f51290126f97492"
+    },
+    {
+      "source": "6c986d1824",
+      "id": "bond-stage-mgcl2-1",
+      "start": 109.512,
+      "end": 112.841,
+      "kind": "step",
+      "page": 2,
+      "gate": "stage:mgcl2:1",
+      "selector": ".bond-stage-list [data-stage=\"1\"]",
+      "text": "نحدد الإلكترونية تكافق في ذرة المغنيسيوم",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-stage-mgcl2-1.mp3",
+      "lesson": "bonds",
+      "duration": 3.329,
+      "sha256": "f2c1563af8233a7c004d4f73b6d24fc2f5b6ded083f952146a09370eca0426f0"
+    },
+    {
+      "source": "6c986d1824",
+      "id": "bond-stage-mgcl2-2",
+      "start": 112.972,
+      "end": 116.51,
+      "kind": "step",
+      "page": 2,
+      "gate": "stage:mgcl2:2",
+      "selector": ".bond-stage-list [data-stage=\"2\"]",
+      "text": "ينتقل الإلكترون الأول إلى ذرة الكلور الأولى",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-stage-mgcl2-2.mp3",
+      "lesson": "bonds",
+      "duration": 3.538,
+      "sha256": "e4be0e6a245052ff5d759ade5e0e879e8782e277c1ee317859e77842f3dba450"
+    },
+    {
+      "source": "6c986d1824",
+      "id": "bond-stage-mgcl2-3",
+      "start": 116.694,
+      "end": 120.703,
+      "kind": "step",
+      "page": 2,
+      "gate": "stage:mgcl2:3",
+      "selector": ".bond-stage-list [data-stage=\"3\"]",
+      "text": "ينتقل الإلكترون الثاني إلى ذرة الكلور الثانية",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-stage-mgcl2-3.mp3",
+      "lesson": "bonds",
+      "duration": 4.009,
+      "sha256": "1a6e72a75b8948f57ceceeb0bd2bd25d1c0a6701234fd144fe519dbc6a0db900"
+    },
+    {
+      "source": "6c986d1824",
+      "id": "bond-stage-mgcl2-4",
+      "start": 121.081,
+      "end": 128.396,
+      "kind": "step",
+      "page": 2,
+      "gate": "stage:mgcl2:4",
+      "selector": ".bond-stage-list [data-stage=\"4\"]",
+      "text": "يصبح المغنيسيوم أيوناً بشحنتين موجبتين وتصبح كل ذرة كلور أيوناً بشحنة سالبة واحدة",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-stage-mgcl2-4.mp3",
+      "lesson": "bonds",
+      "duration": 7.315,
+      "sha256": "979798c6395377aff9e5221b7d38789ff0544b2ad078cf7766fa5cec398264bb"
+    },
+    {
+      "source": "6c986d1824",
+      "id": "bond-stage-mgcl2-5",
+      "start": 128.726,
+      "end": 138.278,
+      "kind": "step",
+      "page": 2,
+      "gate": "stage:mgcl2:5",
+      "selector": ".bond-stage-list [data-stage=\"5\"]",
+      "text": "تتجاذب الأيونات وتكون النسبة أيون مجنيس يوم واحداً إلى أيوني كلوريد صيغة المركب MGCL2",
+      "file": "assets/audio/teacher/bonds-20261201/g8-bond-stage-mgcl2-5.mp3",
+      "lesson": "bonds",
+      "duration": 9.552,
+      "sha256": "4d222901d075720e7cf923fad0a033e8c92ea0feed4a91c08e1cdb07d6344b58"
+    }
+  ],
+  "duplicates": [
+    {
+      "file": "WhatsApp Audio 2026-11-30 at 7.00.15 PM.mpeg",
+      "sha256": "a7ae4cfff953f499a99ba22d4d70114af16f38ab5cd67b8f33fb883533b032a9",
+      "existing": "assets/audio/teacher/bonds-20261130/source-0244.mp3"
+    },
+    {
+      "file": "WhatsApp Audio 2026-11-30 at 7.01.09 PM.mpeg",
+      "sha256": "f992a94da5407bdfef3d8a6616595c6a4260602a37a2eabc475342fd5b09cd65",
+      "existing": "assets/audio/teacher/bonds-20261130/source-0245.mp3"
+    },
+    {
+      "file": "WhatsApp Audio 2026-11-30 at 6.59.27 PM.mpeg",
+      "sha256": "2a33bfea54b11295fd5e3b5737424e7e967f30abf0e97536d67d21ee087f2c68",
+      "existing": "assets/audio/teacher/bonds-20261130/source-0243.mp3"
+    },
+    {
+      "file": "WhatsApp Audio 2026-11-30 at 6.58.33 PM.mpeg",
+      "sha256": "8dc1a30d8166468e5618061789ce7419e1471357fbb31f6097eab46afd6563c3",
+      "existing": "assets/audio/teacher/bonds-20261130/source-0242.mp3"
+    }
+  ],
+  "review": [],
+  "processing": "Local Whisper Arabic transcription and FFmpeg semantic cuts. One copy per SHA256; original sources preserved.",
+  "received": [
+    {
+      "name": "WhatsApp Audio 2026-11-30 at 11.25.04 PM.mpeg",
+      "sha256": "a11097762d01202cb2cb581999f53e9f2eec06b0db9bc0ad8a5c7a5c1ee7d5c0",
+      "status": "new"
+    },
+    {
+      "name": "WhatsApp Audio 2026-11-30 at 11.25.26 PM.mpeg",
+      "sha256": "6c986d18246b8b1a62c36ddddba513a65613f0573792b3f4d83dd67365d8b7fa",
+      "status": "new"
+    },
+    {
+      "name": "WhatsApp Audio 2026-11-30 at 7.00.15 PM.mpeg",
+      "sha256": "a7ae4cfff953f499a99ba22d4d70114af16f38ab5cd67b8f33fb883533b032a9",
+      "status": "previously-processed"
+    },
+    {
+      "name": "WhatsApp Audio 2026-11-30 at 7.01.09 PM.mpeg",
+      "sha256": "f992a94da5407bdfef3d8a6616595c6a4260602a37a2eabc475342fd5b09cd65",
+      "status": "previously-processed"
+    },
+    {
+      "name": "WhatsApp Audio 2026-11-30 at 11.25.04 PM (1).mpeg",
+      "sha256": "a11097762d01202cb2cb581999f53e9f2eec06b0db9bc0ad8a5c7a5c1ee7d5c0",
+      "status": "duplicate-in-upload"
+    },
+    {
+      "name": "WhatsApp Audio 2026-11-30 at 6.59.27 PM.mpeg",
+      "sha256": "2a33bfea54b11295fd5e3b5737424e7e967f30abf0e97536d67d21ee087f2c68",
+      "status": "previously-processed"
+    },
+    {
+      "name": "WhatsApp Audio 2026-11-30 at 6.58.33 PM.mpeg",
+      "sha256": "8dc1a30d8166468e5618061789ce7419e1471357fbb31f6097eab46afd6563c3",
+      "status": "previously-processed"
+    }
+  ]
+}
