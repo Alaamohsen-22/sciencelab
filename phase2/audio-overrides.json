@@ -24,34 +24,6 @@
     "alignment": 1.0,
     "edit": "Removed duplicated spoken formula-name label; original written formula is unchanged."
   },
-  "reward-explorer": {
-    "file": "assets/audio/phase2/reward-explorer.mp3",
-    "text_sha256": "c67ca85b0218c9db5e261713f92b31e9bc2770273198082ced3d7df6943260ac",
-    "voice_id": "EUojVLG1QfxaqqH4ce6s",
-    "voice_name": "Razan – Academic & Cultural Narration",
-    "model": "eleven_multilingual_v2",
-    "derived_from": "batch-final",
-    "source_start": 99.76,
-    "source_end": 102.0,
-    "duration": 2.24,
-    "bytes": 18433,
-    "sha256": "4149300b0cd2e35275fa91265e249605c5f5dca20f1e5442325ac9300e933d72",
-    "credits": 0
-  },
-  "reward-observer": {
-    "file": "assets/audio/phase2/reward-observer.mp3",
-    "text_sha256": "5574b987078881af24c377447a4f64123b0a73394a2de527732ec7dae3945feb",
-    "voice_id": "EUojVLG1QfxaqqH4ce6s",
-    "voice_name": "Razan – Academic & Cultural Narration",
-    "model": "eleven_multilingual_v2",
-    "derived_from": "batch-final",
-    "source_start": 105.0,
-    "source_end": 107.18,
-    "duration": 2.18,
-    "bytes": 17388,
-    "sha256": "7296584f5bb5c45af49a696971742c517a16c656b09f070663f62fbf95f943db",
-    "credits": 0
-  },
   "bonds-page-0": {
     "file": "assets/audio/phase2/bonds-page-0.mp3",
     "text_sha256": "d0e634860d89338ce1fd10dbb075e42114c14fec4e0b29ac43e466991e46c42a",
