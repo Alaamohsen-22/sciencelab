@@ -1,0 +1,1233 @@
+{
+  "version": 1,
+  "lesson": "bonds",
+  "grade": 8,
+  "sources": [
+    {
+      "id": "0242",
+      "original_name": "AUD-20261130-WA0242.mp3",
+      "file": "assets/audio/teacher/bonds-20261130/source-0242.mp3",
+      "sha256": "8dc1a30d8166468e5618061789ce7419e1471357fbb31f6097eab46afd6563c3",
+      "duration": 200.376
+    },
+    {
+      "id": "0243",
+      "original_name": "AUD-20261130-WA0243.mp3",
+      "file": "assets/audio/teacher/bonds-20261130/source-0243.mp3",
+      "sha256": "2a33bfea54b11295fd5e3b5737424e7e967f30abf0e97536d67d21ee087f2c68",
+      "duration": 188.496
+    },
+    {
+      "id": "0244",
+      "original_name": "AUD-20261130-WA0244.mp3",
+      "file": "assets/audio/teacher/bonds-20261130/source-0244.mp3",
+      "sha256": "a7ae4cfff953f499a99ba22d4d70114af16f38ab5cd67b8f33fb883533b032a9",
+      "duration": 187.608
+    },
+    {
+      "id": "0245",
+      "original_name": "AUD-20261130-WA0245.mp3",
+      "file": "assets/audio/teacher/bonds-20261130/source-0245.mp3",
+      "sha256": "f992a94da5407bdfef3d8a6616595c6a4260602a37a2eabc475342fd5b09cd65",
+      "duration": 177.768
+    }
+  ],
+  "clips": [
+    {
+      "id": "bond-result-o2",
+      "source": "0242",
+      "sentence_start": 3.08,
+      "sentence_end": 20.4,
+      "text": "ساهمت كل ذرة أكسجين بإلكترونين في المشاركة، لذلك تكوّن زوجان إلكترونيان مشتركان، أي رابطة تساهمية ثنائية. ويبقى على كل ذرة أكسجين زوجان من الإلكترونات غير المشتركة في الرابطة.",
+      "kind": "result",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 4,
+      "gate": "watched:o2",
+      "selector": "[data-explanation]",
+      "ranges": [
+        [
+          3.376,
+          19.766
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-result-o2.mp3",
+      "sha256": "9bd7a57a8b9b4923b1739f473c24f1dd56aae5b897d5c37bdcca0807bebc64a1",
+      "duration": 16.44,
+      "input_lufs": -18.1
+    },
+    {
+      "id": "bond-practice-o2",
+      "source": "0242",
+      "sentence_start": 21.63,
+      "sentence_end": 41.14,
+      "text": "الآن دورك يا عالم! كوّن الزوج المشترك الأول باستخدام إلكترون من كل ذرة، ثم كوّن الزوج المشترك الثاني بالطريقة نفسها. تتبّع الإلكترونات التي استخدمتها، ولا تستخدم الإلكترون نفسه مرتين. بعد اكتمال الزوجين تحقق من الرابطة.",
+      "kind": "practice",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 4,
+      "gate": "page",
+      "selector": ".bond-practice",
+      "ranges": [
+        [
+          21.94,
+          41.229
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-practice-o2.mp3",
+      "sha256": "0bf403db891d3eebefe906bb8e8f4a361d96c883120fbc8321e77afedb67b8f9",
+      "duration": 19.344,
+      "input_lufs": -18.61
+    },
+    {
+      "id": "bond-check-o2-question",
+      "source": "0242",
+      "sentence_start": 42.72,
+      "sentence_end": 58.75,
+      "text": "ماذا تعني الرابطة الثنائية في جزيء الأكسجين؟ الخيار الأول: زوجان إلكترونيان مشتركان. الخيار الثاني: انتقال إلكترونين وتكوّن أيونات. الخيار الثالث: زوج مشترك واحد.",
+      "kind": "question",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 4,
+      "gate": "visible",
+      "selector": "[data-check=\"o2\"]",
+      "ranges": [
+        [
+          43.267,
+          58.933
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-check-o2-question.mp3",
+      "sha256": "c510988decffab237a41b1f66c9cd40314d88ecd2997088ddad6c6cf3e16b4ec",
+      "duration": 15.72,
+      "input_lufs": -18.24
+    },
+    {
+      "id": "bond-check-o2-feedback",
+      "source": "0242",
+      "sentence_start": 61.76,
+      "sentence_end": 70.42,
+      "text": "الرابطة التساهمية الثنائية تحتوي على زوجين إلكترونيين مشتركين، أي أربعة إلكترونات مشتركة بين ذرتين.",
+      "kind": "feedback",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 4,
+      "gate": "graded",
+      "selector": "[data-check=\"o2\"]",
+      "ranges": [
+        [
+          61.743,
+          70.597
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-check-o2-feedback.mp3",
+      "sha256": "70ac295daf4e31b5638072e1d8a4a218f3ef0f82c557a18bb185e2a6ac571a98",
+      "duration": 8.904,
+      "input_lufs": -18.69
+    },
+    {
+      "id": "bonds-page-5",
+      "source": "0242",
+      "sentence_start": 73.65,
+      "sentence_end": 96.15,
+      "text": "أمامك ذرة كربون وأربع ذرات هيدروجين. للكربون أربعة إلكترونات تكافؤ، ولكل ذرة هيدروجين إلكترون واحد. شاهد كيف تساهم ذرة الكربون بإلكترون في كل رابطة، وكيف تساهم ذرة الهيدروجين المقابلة بإلكترون آخر. بعد المشاهدة ستكوّن الروابط الأربع بنفسك.",
+      "kind": "page",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "page",
+      "selector": ".bond-example",
+      "ranges": [
+        [
+          73.903,
+          96.029
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bonds-page-5.mp3",
+      "sha256": "aeca0d14fe353c00a9f9c4841aefa3311450720c96fca04977f9153025ef0f40",
+      "duration": 22.176,
+      "input_lufs": -18.36
+    },
+    {
+      "id": "bond-stage-ch4-0",
+      "source": "0242",
+      "sentence_start": 100.39,
+      "sentence_end": 104.35,
+      "text": "تظهر ذرة الكربون وأربع ذرات هيدروجين.",
+      "kind": "step",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "stage:ch4:0",
+      "selector": ".bond-stage-list [data-stage=\"0\"]",
+      "ranges": [
+        [
+          100.81,
+          104.532
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-stage-ch4-0.mp3",
+      "sha256": "4f230495a8e8ac5ee3551ed8517cd3c06838f6d587059b8330cc30848e242695",
+      "duration": 3.792,
+      "input_lufs": -16.28
+    },
+    {
+      "id": "bond-stage-ch4-1",
+      "source": "0242",
+      "sentence_start": 104.35,
+      "sentence_end": 108.29,
+      "text": "نحدد إلكترونات التكافؤ الأربعة في الكربون.",
+      "kind": "step",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "stage:ch4:1",
+      "selector": ".bond-stage-list [data-stage=\"1\"]",
+      "ranges": [
+        [
+          104.738,
+          108.468
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-stage-ch4-1.mp3",
+      "sha256": "33b367e16f0c25926c014372d8aa4658b5eb84adfdc2d4d877a04e4fef66397f",
+      "duration": 3.792,
+      "input_lufs": -17.92
+    },
+    {
+      "id": "bond-stage-ch4-2",
+      "source": "0242",
+      "sentence_start": 108.29,
+      "sentence_end": 112.07,
+      "text": "تقترب ذرات الهيدروجين من ذرة الكربون.",
+      "kind": "step",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "stage:ch4:2",
+      "selector": ".bond-stage-list [data-stage=\"2\"]",
+      "ranges": [
+        [
+          108.623,
+          112.257
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-stage-ch4-2.mp3",
+      "sha256": "91f847a12c3ec69aa3540970950dc57ba62d6deea712fe8ad32e2b73c69cc512",
+      "duration": 3.696,
+      "input_lufs": -17.91
+    },
+    {
+      "id": "bond-stage-ch4-3",
+      "source": "0242",
+      "sentence_start": 112.41,
+      "sentence_end": 117.87,
+      "text": "يتكوّن الزوج المشترك الأول فتظهر الرابطة الأولى.",
+      "kind": "step",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "stage:ch4:3",
+      "selector": ".bond-stage-list [data-stage=\"3\"]",
+      "ranges": [
+        [
+          112.501,
+          117.169
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-stage-ch4-3.mp3",
+      "sha256": "bc0474afe80c29e9f617a630a84ead97f8da4898a8484755092c665be68b34bf",
+      "duration": 4.728,
+      "input_lufs": -18.93
+    },
+    {
+      "id": "bond-stage-ch4-4",
+      "source": "0242",
+      "sentence_start": 118.19,
+      "sentence_end": 122.71,
+      "text": "يتكوّن الزوج المشترك الثاني فتظهر الرابطة الثانية.",
+      "kind": "step",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "stage:ch4:4",
+      "selector": ".bond-stage-list [data-stage=\"4\"]",
+      "ranges": [
+        [
+          118.013,
+          122.929
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-stage-ch4-4.mp3",
+      "sha256": "c731ab3889b0c2a1a0f9bb9c7e15b559e2464272921e3489c96089ebace6c7d5",
+      "duration": 4.968,
+      "input_lufs": -18.3
+    },
+    {
+      "id": "bond-stage-ch4-5",
+      "source": "0242",
+      "sentence_start": 122.78,
+      "sentence_end": 127.46,
+      "text": "يتكوّن الزوج المشترك الثالث فتظهر الرابطة الثالثة.",
+      "kind": "step",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "stage:ch4:5",
+      "selector": ".bond-stage-list [data-stage=\"5\"]",
+      "ranges": [
+        [
+          122.929,
+          127.33
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-stage-ch4-5.mp3",
+      "sha256": "462f1d17bc20ac68cc70fbcd658e1cf989393ec8b5783a2cf6624d16af75b7c8",
+      "duration": 4.464,
+      "input_lufs": -19.35
+    },
+    {
+      "id": "bond-stage-ch4-6",
+      "source": "0242",
+      "sentence_start": 127.58,
+      "sentence_end": 132.52,
+      "text": "يتكوّن الزوج المشترك الرابع فتظهر الرابطة الرابعة.",
+      "kind": "step",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "stage:ch4:6",
+      "selector": ".bond-stage-list [data-stage=\"6\"]",
+      "ranges": [
+        [
+          127.758,
+          132.636
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-stage-ch4-6.mp3",
+      "sha256": "e10fd820c60e5e306a8bc1a746c4def251dd6255a7afd87f5ba635cadddb6127",
+      "duration": 4.944,
+      "input_lufs": -18.66
+    },
+    {
+      "id": "bond-stage-ch4-7",
+      "source": "0242",
+      "sentence_start": 132.78,
+      "sentence_end": 138.62,
+      "text": "اكتمل نموذج جزيء الميثان وصيغته CH₄.",
+      "kind": "step",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "stage:ch4:7",
+      "selector": ".bond-stage-list [data-stage=\"7\"]",
+      "ranges": [
+        [
+          133.168,
+          138.265
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-stage-ch4-7.mp3",
+      "sha256": "5c7e0bccf8ae198b1c0d204a84cd42a065c21a6cb480c971c086fc805033f22d",
+      "duration": 5.16,
+      "input_lufs": -19.24
+    },
+    {
+      "id": "bond-result-ch4",
+      "source": "0242",
+      "sentence_start": 142.92,
+      "sentence_end": 164.45,
+      "text": "ساهمت ذرة الكربون بإلكترون في كل رابطة، وساهمت كل ذرة هيدروجين بإلكترون. تكونت أربعة أزواج إلكترونية مشتركة تمثل أربع روابط تساهمية أحادية. الرسم المسطح يوضح الروابط الأربع، ولا يصف الشكل الفراغي الحقيقي للجزيء.",
+      "kind": "result",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "watched:ch4",
+      "selector": "[data-explanation]",
+      "ranges": [
+        [
+          143.026,
+          164.722
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-result-ch4.mp3",
+      "sha256": "56a10be1a2128221fe987c83977d6ae8fd3e906f098054e7bbab19251464088f",
+      "duration": 21.744,
+      "input_lufs": -19.13
+    },
+    {
+      "id": "bond-practice-ch4",
+      "source": "0242",
+      "sentence_start": 167.43,
+      "sentence_end": 199.91,
+      "text": "الآن دورك يا عالم! اختر جهة إحدى الروابط حول الكربون. شارك إلكترونًا من الكربون مع إلكترون الهيدروجين المقابل، ثم راقب تكوّن الرابطة. انتقل إلى جهة أخرى وكرر المشاركة باستخدام إلكترون غير مستخدم من الكربون وإلكترون من ذرة هيدروجين أخرى. أكمل الروابط الأربع، ثم اضغط تحقق من الرابطة. يمكنك إعادة النشاط أو تكبير الرسم عندما تحتاج.",
+      "kind": "practice",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "page",
+      "selector": ".bond-practice",
+      "ranges": [
+        [
+          167.847,
+          200.158
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-practice-ch4.mp3",
+      "sha256": "d3a599057cc9425aef9975fe8b2c29b158075eee578d1b8ac5101012914c6f6d",
+      "duration": 32.376,
+      "input_lufs": -19.05
+    },
+    {
+      "id": "bond-check-ch4-question",
+      "source": "0243",
+      "sentence_start": 2.04,
+      "sentence_end": 17.97,
+      "text": "ما الروابط الموجودة في جزيء الميثان؟ الخيار الأول: أربع روابط تساهمية أحادية. الخيار الثاني: رابطتان تساهميتان ثنائيتان. الخيار الثالث: أربع روابط أيونية.",
+      "kind": "question",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "visible",
+      "selector": "[data-check=\"ch4\"]",
+      "ranges": [
+        [
+          2.104,
+          18.068
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-check-ch4-question.mp3",
+      "sha256": "92c000abc5232066467901e8235822329e63706747bad3db74e700f5dfff80b5",
+      "duration": 16.032,
+      "input_lufs": -17.52
+    },
+    {
+      "id": "bond-check-ch4-feedback",
+      "source": "0243",
+      "sentence_start": 21.76,
+      "sentence_end": 32.28,
+      "text": "تتشارك ذرة الكربون مع أربع ذرات هيدروجين بأربعة أزواج إلكترونية، لذلك يتكوّن جزيء الميثان من أربع روابط تساهمية أحادية.",
+      "kind": "feedback",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "graded",
+      "selector": "[data-check=\"ch4\"]",
+      "ranges": [
+        [
+          21.778,
+          32.416
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-check-ch4-feedback.mp3",
+      "sha256": "2f62788522e5e4a4035a3dbb1e8c811d5dbb452f9a29613ae7ab031ddf05fb5b",
+      "duration": 10.704,
+      "input_lufs": -18.26
+    },
+    {
+      "id": "bond-extra-covalent-question",
+      "source": "0243",
+      "sentence_start": 35.61,
+      "sentence_end": 67.11,
+      "text": "كيف يرتبط النيتروجين مع الهيدروجين لتكوين جزيء الأمونيا الذي صيغته NH₃؟ التوزيع الإلكتروني للنيتروجين اثنان، خمسة. الخيار الأول: ثلاثة أزواج مشتركة تكوّن ثلاث روابط تساهمية أحادية بين النيتروجين والهيدروجين. الخيار الثاني: ينقل النيتروجين خمسة إلكترونات إلى الهيدروجين. الخيار الثالث: تتكوّن رابطة ثنائية مع كل ذرة هيدروجين.",
+      "kind": "question",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "visible",
+      "selector": ".bond-book-question",
+      "ranges": [
+        [
+          35.906,
+          67.229
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-extra-covalent-question.mp3",
+      "sha256": "11d96519e544dbe0ed5ac4ee6fc7842a5159f62b906e63f76bb08f7676fc3aa0",
+      "duration": 31.392,
+      "input_lufs": -19.08
+    },
+    {
+      "id": "bond-extra-covalent-feedback",
+      "source": "0243",
+      "sentence_start": 70.25,
+      "sentence_end": 84.49,
+      "text": "تتشارك ذرة نيتروجين مع ثلاث ذرات هيدروجين بثلاثة أزواج إلكترونية. يتكوّن جزيء الأمونيا بثلاث روابط تساهمية أحادية، ويبقى على النيتروجين زوج إلكتروني غير مشترك.",
+      "kind": "feedback",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 5,
+      "gate": "graded",
+      "selector": ".bond-book-question",
+      "ranges": [
+        [
+          70.306,
+          84.528
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-extra-covalent-feedback.mp3",
+      "sha256": "a780d6f35e5c7d6594a6d7bd0839d1f0d1c74039aab595ba9eddded6d6e6cb63",
+      "duration": 14.28,
+      "input_lufs": -19.58
+    },
+    {
+      "id": "bonds-page-6",
+      "source": "0243",
+      "sentence_start": 87.76,
+      "sentence_end": 103.34,
+      "text": "حان وقت المقارنة. هل تكوّن الارتباط بانتقال الإلكترونات ثم تجاذب أيونات، أم بمشاركة الإلكترونات بين الذرات؟ صنّف كل مثال واستند إلى طريقة تكوّن الرابطة، لا إلى حفظ اسم الصيغة وحدها.",
+      "kind": "page",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 6,
+      "gate": "page",
+      "selector": "#content > article:first-child",
+      "ranges": [
+        [
+          88.311,
+          103.153
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bonds-page-6.mp3",
+      "sha256": "7101f53ea5b6800c22886e5f105531f3b5b9fdac1b44c5aad892d35406af8406",
+      "duration": 14.904,
+      "input_lufs": -19.39
+    },
+    {
+      "id": "bond-compare-lif-question",
+      "source": "0243",
+      "sentence_start": 105.66,
+      "sentence_end": 112.3,
+      "text": "ما نوع الرابطة في فلوريد الليثيوم وصيغته LiF؟ أيونية أم تساهمية؟",
+      "kind": "question",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 6,
+      "gate": "visible",
+      "selector": ".bond-comparison-item:nth-child(1)",
+      "ranges": [
+        [
+          106.012,
+          112.472
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-compare-lif-question.mp3",
+      "sha256": "859f91287c3d691042ad6a3db8c6d8d60bc74a60395e99ef4de0f9f656f326c4",
+      "duration": 6.528,
+      "input_lufs": -17.78
+    },
+    {
+      "id": "bond-compare-mgcl2-question",
+      "source": "0243",
+      "sentence_start": 112.3,
+      "sentence_end": 120.38,
+      "text": "ما نوع الرابطة في MgCl₂؟ أيونية أم تساهمية؟",
+      "kind": "question",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 6,
+      "gate": "visible",
+      "selector": ".bond-comparison-item:nth-child(2)",
+      "ranges": [
+        [
+          112.905,
+          114.18
+        ],
+        [
+          116.65,
+          120.49
+        ]
+      ],
+      "edit": "حذف اسم مركب ملتبس لفظيًا مع الإبقاء على السؤال والصيغة MgCl₂ المسموعة، دون إضافة كلام أو تغيير السؤال المكتوب.",
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-compare-mgcl2-question.mp3",
+      "sha256": "7382ad24b17ff45c4cb287bc4b8a7ab406ee320f6e38de557acac9799384c5bc",
+      "duration": 5.16,
+      "input_lufs": -19.24
+    },
+    {
+      "id": "bond-compare-h2-question",
+      "source": "0243",
+      "sentence_start": 120.38,
+      "sentence_end": 127.44,
+      "text": "ما نوع الرابطة في جزيء الهيدروجين وصيغته H₂؟ أيونية أم تساهمية؟",
+      "kind": "question",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 6,
+      "gate": "visible",
+      "selector": ".bond-comparison-item:nth-child(3)",
+      "ranges": [
+        [
+          120.638,
+          127.615
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-compare-h2-question.mp3",
+      "sha256": "275bb6a573ea4e4bccbdc641c9c97faff390ecc3bf2539a9d259eb6d04c693e6",
+      "duration": 7.032,
+      "input_lufs": -19.69
+    },
+    {
+      "id": "bond-compare-o2-question",
+      "source": "0243",
+      "sentence_start": 127.44,
+      "sentence_end": 134.42,
+      "text": "ما نوع الرابطة في جزيء الأكسجين وصيغته O₂؟ أيونية أم تساهمية؟",
+      "kind": "question",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 6,
+      "gate": "visible",
+      "selector": ".bond-comparison-item:nth-child(4)",
+      "ranges": [
+        [
+          128.129,
+          134.59
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-compare-o2-question.mp3",
+      "sha256": "28cf34b1a43454f7bf22a66a2128fb8fb089de1aca2656b3c20b1d2b14aa5ed7",
+      "duration": 6.528,
+      "input_lufs": -19.7
+    },
+    {
+      "id": "bond-compare-ch4-question",
+      "source": "0243",
+      "sentence_start": 134.42,
+      "sentence_end": 141.66,
+      "text": "ما نوع الرابطة في جزيء الميثان وصيغته CH₄؟ أيونية أم تساهمية؟",
+      "kind": "question",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 6,
+      "gate": "visible",
+      "selector": ".bond-comparison-item:nth-child(5)",
+      "ranges": [
+        [
+          135.009,
+          141.778
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-compare-ch4-question.mp3",
+      "sha256": "5a7d549406bf3bdc4638fe128ea8c7eadc338c42594238586aa6a50117f0e1a5",
+      "duration": 6.84,
+      "input_lufs": -18.94
+    },
+    {
+      "id": "bond-compare-lif-feedback",
+      "source": "0243",
+      "sentence_start": 146.28,
+      "sentence_end": 154.98,
+      "text": "فلوريد الليثيوم مثال على الرابطة الأيونية؛ فقد انتقل إلكترون ثم حدث تجاذب بين الأيونات المختلفة في الشحنة.",
+      "kind": "feedback",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 6,
+      "gate": "graded",
+      "selector": ".bond-comparison-item:nth-child(1)",
+      "ranges": [
+        [
+          146.268,
+          154.682
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-compare-lif-feedback.mp3",
+      "sha256": "6285f37d492896dbbe4e6ed31a2de05a24191bb9c5afc51c9731a4f2d86135bd",
+      "duration": 8.472,
+      "input_lufs": -18.56
+    },
+    {
+      "id": "bond-compare-mgcl2-feedback",
+      "source": "0243",
+      "sentence_start": 155.23,
+      "sentence_end": 163.75,
+      "text": "كلوريد المغنيسيوم مثال على الرابطة الأيونية؛ فقد انتقل إلكترونا المغنيسيوم إلى ذرتي كلور، ثم تجاذبت الأيونات.",
+      "kind": "feedback",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 6,
+      "gate": "graded",
+      "selector": ".bond-comparison-item:nth-child(2)",
+      "ranges": [
+        [
+          155.329,
+          163.891
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-compare-mgcl2-feedback.mp3",
+      "sha256": "c697184257183136ce112b6d03ab4138801c466f07a7b4cdbfdf27aaa10a92e2",
+      "duration": 8.616,
+      "input_lufs": -18.63
+    },
+    {
+      "id": "bond-compare-h2-feedback",
+      "source": "0243",
+      "sentence_start": 164.44,
+      "sentence_end": 171.04,
+      "text": "جزيء الهيدروجين مثال على الرابطة التساهمية؛ تتشارك ذرتاه بزوج إلكتروني واحد.",
+      "kind": "feedback",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 6,
+      "gate": "graded",
+      "selector": ".bond-comparison-item:nth-child(3)",
+      "ranges": [
+        [
+          164.505,
+          171.258
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-compare-h2-feedback.mp3",
+      "sha256": "ed8f3982116e061947a68103a5c9bc67a3a97e0bf72c02dd439ef380cdd1da4b",
+      "duration": 6.816,
+      "input_lufs": -19.1
+    },
+    {
+      "id": "bond-compare-o2-feedback",
+      "source": "0243",
+      "sentence_start": 171.59,
+      "sentence_end": 178.37,
+      "text": "جزيء الأكسجين مثال على الرابطة التساهمية؛ تتشارك ذرتاه بزوجين إلكترونيين.",
+      "kind": "feedback",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 6,
+      "gate": "graded",
+      "selector": ".bond-comparison-item:nth-child(4)",
+      "ranges": [
+        [
+          171.807,
+          178.559
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-compare-o2-feedback.mp3",
+      "sha256": "c5f7df3f3d6c171286adf79c3a9007894ceaef958948fc3907c613bc0ca7ba2e",
+      "duration": 6.816,
+      "input_lufs": -19.31
+    },
+    {
+      "id": "bond-compare-ch4-feedback",
+      "source": "0243",
+      "sentence_start": 178.44,
+      "sentence_end": 188.08,
+      "text": "الميثان مثال على الرابطة التساهمية؛ تتشارك ذرة الكربون مع أربع ذرات هيدروجين بأربعة أزواج إلكترونية.",
+      "kind": "feedback",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 6,
+      "gate": "graded",
+      "selector": ".bond-comparison-item:nth-child(5)",
+      "ranges": [
+        [
+          179.104,
+          188.291
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-compare-ch4-feedback.mp3",
+      "sha256": "163cc29e8f0770966c01723a0d036e9fb980a813c6a8c885e15b9bcffb47207c",
+      "duration": 9.24,
+      "input_lufs": -18.15
+    },
+    {
+      "id": "bond-map-concept",
+      "source": "0244",
+      "sentence_start": 3.52,
+      "sentence_end": 12.28,
+      "text": "أمامك خريطة الروابط الكيميائية. ابدأ من مفهوم الرابطة: قوة تربط الذرات أو الأيونات في المواد.",
+      "kind": "infographic",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 7,
+      "gate": "page",
+      "selector": ".bond-map-heading",
+      "ranges": [
+        [
+          3.751,
+          12.363
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-map-concept.mp3",
+      "sha256": "20ea51787253f11679b8b511c78d2b578643909216f5b1e8a5ac20ba98b134e5",
+      "duration": 8.664,
+      "input_lufs": -18.15
+    },
+    {
+      "id": "bond-map-ionic",
+      "source": "0244",
+      "sentence_start": 12.28,
+      "sentence_end": 30.39,
+      "text": "اتبع مسار الرابطة الأيونية: تنتقل إلكترونات فتتكوّن أيونات موجبة وأيونات سالبة، ثم تتجاذب الأيونات المختلفة في الشحنة. راجع مثالي فلوريد الليثيوم وكلوريد المغنيسيوم، وانتبه إلى حفظ الإلكترونات وتعادل الشحنات.",
+      "kind": "infographic",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 7,
+      "gate": "page",
+      "selector": ".map-ionic",
+      "ranges": [
+        [
+          12.443,
+          30.313
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-map-ionic.mp3",
+      "sha256": "04a84295fcabaa1e3e186ad4828b7d04baad65651a2ebcf76b78707c2f52b880",
+      "duration": 17.928,
+      "input_lufs": -19.0
+    },
+    {
+      "id": "bond-map-covalent",
+      "source": "0244",
+      "sentence_start": 30.59,
+      "sentence_end": 53.15,
+      "text": "انتقل إلى مسار الرابطة التساهمية. هنا تتشارك الذرات بإلكترونات التكافؤ. زوج مشترك واحد يمثل رابطة أحادية كما في جزيء الهيدروجين، وزوجان مشتركان يمثلان رابطة ثنائية كما في جزيء الأكسجين. في الميثان تتكوّن أربع روابط تساهمية أحادية حول ذرة الكربون.",
+      "kind": "infographic",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 7,
+      "gate": "page",
+      "selector": ".map-covalent",
+      "ranges": [
+        [
+          30.697,
+          53.293
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-map-covalent.mp3",
+      "sha256": "a70fa7fe1fec7d808a3fc528751e59e5110646df8bdd73d95aee064247bd2d58",
+      "duration": 22.656,
+      "input_lufs": -19.33
+    },
+    {
+      "id": "bond-map-review",
+      "source": "0244",
+      "sentence_start": 53.61,
+      "sentence_end": 65.67,
+      "text": "قارن الرسوم واتبع الأسهم، وكبّر التمثيل الذي تريد مراجعته. تذكر السؤال الذي يساعدك على التمييز: هل انتقلت الإلكترونات بالكامل، أم تشاركت بها هذه الذرات؟",
+      "kind": "infographic",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 7,
+      "gate": "page",
+      "selector": ".map-decision",
+      "ranges": [
+        [
+          53.833,
+          65.636
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-map-review.mp3",
+      "sha256": "0077f9ba3f9c94f5eb1d32e89023cafde484e9140fd384eaa0f21c68edc486e0",
+      "duration": 11.856,
+      "input_lufs": -19.1
+    },
+    {
+      "id": "bonds-page-8",
+      "source": "0244",
+      "sentence_start": 68.54,
+      "sentence_end": 93.14,
+      "text": "أمامك ستة أسئلة، ولكل سؤال نقطة واحدة. اقرأ السؤال والخيارات، ثم اختر إجابتك. تظهر التغذية الراجعة بعد الإجابة، وتُحسب إجابتك الأولى في المحاولة. يمكنك إعادة الاختبار كاملًا لتحسين نتيجتك. تحقيق خمس إجابات صحيحة من ست يحقق نسبة النجاح المطلوبة، مع بقاء متطلبات الشهادة الأخرى كما هي.",
+      "kind": "page",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "page",
+      "selector": ".bond-quiz-item",
+      "ranges": [
+        [
+          68.404,
+          93.352
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bonds-page-8.mp3",
+      "sha256": "29e72ef2c8b9bdd021e36260187e8485af49b3ec595fe6cf6c01563e1718ac36",
+      "duration": 25.008,
+      "input_lufs": -19.76
+    },
+    {
+      "id": "bond-quiz-0-question",
+      "source": "0244",
+      "sentence_start": 94.76,
+      "sentence_end": 108.96,
+      "text": "ما الوصف المناسب للرابطة الكيميائية؟ الخيار الأول: اختفاء الذرات. الخيار الثاني: قوة تربط الذرات أو الأيونات في المواد. الخيار الثالث: تغيّر اسم العنصر فقط.",
+      "kind": "question",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "visible",
+      "selector": ".bond-quiz-item",
+      "quiz_index": 0,
+      "ranges": [
+        [
+          95.186,
+          109.005
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-quiz-0-question.mp3",
+      "sha256": "d03fcb747f6b1366171166156d826cff8c169a86c58725c58713daa84b15f1b5",
+      "duration": 13.872,
+      "input_lufs": -18.95
+    },
+    {
+      "id": "bond-quiz-1-question",
+      "source": "0244",
+      "sentence_start": 123.06,
+      "sentence_end": 141.49,
+      "text": "عند تكوّن فلوريد الليثيوم، ماذا يحدث لإلكترون التكافؤ في الليثيوم؟ الخيار الأول: ينتقل إلى الفلور، فيتكوّن أيون ليثيوم موجب وأيون فلوريد سالب. الخيار الثاني: ينتقل من الفلور إلى الليثيوم. الخيار الثالث: يختفي دون أثر.",
+      "kind": "question",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "visible",
+      "selector": ".bond-quiz-item",
+      "quiz_index": 1,
+      "ranges": [
+        [
+          123.003,
+          141.675
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-quiz-1-question.mp3",
+      "sha256": "6e7bfdb38e5d2a213550e4d7d0ee48892255d066cdbf981629825a12d64400e2",
+      "duration": 18.72,
+      "input_lufs": -20.11
+    },
+    {
+      "id": "bond-quiz-2-question",
+      "source": "0244",
+      "sentence_start": 154.82,
+      "sentence_end": 169.98,
+      "text": "ما عدد أيونات الكلوريد السالب اللازمة لمعادلة شحنة أيون المغنيسيوم الموجبة ومقدارها اثنان؟ الخيار الأول: أيون واحد. الخيار الثاني: أربعة أيونات. الخيار الثالث: أيونان.",
+      "kind": "question",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "visible",
+      "selector": ".bond-quiz-item",
+      "quiz_index": 2,
+      "ranges": [
+        [
+          154.909,
+          170.209
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-quiz-2-question.mp3",
+      "sha256": "6b4163a046bec9a5b7e89211657d9124a6d844b19f5764c16d4fcbd2489e4ce6",
+      "duration": 15.36,
+      "input_lufs": -19.43
+    },
+    {
+      "id": "bond-quiz-3-question",
+      "source": "0245",
+      "sentence_start": 1.34,
+      "sentence_end": 17.72,
+      "text": "ما أساس الرابطة التساهمية؟ الخيار الأول: فقد الذرتين كل إلكتروناتهما. الخيار الثاني: مشاركة إلكترونات التكافؤ بين الذرات. الخيار الثالث: التجاذب بين أيونين فقط.",
+      "kind": "question",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "visible",
+      "selector": ".bond-quiz-item",
+      "quiz_index": 3,
+      "ranges": [
+        [
+          1.904,
+          17.658
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-quiz-3-question.mp3",
+      "sha256": "7464d7da3ae67cc2868d359784d16d0d2c29b694b3a078e15cfcae6edcf015f2",
+      "duration": 15.816,
+      "input_lufs": -18.88
+    },
+    {
+      "id": "bond-quiz-4-question",
+      "source": "0245",
+      "sentence_start": 33.33,
+      "sentence_end": 47.01,
+      "text": "كم زوجًا إلكترونيًا مشتركًا يمثل رابطة ثنائية في جزيء الأكسجين؟ الخيار الأول: زوجان. الخيار الثاني: زوج واحد. الخيار الثالث: أربعة أزواج.",
+      "kind": "question",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "visible",
+      "selector": ".bond-quiz-item",
+      "quiz_index": 4,
+      "ranges": [
+        [
+          33.736,
+          47.206
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-quiz-4-question.mp3",
+      "sha256": "47587a3a14671bdb66d0daeee290f69738edfc651307a808a60c99d39d5bbb43",
+      "duration": 13.536,
+      "input_lufs": -20.39
+    },
+    {
+      "id": "bond-quiz-5-question",
+      "source": "0245",
+      "sentence_start": 60.7,
+      "sentence_end": 82.52,
+      "text": "أي تمثيل يصف روابط الميثان؟ الخيار الأول: أيون كربون بأربع شحنات موجبة وأربع أيونات هيدروجين سالبة. الخيار الثاني: ذرتا كربون مع ذرتي هيدروجين. الخيار الثالث: ذرة كربون مرتبطة بأربع ذرات هيدروجين بروابط أحادية.",
+      "kind": "question",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "visible",
+      "selector": ".bond-quiz-item",
+      "quiz_index": 5,
+      "ranges": [
+        [
+          61.202,
+          82.102
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-quiz-5-question.mp3",
+      "sha256": "a59b1a4be505133937e0481a90c994e7298b2ac76962986a47717adbae9c7b8b",
+      "duration": 20.952,
+      "input_lufs": -19.31
+    },
+    {
+      "id": "bond-quiz-0-feedback",
+      "source": "0244",
+      "sentence_start": 112.05,
+      "sentence_end": 121.25,
+      "text": "تربط القوى الكيميائية الذرات أو الأيونات في المواد. تكوّن الرابطة لا يعني اختفاء الذرات أو تغيّر أسماء العناصر.",
+      "kind": "feedback",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "graded",
+      "selector": ".bond-quiz-item",
+      "quiz_index": 0,
+      "ranges": [
+        [
+          112.372,
+          121.373
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-quiz-0-feedback.mp3",
+      "sha256": "19c0892ceac7f90acfa5b23613ec80a0d636fdc243732ea43d3d062d348ce056",
+      "duration": 9.072,
+      "input_lufs": -20.15
+    },
+    {
+      "id": "bond-quiz-1-feedback",
+      "source": "0244",
+      "sentence_start": 144.59,
+      "sentence_end": 153.57,
+      "text": "يفقد الليثيوم إلكترونًا يكتسبه الفلور، ثم يتجاذب الأيونان المختلفان في الشحنة. الإلكترون ينتقل ولا يختفي.",
+      "kind": "feedback",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "graded",
+      "selector": ".bond-quiz-item",
+      "quiz_index": 1,
+      "ranges": [
+        [
+          144.569,
+          153.189
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-quiz-1-feedback.mp3",
+      "sha256": "9b388210ee86f783ac5ee7bce86db5599af99ea7a38b861f44ef6479b87c0bc2",
+      "duration": 8.688,
+      "input_lufs": -20.22
+    },
+    {
+      "id": "bond-quiz-2-feedback",
+      "source": "0244",
+      "sentence_start": 172.98,
+      "sentence_end": 187.28,
+      "text": "نحتاج إلى أيوني كلوريد، لكل منهما شحنة سالبة واحدة. موجب اثنين مع سالب واحد مع سالب واحد يكون مجموعها صفرًا، لذلك تكون صيغة المركب MgCl₂.",
+      "kind": "feedback",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "graded",
+      "selector": ".bond-quiz-item",
+      "quiz_index": 2,
+      "ranges": [
+        [
+          173.022,
+          187.435
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-quiz-2-feedback.mp3",
+      "sha256": "e9d7161841dcb0685bbed6259497f82d4b2c3c63cd7e848fd99d0bde0f195fc9",
+      "duration": 14.472,
+      "input_lufs": -18.96
+    },
+    {
+      "id": "bond-quiz-3-feedback",
+      "source": "0245",
+      "sentence_start": 20.96,
+      "sentence_end": 31.87,
+      "text": "تتشارك الذرات بإلكترونات التكافؤ، فتتكوّن أزواج إلكترونية مشتركة. في جزيء الهيدروجين مثلًا يوجد زوج إلكتروني مشترك واحد.",
+      "kind": "feedback",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "graded",
+      "selector": ".bond-quiz-item",
+      "quiz_index": 3,
+      "ranges": [
+        [
+          21.275,
+          31.656
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-quiz-3-feedback.mp3",
+      "sha256": "92a50274dbbea10524de6c456c64538a71576026f7f99a8e75a39a5b22eee87c",
+      "duration": 10.44,
+      "input_lufs": -20.1
+    },
+    {
+      "id": "bond-quiz-4-feedback",
+      "source": "0245",
+      "sentence_start": 50.32,
+      "sentence_end": 58.96,
+      "text": "تحتوي الرابطة التساهمية الثنائية على زوجين إلكترونيين مشتركين، أي أن الذرتين تتشاركان بأربعة إلكترونات.",
+      "kind": "feedback",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "graded",
+      "selector": ".bond-quiz-item",
+      "quiz_index": 4,
+      "ranges": [
+        [
+          50.348,
+          58.868
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-quiz-4-feedback.mp3",
+      "sha256": "676ad6c582224a01986ba81be75e34f575edc2dab455aac269560ae7bee0aaa5",
+      "duration": 8.568,
+      "input_lufs": -19.72
+    },
+    {
+      "id": "bond-quiz-5-feedback",
+      "source": "0245",
+      "sentence_start": 85.38,
+      "sentence_end": 93.7,
+      "text": "يتكوّن الميثان من ذرة كربون وأربع ذرات هيدروجين، ترتبط بأربع روابط تساهمية أحادية.",
+      "kind": "feedback",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "graded",
+      "selector": ".bond-quiz-item",
+      "quiz_index": 5,
+      "ranges": [
+        [
+          85.384,
+          93.324
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-quiz-5-feedback.mp3",
+      "sha256": "c61705892af513b0550e527f014190c8ccf472067ec2be241a2ef17d8b69c35d",
+      "duration": 7.992,
+      "input_lufs": -19.91
+    },
+    {
+      "id": "bond-post-pass",
+      "source": "0245",
+      "sentence_start": 95.84,
+      "sentence_end": 111.53,
+      "text": "أحسنت أيها المستكشف! حققت درجة النجاح في اختبار الروابط الكيميائية. راجع متطلبات الرحلة، فإذا أكملت مشاهدة الأمثلة والأنشطة والتقويم والمقارنة أصبحت شهادة الإنجاز مستحقة لك.",
+      "kind": "test-result",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "quiz-pass",
+      "selector": "#bond-quiz-result",
+      "ranges": [
+        [
+          96.462,
+          111.418
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-post-pass.mp3",
+      "sha256": "a8be3fda44f7fb900930fad1db31cd7d5e1440c0abec3cafcc68bad3ef5d5403",
+      "duration": 15.024,
+      "input_lufs": -18.81
+    },
+    {
+      "id": "bond-post-retry",
+      "source": "0245",
+      "sentence_start": 114.61,
+      "sentence_end": 132.19,
+      "text": "أحسنت المحاولة. كل محاولة تقربك من الفهم والإتقان. ارجع إلى خريطة الروابط وراجع انتقال الإلكترونات ومشاركتها، ثم أعد الاختبار عندما تكون مستعدًا. لا تقلق من الخطأ؛ استخدم التفسير لتعرف كيف تحسن إجابتك.",
+      "kind": "test-result",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 8,
+      "gate": "quiz-retry",
+      "selector": "#bond-quiz-result",
+      "ranges": [
+        [
+          115.233,
+          132.145
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-post-retry.mp3",
+      "sha256": "2c694a7f88b05da2cd4bed235955e065b4c5a9d8684657dc044c13a0364f8123",
+      "duration": 16.968,
+      "input_lufs": -19.17
+    },
+    {
+      "id": "bonds-page-9",
+      "source": "0245",
+      "sentence_start": 134.23,
+      "sentence_end": 152.23,
+      "text": "تجمع شهادة الروابط بين مشاهدة الأمثلة الخمسة وإنجاز الأنشطة وأسئلة التقويم والمقارنة والنجاح في الاختبار. عندما تستوفي المتطلبات تظهر شهادتك باسمك ونتيجتك وتاريخ إنجازك. يمكنك طباعتها أو حفظها بصيغة PDF.",
+      "kind": "page",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 9,
+      "gate": "page",
+      "selector": "#content",
+      "ranges": [
+        [
+          134.923,
+          152.451
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bonds-page-9.mp3",
+      "sha256": "07eead40f4ed318d75d4e1c600e1e067053fb667a7751a078066382e12eea830",
+      "duration": 17.592,
+      "input_lufs": -18.66
+    },
+    {
+      "id": "bond-certificate-success",
+      "source": "0245",
+      "sentence_start": 155.88,
+      "sentence_end": 177.3,
+      "text": "أحسنت أيها المستكشف! استوفيت شروط شهادة الإنجاز في درس الروابط الكيميائية. لقد تتبعت الإلكترونات، ومثلت انتقالها ومشاركتها، وميّزت بين الرابطتين الأيونية والتساهمية. هذه ثمرة ملاحظتك وتجاربك وتفكيرك العلمي. احتفظ بشهادتك وواصل رحلة الاكتشاف.",
+      "kind": "certificate",
+      "lesson": "bonds",
+      "grade": 8,
+      "page": 9,
+      "gate": "certificate",
+      "selector": ".bond-certificate",
+      "ranges": [
+        [
+          156.107,
+          177.509
+        ]
+      ],
+      "file": "assets/audio/teacher/bonds-20261130/g8-bond-certificate-success.mp3",
+      "sha256": "b4575ea81d5c9242d213798a205538a562eb19824fef2923a9d5490d935b2083",
+      "duration": 21.456,
+      "input_lufs": -18.47
+    }
+  ],
+  "review": [],
+  "processing": {
+    "transcription": "Local faster-whisper small, Arabic, word timestamps; a dropped comparison phrase was re-transcribed locally and reviewed.",
+    "audio": "Local FFmpeg, two-pass -18 LUFS / -1.5 dBTP, mono 24 kHz 64 kbps. Original recordings preserved; no synthesis, network transcription or denoising required.",
+    "excluded": "Organizational headings, spoken recording instructions and surplus boundary silence only. All original speech remains in the four source files."
+  }
+}
