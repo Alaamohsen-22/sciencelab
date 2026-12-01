@@ -150,15 +150,15 @@ window.NarrationAssets = {
     "manualOnly": true
   },
   "shared-retry": {
-    "file": "assets/audio/teacher/compounds-20261130/shared-retry.mp3",
+    "file": "assets/audio/teacher/aoede-20261201/shared-retry.mp3",
     "text": "فكّر مرة أخرى. راجع الملاحظة أو الرسم، وقارن بين الخيارات بهدوء. تستطيع المحاولة من جديد.",
-    "duration": 8.472,
+    "duration": 9.24,
     "manualOnly": true
   },
   "shared-correct": {
-    "file": "assets/audio/teacher/compounds-20261130/shared-correct.mp3",
+    "file": "assets/audio/teacher/aoede-20261201/shared-correct.mp3",
     "text": "تفكير علمي متميز! لقد استندت إلى الدليل، وتوصلت إلى الإجابة الصحيحة.",
-    "duration": 6.12,
+    "duration": 7.76,
     "manualOnly": true
   },
   "shared-stars": {

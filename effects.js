@@ -1,4 +1,4 @@
-/* Original UI tones and real teacher reward recordings share a single audio source. */
+/* Original UI tones only. Per-answer voice reinforcement moved to the Aoede encouragement clips (core/encourage.js); the certificate keeps the real Bravo recording. */
 const Effects=(()=>{
  let enabled=true,context=null,ready=null,rewardsReady=null,active=null,activeKind=null,activeGain=null,finishSource=null;
  let epoch=0,running=false,queue=[],pausedTeacher=null,lastReward=null,seen=new WeakMap(),suppressClick=false;
@@ -44,7 +44,6 @@ const Effects=(()=>{
    node.start();document.dispatchEvent(new CustomEvent('lab-effect',{detail:{kind,duration:buffer.duration,...detail}}));
   });
  }
- function chooseReward(){const available=rewards.filter(r=>rewards.length===1||r.id!==lastReward);/* P2:start */const positive=available.filter(r=>!r.certificateOnly);if(positive.length)return positive[Math.floor(Math.random()*positive.length)];/* P2:end */return available[Math.floor(Math.random()*available.length)];}
  async function drain(){
   if(running)return;running=true;const token=epoch;
   try{
@@ -54,9 +53,6 @@ const Effects=(()=>{
     pauseTeacher();
     /* P2:start */if(!LabAudio.effectsMuted)/* P2:end */if(!await source('success',buffers.success,token))break;
     if(token!==epoch||!enabled)break;
-    await rewardsReady;if(token!==epoch||!enabled)break;
-    const reward=(entry.preferredReward&&rewards.find(r=>r.id===entry.preferredReward/* P2:start */&&!r.certificateOnly&&r.id!==lastReward/* P2:end */))||chooseReward();
-    if(reward){lastReward=reward.id;if(!await source('reward',reward.buffer,token,{id:reward.id,label:reward.label}))break;}
    }
   }finally{if(token===epoch){running=false;queue=[];resumeTeacher();}}
  }
