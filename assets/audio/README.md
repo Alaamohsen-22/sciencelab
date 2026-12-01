@@ -66,3 +66,8 @@
 | المركبات | `compound-intro`، `compound-acid/base/salt/oxide`، `compound-map`، `compound-pre1..4-*`، `compound-post1..10-*`، `compound-post14-feedback`، `compound-post15..16-*` |
 
 أضيفت قائمة مراحل (`bond-stage-list`) لبطاقة HCl حتى يكون لكل مرحلة مكان لزر الاستماع، بالشكل نفسه المستخدم في بقية الأمثلة.
+
+## ١ ديسمبر ٢٠٢٦: ترحيب الغلاف وعبارات التشجيع بصوت Aoede
+
+- ترحيب الغلاف صار في `welcome-aoede.mp3`، وهو صوت اصطناعي (Aoede) بناءً على طلب المعلمة، ويعمل من زر الغلاف فقط دون تشغيل تلقائي. ملفا `welcome-alaa.mp3` و`welcome-alaa-clear.mp3` (تسجيل المعلمة الأصلي) محفوظان دون ربط بالزر.
+- عبارات التشجيع في `assets/audio/feedback/`، صوت اصطناعي (Aoede): `ahsant.mp3` أحسنت، `raie.mp3` رائع، `ibdaa.mp3` إبداع، `continue.mp3` واصل تقدمك، `retry.mp3` حاول مرة أخرى. تظهر العبارة مكتوبة وتُشغَّل معها؛ إن مُنع الصوت أو كُتم يبقى النص ظاهرًا. تُشغَّل عبارة تشجيع عشوائية عند الإجابة الصحيحة و«حاول مرة أخرى» عند الخطأ، دون أي تغيير في تصحيح الدرجات. الكود في `core/encourage.js` و`core/encourage.css`.

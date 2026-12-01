@@ -1,0 +1,26 @@
+#encourage-toast{position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:9999;pointer-events:none;opacity:0;font-family:inherit}
+#encourage-toast .enc-text{display:inline-block;padding:.55em 1.3em;border-radius:999px;font-size:clamp(18px,4.5vw,26px);font-weight:800;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.22);white-space:nowrap}
+#encourage-toast.enc-ok .enc-text{background:linear-gradient(135deg,#126B48,#2fb67d)}
+#encourage-toast.enc-try .enc-text{background:linear-gradient(135deg,#c2410c,#f59e0b)}
+#encourage-toast.enc-show{animation:encPop 1.9s ease both}
+#encourage-toast.enc-try.enc-show{animation:encShake 1.9s ease both}
+.enc-spark{position:absolute;top:50%;left:50%;width:10px;height:10px;margin:-5px;border-radius:50%;background:#ffd34d;animation:encSpark .9s ease-out both;transform:rotate(var(--a)) translateY(0)}
+@keyframes encPop{0%{opacity:0;transform:translateX(-50%) scale(.5)}15%{opacity:1;transform:translateX(-50%) scale(1.12)}25%{transform:translateX(-50%) scale(1)}80%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(-8px) scale(1)}}
+@keyframes encShake{0%{opacity:0;transform:translateX(-50%)}10%{opacity:1}20%{transform:translateX(-56%)}30%{transform:translateX(-44%)}40%{transform:translateX(-53%)}50%{transform:translateX(-50%)}80%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(-12px)}}
+@keyframes encSpark{0%{opacity:1;transform:rotate(var(--a)) translateY(0) scale(1)}100%{opacity:0;transform:rotate(var(--a)) translateY(-70px) scale(.3)}}
+/* Gentle page motion; teacher/guide untouched. */
+#content .card{animation:encRise .5s ease both}
+#content .card:nth-child(2){animation-delay:.08s}#content .card:nth-child(3){animation-delay:.16s}
+#content button:not(:disabled){transition:transform .15s ease,box-shadow .15s ease}
+#content button:not(:disabled):hover{transform:translateY(-2px)}
+#content button:not(:disabled):active{transform:scale(.97)}
+.fx-reward{animation:encPopIn .45s ease both}
+body::before,body::after{content:"⚛";position:fixed;z-index:-1;pointer-events:none;font-size:90px;opacity:.07;color:#126B48;animation:encFloat 14s ease-in-out infinite}
+body::before{top:18%;inset-inline-start:4%}
+body::after{bottom:10%;inset-inline-end:5%;animation-delay:-6s;font-size:70px}
+@keyframes encRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes encPopIn{0%{transform:scale(0)}70%{transform:scale(1.25)}100%{transform:scale(1)}}
+@keyframes encFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-22px) rotate(25deg)}}
+@media (prefers-reduced-motion:reduce){#content .card,.fx-reward,body::before,body::after{animation:none}#encourage-toast.enc-show{animation-duration:.01s}.enc-spark{display:none}}
+
+.p2-flying-star b{direction:ltr;unicode-bidi:isolate;left:50%;transform:translateX(-50%);top:78px;white-space:nowrap}
