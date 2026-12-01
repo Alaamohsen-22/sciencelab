@@ -35,7 +35,7 @@ async function server(){
 const player=p=>p.locator('audio[data-lab-narration]');
 async function heard(p,id,button){
  await p.evaluate(()=>{const a=document.querySelector('audio[data-lab-narration]');if(a){a.defaultPlaybackRate=1;a.playbackRate=1;}LabNarration.stop();});
- if(!await button.isVisible()&&await p.locator(`[data-scoped-audio="${id}"]`).count())button=p.locator(`[data-scoped-audio="${id}"]`);await button.click();await p.waitForFunction(id=>LabNarration.current===id&&[...document.querySelectorAll('audio[data-lab-narration]')].some(a=>!a.paused&&a.currentTime>.12),id);
+ if(!await button.isVisible()&&await p.locator(`[data-scoped-audio="${id}"]`).count())button=p.locator(`[data-scoped-audio="${id}"]`);if(await button.count()&&!await button.isVisible()){const closed=button.locator('xpath=ancestor::details[not(@open)]');for(let i=await closed.count()-1;i>=0;i--)await closed.nth(i).locator(':scope>summary').click();}await button.click();await p.waitForFunction(id=>LabNarration.current===id&&[...document.querySelectorAll('audio[data-lab-narration]')].some(a=>!a.paused&&a.currentTime>.12),id);
  assert.equal(await p.evaluate(()=>[...document.querySelectorAll('audio')].filter(a=>!a.paused).length),1,'Exclusive voice');
 }
 const guide=p=>p.locator('.lab-guide [data-guide-listen]');
@@ -45,7 +45,7 @@ async function blocked(p,id){assert.equal(await p.evaluate(id=>LabNarration.play
 (async()=>{
  const host=await server();const browser=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--no-sandbox']});
  try{
- if(process.env.ONLY_PRESERVATION!=='yes')for(const width of [1280,390]){
+ if(process.env.ONLY_PRESERVATION!=='yes')for(const width of (process.env.TEST_WIDTHS||"1280,390").split(",").map(Number)){
   const p=await browser.newPage({viewport:{width,height:1000},isMobile:width<600,hasTouch:width<600,ignoreHTTPSErrors:true}),errors=[];
   p.setDefaultTimeout(18000);p.on('pageerror',e=>errors.push(e.message));
   await p.addInitScript(()=>{localStorage.setItem('lab-narration-auto','off');window.teacherStarts=[];document.addEventListener('play',e=>{if(e.target.matches('audio[data-lab-narration]'))teacherStarts.push(e.target.currentSrc);},true);});

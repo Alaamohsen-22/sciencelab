@@ -71,7 +71,14 @@
       "end": 14.84,
       "duration": 12.89,
       "match_score": 1.0,
-      "sha256": "255d1963399b7a164f9f3853da11c4394df934a140dc3cb652bf54ec338b5616"
+      "sha256": "255d1963399b7a164f9f3853da11c4394df934a140dc3cb652bf54ec338b5616",
+      "source_ranges": [
+        {
+          "source": "f3848ae680",
+          "start": 1.95,
+          "end": 14.84
+        }
+      ]
     },
     {
       "id": "reaction-pre-0-feedback",
@@ -86,7 +93,14 @@
       "end": 28.5,
       "duration": 11.09,
       "match_score": 1.0,
-      "sha256": "d6ab9cbf1995c6cb0efc8eaa7915c87e4e2bdab790f7d864c6eec1ceffd16ae4"
+      "sha256": "d6ab9cbf1995c6cb0efc8eaa7915c87e4e2bdab790f7d864c6eec1ceffd16ae4",
+      "source_ranges": [
+        {
+          "source": "f3848ae680",
+          "start": 17.41,
+          "end": 28.5
+        }
+      ]
     },
     {
       "id": "reaction-pre-1-question",
@@ -101,7 +115,14 @@
       "end": 45.45,
       "duration": 14.710000000000004,
       "match_score": 1.0,
-      "sha256": "fa8a2a004a41c5005f6d3b554d76e1329c024ff7b35849172e5f15682c3bf706"
+      "sha256": "fa8a2a004a41c5005f6d3b554d76e1329c024ff7b35849172e5f15682c3bf706",
+      "source_ranges": [
+        {
+          "source": "f3848ae680",
+          "start": 30.74,
+          "end": 45.45
+        }
+      ]
     },
     {
       "id": "reaction-pre-1-feedback",
@@ -116,7 +137,14 @@
       "end": 57.45,
       "duration": 9.400000000000006,
       "match_score": 1.0,
-      "sha256": "5b91f837297eab62c9024534c8f3926dc7a9d3ef3c064829f9e58668e273a9d4"
+      "sha256": "5b91f837297eab62c9024534c8f3926dc7a9d3ef3c064829f9e58668e273a9d4",
+      "source_ranges": [
+        {
+          "source": "f3848ae680",
+          "start": 48.05,
+          "end": 57.45
+        }
+      ]
     },
     {
       "id": "reaction-pre-2-question",
@@ -131,7 +159,14 @@
       "end": 75.3,
       "duration": 15.25,
       "match_score": 1.0,
-      "sha256": "d29099922383f0ee57b33f575c26a4e564bc083a476a2445dbe24b262c1535fb"
+      "sha256": "d29099922383f0ee57b33f575c26a4e564bc083a476a2445dbe24b262c1535fb",
+      "source_ranges": [
+        {
+          "source": "f3848ae680",
+          "start": 60.05,
+          "end": 75.3
+        }
+      ]
     },
     {
       "id": "reaction-pre-2-feedback",
@@ -146,7 +181,19 @@
       "end": 94.95,
       "duration": 16.789999999999992,
       "match_score": 1.0,
-      "sha256": "2c7c8b0d4d50ed9014114046e041d48f8b798b3e3a005a608290acb7032a45dc"
+      "sha256": "2c7c8b0d4d50ed9014114046e041d48f8b798b3e3a005a608290acb7032a45dc",
+      "source_ranges": [
+        {
+          "source": "f3848ae680",
+          "start": 78.16,
+          "end": 84.48
+        },
+        {
+          "source": "baf31e27cc",
+          "start": 0.0,
+          "end": 10.47
+        }
+      ]
     },
     {
       "id": "reaction-pre-3-question",
@@ -161,7 +208,14 @@
       "end": 113.55,
       "duration": 16.659999999999982,
       "match_score": 1.0,
-      "sha256": "9f7200a6e447f30908ef6dea0731bc46a85fc910e9a512c92d3934584669658b"
+      "sha256": "9f7200a6e447f30908ef6dea0731bc46a85fc910e9a512c92d3934584669658b",
+      "source_ranges": [
+        {
+          "source": "baf31e27cc",
+          "start": 12.41,
+          "end": 29.07
+        }
+      ]
     },
     {
       "id": "reaction-pre-3-feedback",
@@ -176,7 +230,14 @@
       "end": 122.65,
       "duration": 7.1299999999999955,
       "match_score": 1.0,
-      "sha256": "d037c72be9d65a3431873ad880e0bddce6e4cfaeea1790b017c30509d2ea3425"
+      "sha256": "d037c72be9d65a3431873ad880e0bddce6e4cfaeea1790b017c30509d2ea3425",
+      "source_ranges": [
+        {
+          "source": "baf31e27cc",
+          "start": 31.04,
+          "end": 38.17
+        }
+      ]
     },
     {
       "id": "reaction-guide-rust",
@@ -191,7 +252,14 @@
       "end": 145.5,
       "duration": 20.97999999999999,
       "match_score": 1.0,
-      "sha256": "9d5ea8268c99262da9acfe87bd8eb95309686c7cfcb8357e9002692ab74fc727"
+      "sha256": "9d5ea8268c99262da9acfe87bd8eb95309686c7cfcb8357e9002692ab74fc727",
+      "source_ranges": [
+        {
+          "source": "baf31e27cc",
+          "start": 40.04,
+          "end": 61.02
+        }
+      ]
     },
     {
       "id": "runtime-rust-question",
@@ -206,7 +274,14 @@
       "end": 157.8,
       "duration": 11.009999999999991,
       "match_score": 1.0,
-      "sha256": "0fbb64ea266e92435b70125aaaf95edb5a9fe983822cd2c90d1f017ff420a356"
+      "sha256": "0fbb64ea266e92435b70125aaaf95edb5a9fe983822cd2c90d1f017ff420a356",
+      "source_ranges": [
+        {
+          "source": "baf31e27cc",
+          "start": 62.31,
+          "end": 73.32
+        }
+      ]
     },
     {
       "id": "runtime-rust-feedback",
@@ -221,7 +296,14 @@
       "end": 172.48,
       "duration": 12.769999999999982,
       "match_score": 1.0,
-      "sha256": "b9238aba10b8a2cb99f9aa09c2a85a36aef2a9f0585ac50560522dafb26d8129"
+      "sha256": "b9238aba10b8a2cb99f9aa09c2a85a36aef2a9f0585ac50560522dafb26d8129",
+      "source_ranges": [
+        {
+          "source": "baf31e27cc",
+          "start": 75.23,
+          "end": 88.0
+        }
+      ]
     },
     {
       "id": "reaction-guide-atom-inference",
@@ -236,7 +318,19 @@
       "end": 192.9,
       "duration": 18.289999999999992,
       "match_score": 1.0,
-      "sha256": "edc6997da87e5627286709b3d1bf40ca087927742c77893eda8ce5cd0671c5f3"
+      "sha256": "edc6997da87e5627286709b3d1bf40ca087927742c77893eda8ce5cd0671c5f3",
+      "source_ranges": [
+        {
+          "source": "baf31e27cc",
+          "start": 90.13,
+          "end": 90.2
+        },
+        {
+          "source": "f8a40dab8c",
+          "start": 0.0,
+          "end": 18.22
+        }
+      ]
     },
     {
       "id": "runtime-atom-inference-question",
@@ -251,7 +345,14 @@
       "end": 206.5,
       "duration": 12.169999999999987,
       "match_score": 1.0,
-      "sha256": "5a457759e983242732c974352351f646b882f593d6141b22040eef62966b534f"
+      "sha256": "5a457759e983242732c974352351f646b882f593d6141b22040eef62966b534f",
+      "source_ranges": [
+        {
+          "source": "f8a40dab8c",
+          "start": 19.65,
+          "end": 31.82
+        }
+      ]
     },
     {
       "id": "runtime-atom-inference-feedback",
@@ -266,7 +367,14 @@
       "end": 220.25,
       "duration": 11.149999999999977,
       "match_score": 1.0,
-      "sha256": "1b9261a586a251313625c3a7497d50a217053d3b43fe23bbdaa44aecbb4a6180"
+      "sha256": "1b9261a586a251313625c3a7497d50a217053d3b43fe23bbdaa44aecbb4a6180",
+      "source_ranges": [
+        {
+          "source": "f8a40dab8c",
+          "start": 34.42,
+          "end": 45.57
+        }
+      ]
     },
     {
       "id": "reaction-guide-balance-inference",
@@ -281,7 +389,14 @@
       "end": 239.7,
       "duration": 17.22999999999996,
       "match_score": 1.0,
-      "sha256": "dd9a545f417415e52af15bf204a77ff5d802d2045c43c2f633356cc6220bd085"
+      "sha256": "dd9a545f417415e52af15bf204a77ff5d802d2045c43c2f633356cc6220bd085",
+      "source_ranges": [
+        {
+          "source": "f8a40dab8c",
+          "start": 47.79,
+          "end": 65.02
+        }
+      ]
     },
     {
       "id": "runtime-balance-inference-question",
@@ -296,7 +411,14 @@
       "end": 256.35,
       "duration": 14.970000000000027,
       "match_score": 1.0,
-      "sha256": "d5bc0861b7c91a58c09556370f0afb78d3e24f25264714efe0e0b2458e36af81"
+      "sha256": "d5bc0861b7c91a58c09556370f0afb78d3e24f25264714efe0e0b2458e36af81",
+      "source_ranges": [
+        {
+          "source": "f8a40dab8c",
+          "start": 66.7,
+          "end": 81.67
+        }
+      ]
     },
     {
       "id": "runtime-balance-inference-feedback",
@@ -311,7 +433,14 @@
       "end": 274.34,
       "duration": 15.609999999999957,
       "match_score": 1.0,
-      "sha256": "79f7f9e228dc4d1672df8a6dee6af9c05f2f78a33e149e6058869d7998199255"
+      "sha256": "79f7f9e228dc4d1672df8a6dee6af9c05f2f78a33e149e6058869d7998199255",
+      "source_ranges": [
+        {
+          "source": "f8a40dab8c",
+          "start": 84.05,
+          "end": 99.66
+        }
+      ]
     },
     {
       "id": "reaction-guide-equation-inference",
@@ -326,7 +455,14 @@
       "end": 292.1,
       "duration": 14.949999999999989,
       "match_score": 1.0,
-      "sha256": "8b2a1b1d4269fd04dcc1f2f2471b1e06aa531a814d7532f65ee74a4177ccf5aa"
+      "sha256": "8b2a1b1d4269fd04dcc1f2f2471b1e06aa531a814d7532f65ee74a4177ccf5aa",
+      "source_ranges": [
+        {
+          "source": "2ce2061410",
+          "start": 2.55,
+          "end": 17.5
+        }
+      ]
     },
     {
       "id": "runtime-equation-inference-question",
@@ -341,7 +477,14 @@
       "end": 309.75,
       "duration": 15.519999999999982,
       "match_score": 1.0,
-      "sha256": "64e4cfe4124365964ad75e2588a354daf32e89c352d8d87b93cdb9c45ac6408f"
+      "sha256": "64e4cfe4124365964ad75e2588a354daf32e89c352d8d87b93cdb9c45ac6408f",
+      "source_ranges": [
+        {
+          "source": "2ce2061410",
+          "start": 19.63,
+          "end": 35.15
+        }
+      ]
     },
     {
       "id": "runtime-equation-inference-feedback",
@@ -356,7 +499,14 @@
       "end": 324.4,
       "duration": 12.229999999999961,
       "match_score": 1.0,
-      "sha256": "a3d61e070b684aec0c5f671688b68d999ef1859a44b898edbdeb607a14482fe9"
+      "sha256": "a3d61e070b684aec0c5f671688b68d999ef1859a44b898edbdeb607a14482fe9",
+      "source_ranges": [
+        {
+          "source": "2ce2061410",
+          "start": 37.57,
+          "end": 49.8
+        }
+      ]
     },
     {
       "id": "reaction-guide-ammonia-inference",
@@ -371,7 +521,14 @@
       "end": 340.5,
       "duration": 14.049999999999955,
       "match_score": 1.0,
-      "sha256": "0c1cd45d7e02fa7d6ddf5bda85299e029c22a3946ff1233b1dd2d2844a074027"
+      "sha256": "0c1cd45d7e02fa7d6ddf5bda85299e029c22a3946ff1233b1dd2d2844a074027",
+      "source_ranges": [
+        {
+          "source": "2ce2061410",
+          "start": 51.85,
+          "end": 65.9
+        }
+      ]
     },
     {
       "id": "runtime-ammonia-inference-question",
@@ -386,7 +543,14 @@
       "end": 358.4,
       "duration": 15.92999999999995,
       "match_score": 1.0,
-      "sha256": "b274a6ee84ec449ce2ab0dc47f63f49ad2ffae57d191740dc5e8369f92d5c727"
+      "sha256": "b274a6ee84ec449ce2ab0dc47f63f49ad2ffae57d191740dc5e8369f92d5c727",
+      "source_ranges": [
+        {
+          "source": "2ce2061410",
+          "start": 67.87,
+          "end": 83.8
+        }
+      ]
     },
     {
       "id": "runtime-ammonia-inference-feedback",
@@ -401,7 +565,19 @@
       "end": 378.6,
       "duration": 18.22999999999996,
       "match_score": 1.0,
-      "sha256": "095f88220e9ee6bb2bf1d8a434701566fa8a37e4ddeb933287736d24e441ec9f"
+      "sha256": "095f88220e9ee6bb2bf1d8a434701566fa8a37e4ddeb933287736d24e441ec9f",
+      "source_ranges": [
+        {
+          "source": "2ce2061410",
+          "start": 85.77,
+          "end": 85.84
+        },
+        {
+          "source": "05c3befe4b",
+          "start": 0.0,
+          "end": 18.16
+        }
+      ]
     },
     {
       "id": "reaction-predict-balloon-question",
@@ -416,7 +592,14 @@
       "end": 398.5,
       "duration": 16.42999999999995,
       "match_score": 1.0,
-      "sha256": "1a17e64a74675bec45e63c93db0fb4430f14cae933886e89ff3913c9cc5d24ae"
+      "sha256": "1a17e64a74675bec45e63c93db0fb4430f14cae933886e89ff3913c9cc5d24ae",
+      "source_ranges": [
+        {
+          "source": "05c3befe4b",
+          "start": 21.63,
+          "end": 38.06
+        }
+      ]
     },
     {
       "id": "reaction-guide-balloon",
@@ -431,7 +614,14 @@
       "end": 420.95,
       "duration": 19.949999999999932,
       "match_score": 1.0,
-      "sha256": "6a5d3e01bf1375029b089d00cfe6c28c19ffd858e32d8929e2b4fc9059f86457"
+      "sha256": "6a5d3e01bf1375029b089d00cfe6c28c19ffd858e32d8929e2b4fc9059f86457",
+      "source_ranges": [
+        {
+          "source": "05c3befe4b",
+          "start": 40.56,
+          "end": 60.51
+        }
+      ]
     },
     {
       "id": "reaction-observation-balloon-question",
@@ -446,7 +636,14 @@
       "end": 433.6,
       "duration": 10.299999999999955,
       "match_score": 1.0,
-      "sha256": "5dd95835a47c6df8b310c8404d80ecd40c6b4ba5e2b7b3362b6dbe4bd466c31b"
+      "sha256": "5dd95835a47c6df8b310c8404d80ecd40c6b4ba5e2b7b3362b6dbe4bd466c31b",
+      "source_ranges": [
+        {
+          "source": "05c3befe4b",
+          "start": 62.86,
+          "end": 73.16
+        }
+      ]
     },
     {
       "id": "reaction-result-balloon",
@@ -461,7 +658,14 @@
       "end": 450.9,
       "duration": 13.549999999999898,
       "match_score": 1.0,
-      "sha256": "46b79fc7724a9f65aa6e05aa993a4bf33a97635164f7a83ebe4a17f04a5e74a6"
+      "sha256": "46b79fc7724a9f65aa6e05aa993a4bf33a97635164f7a83ebe4a17f04a5e74a6",
+      "source_ranges": [
+        {
+          "source": "05c3befe4b",
+          "start": 76.91,
+          "end": 90.46
+        }
+      ]
     },
     {
       "id": "reaction-predict-heat-question",
@@ -476,7 +680,14 @@
       "end": 467.6,
       "duration": 13.769999999999982,
       "match_score": 1.0,
-      "sha256": "eae3459b5a3dac4de8cddacddeb5fbd90ec3c3101b4fb424d185f5fb4794b655"
+      "sha256": "eae3459b5a3dac4de8cddacddeb5fbd90ec3c3101b4fb424d185f5fb4794b655",
+      "source_ranges": [
+        {
+          "source": "05c3befe4b",
+          "start": 93.39,
+          "end": 107.16
+        }
+      ]
     },
     {
       "id": "reaction-guide-heat",
@@ -491,7 +702,14 @@
       "end": 486.1,
       "duration": 15.249999999999943,
       "match_score": 1.0,
-      "sha256": "eaf59d5c55dc8893540cde7d1a60da78e0051090e893f5a5bf5c598e3643339a"
+      "sha256": "eaf59d5c55dc8893540cde7d1a60da78e0051090e893f5a5bf5c598e3643339a",
+      "source_ranges": [
+        {
+          "source": "05c3befe4b",
+          "start": 110.41,
+          "end": 125.66
+        }
+      ]
     },
     {
       "id": "reaction-observation-heat-question",
@@ -506,7 +724,14 @@
       "end": 498.2,
       "duration": 10.38999999999993,
       "match_score": 1.0,
-      "sha256": "3cf47d5f2910173037c9cf03c6c6c2ce0b6edea4687ac175972e4460db5b030a"
+      "sha256": "3cf47d5f2910173037c9cf03c6c6c2ce0b6edea4687ac175972e4460db5b030a",
+      "source_ranges": [
+        {
+          "source": "44bd06d4cd",
+          "start": 1.61,
+          "end": 12.0
+        }
+      ]
     },
     {
       "id": "reaction-result-heat",
@@ -521,7 +746,14 @@
       "end": 512.3,
       "duration": 10.519999999999925,
       "match_score": 1.0,
-      "sha256": "7505f9d078fd4c557f9c4fdc85869e5aede4e9eee91689bdaa4657d2f3f042b1"
+      "sha256": "7505f9d078fd4c557f9c4fdc85869e5aede4e9eee91689bdaa4657d2f3f042b1",
+      "source_ranges": [
+        {
+          "source": "44bd06d4cd",
+          "start": 15.58,
+          "end": 26.1
+        }
+      ]
     },
     {
       "id": "reaction-predict-iodine-question",
@@ -536,7 +768,14 @@
       "end": 528.1,
       "duration": 13.190000000000055,
       "match_score": 1.0,
-      "sha256": "4b09183294e393015ee73bc0f4a44a2153033e78a1f5db607dbdd622acb7abac"
+      "sha256": "4b09183294e393015ee73bc0f4a44a2153033e78a1f5db607dbdd622acb7abac",
+      "source_ranges": [
+        {
+          "source": "44bd06d4cd",
+          "start": 28.71,
+          "end": 41.9
+        }
+      ]
     },
     {
       "id": "reaction-guide-iodine",
@@ -551,7 +790,14 @@
       "end": 543.05,
       "duration": 12.159999999999968,
       "match_score": 1.0,
-      "sha256": "e0adf3b4050709680eafdb0c9cf9d12549be25f756095b4640c8aede78eda1d1"
+      "sha256": "e0adf3b4050709680eafdb0c9cf9d12549be25f756095b4640c8aede78eda1d1",
+      "source_ranges": [
+        {
+          "source": "44bd06d4cd",
+          "start": 44.69,
+          "end": 56.85
+        }
+      ]
     },
     {
       "id": "reaction-observation-iodine-question",
@@ -566,7 +812,14 @@
       "end": 557.0,
       "duration": 12.440000000000055,
       "match_score": 1.0,
-      "sha256": "5f692b1cdbc930e1baff9b02a78a25dd371123a7d154896a91dc8132ad1d650e"
+      "sha256": "5f692b1cdbc930e1baff9b02a78a25dd371123a7d154896a91dc8132ad1d650e",
+      "source_ranges": [
+        {
+          "source": "44bd06d4cd",
+          "start": 58.36,
+          "end": 70.8
+        }
+      ]
     },
     {
       "id": "reaction-result-iodine",
@@ -581,7 +834,14 @@
       "end": 571.95,
       "duration": 11.370000000000005,
       "match_score": 1.0,
-      "sha256": "5d97a30f8e07afdffab575f5be16209c9b8d31143de468d94605bed620872e6b"
+      "sha256": "5d97a30f8e07afdffab575f5be16209c9b8d31143de468d94605bed620872e6b",
+      "source_ranges": [
+        {
+          "source": "44bd06d4cd",
+          "start": 74.38,
+          "end": 85.75
+        }
+      ]
     },
     {
       "id": "reaction-predict-precipitate-question",
@@ -596,7 +856,19 @@
       "end": 587.5,
       "duration": 13.68999999999994,
       "match_score": 1.0,
-      "sha256": "9404cf9469d78150b7d388d58869d902da951a3cdbb8423c22a0375384c9349d"
+      "sha256": "9404cf9469d78150b7d388d58869d902da951a3cdbb8423c22a0375384c9349d",
+      "source_ranges": [
+        {
+          "source": "44bd06d4cd",
+          "start": 87.61,
+          "end": 94.84
+        },
+        {
+          "source": "bc91316224",
+          "start": 0.0,
+          "end": 6.46
+        }
+      ]
     },
     {
       "id": "reaction-guide-precipitate",
@@ -611,7 +883,14 @@
       "end": 601.25,
       "duration": 11.659999999999968,
       "match_score": 1.0,
-      "sha256": "6b91d79fe3703375eedf8b2781690d1c98c325b8afb1cd191fabc83b22a9ded1"
+      "sha256": "6b91d79fe3703375eedf8b2781690d1c98c325b8afb1cd191fabc83b22a9ded1",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 8.55,
+          "end": 20.21
+        }
+      ]
     },
     {
       "id": "reaction-observation-precipitate-question",
@@ -626,7 +905,14 @@
       "end": 613.55,
       "duration": 10.759999999999877,
       "match_score": 1.0,
-      "sha256": "dc7d0c4cdabbd5c9583befa4136f437cfc5686d50d5e617c9e7808d6c0d1692e"
+      "sha256": "dc7d0c4cdabbd5c9583befa4136f437cfc5686d50d5e617c9e7808d6c0d1692e",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 21.75,
+          "end": 32.51
+        }
+      ]
     },
     {
       "id": "reaction-result-precipitate",
@@ -641,7 +927,14 @@
       "end": 629.0,
       "duration": 11.389999999999986,
       "match_score": 1.0,
-      "sha256": "0f5b23e20d9a6bc40cea934cea7becd04667ecf7fa27785750c9b78691395920"
+      "sha256": "0f5b23e20d9a6bc40cea934cea7becd04667ecf7fa27785750c9b78691395920",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 36.57,
+          "end": 47.96
+        }
+      ]
     },
     {
       "id": "reaction-predict-cabbage-question",
@@ -656,7 +949,14 @@
       "end": 647.0,
       "duration": 15.25,
       "match_score": 1.0,
-      "sha256": "acf92164959247dcfa46df3ee9e1fe10a1b50e705145dca4a7bc80844838873b"
+      "sha256": "acf92164959247dcfa46df3ee9e1fe10a1b50e705145dca4a7bc80844838873b",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 50.71,
+          "end": 65.96
+        }
+      ]
     },
     {
       "id": "reaction-guide-cabbage",
@@ -671,7 +971,14 @@
       "end": 662.9,
       "duration": 13.6099999999999,
       "match_score": 1.0,
-      "sha256": "c7b2cef0429daf1c8d2a189bbea8d1729207a586c19ea57cb2b0b38bcff31b68"
+      "sha256": "c7b2cef0429daf1c8d2a189bbea8d1729207a586c19ea57cb2b0b38bcff31b68",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 68.25,
+          "end": 81.86
+        }
+      ]
     },
     {
       "id": "reaction-observation-cabbage-question",
@@ -686,7 +993,14 @@
       "end": 676.95,
       "duration": 11.700000000000045,
       "match_score": 1.0,
-      "sha256": "908f54406ec5d3503b9c8d4030df8cc6142cbd688c613e8d394fc4aed0eae442"
+      "sha256": "908f54406ec5d3503b9c8d4030df8cc6142cbd688c613e8d394fc4aed0eae442",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 84.21,
+          "end": 95.91
+        }
+      ]
     },
     {
       "id": "reaction-result-cabbage",
@@ -701,7 +1015,14 @@
       "end": 692.5,
       "duration": 11.969999999999914,
       "match_score": 1.0,
-      "sha256": "95c7bb07591a2fafa4bc0021e283eed0d354ebbd6cf7ebafea54b87b69e4e1fc"
+      "sha256": "95c7bb07591a2fafa4bc0021e283eed0d354ebbd6cf7ebafea54b87b69e4e1fc",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 99.49,
+          "end": 111.46
+        }
+      ]
     },
     {
       "id": "reaction-predict-flash-question",
@@ -716,7 +1037,14 @@
       "end": 709.0,
       "duration": 13.789999999999964,
       "match_score": 1.0,
-      "sha256": "b1aa0cae8fb7f811e13bd0b01565d918116c5dd5cacef74ef7c86787d727320d"
+      "sha256": "b1aa0cae8fb7f811e13bd0b01565d918116c5dd5cacef74ef7c86787d727320d",
+      "source_ranges": [
+        {
+          "source": "bc91316224",
+          "start": 114.17,
+          "end": 127.96
+        }
+      ]
     }
   ],
   "review": []

@@ -1,0 +1,340 @@
+[
+  {
+    "source": "0429",
+    "id": "compound-post11-question",
+    "ranges": [
+      [
+        0.2,
+        30.12
+      ]
+    ],
+    "text": "أي معادلة توازن تفاعل المغنيسيوم مع حمض الهيدروكلوريك؟ الخيار الأول: Mg + HCl → MgCl₂ + H₂. الخيار الثاني: Mg + 2HCl → MgCl₂ + H₂. الخيار الثالث: 2Mg + HCl → MgCl₂ + H₂.",
+    "postQuestion": "post11",
+    "afterGrading": false,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/compound-post11-question.mp3",
+    "duration": 29.976,
+    "sha256": "9b812b212857df214e6fe372bfc8b41c65d4c24f2c2ac98ba3540f3681b2b3f8"
+  },
+  {
+    "source": "0429",
+    "id": "compound-post11-feedback",
+    "ranges": [
+      [
+        32.04,
+        43.01
+      ]
+    ],
+    "text": "المعادلة الموزونة تحتاج إلى معامل اثنين أمام حمض الهيدروكلوريك، وتبقى معاملات المغنيسيوم وكلوريد المغنيسيوم والهيدروجين مساوية لواحد.",
+    "postQuestion": "post11",
+    "afterGrading": true,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/compound-post11-feedback.mp3",
+    "duration": 11.04,
+    "sha256": "5530861587ebd782f5e52b4dd9dbbd1b4bba64797611dcc294722c4ff9d2a778"
+  },
+  {
+    "source": "0429",
+    "id": "compound-post12-question",
+    "ranges": [
+      [
+        45.8,
+        60.43
+      ]
+    ],
+    "text": "أكمل نواتج تفاعل حمض الهيدروكلوريك مع هيدروكسيد الصوديوم. الخيار الأول: كلوريد الصوديوم والماء. الخيار الثاني: كلوريد الصوديوم فقط. الخيار الثالث: الهيدروجين والأكسجين.",
+    "postQuestion": "post12",
+    "afterGrading": false,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/compound-post12-question.mp3",
+    "duration": 14.688,
+    "sha256": "7b26d5d063fb1c7da3bb0552e51af3aff5300a95845fa2b8e01bff570368d7b9"
+  },
+  {
+    "source": "0429",
+    "id": "compound-post12-feedback",
+    "ranges": [
+      [
+        62.25,
+        66.58
+      ]
+    ],
+    "text": "ينتج ملح وماء من تفاعل التعادل في هذا المثال.",
+    "postQuestion": "post12",
+    "afterGrading": true,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/compound-post12-feedback.mp3",
+    "duration": 4.392,
+    "sha256": "c23334e60f5df99b3280de87be126d43af844d26758e1798e7da6077294affd0"
+  },
+  {
+    "source": "0429",
+    "id": "compound-post13-question",
+    "ranges": [
+      [
+        69.43,
+        91.53
+      ]
+    ],
+    "text": "أكمل تأين حمض الكبريتيك وفق النموذج المبسط. الخيار الأول: أيون هيدروجين موجب واحد وأيون كبريتات بشحنة سالبة واحدة. الخيار الثاني: غاز الهيدروجين ومجموعة الكبريتات دون شحنة. الخيار الثالث: أيونا هيدروجين موجبان وأيون كبريتات بشحنتين سالبتين.",
+    "postQuestion": "post13",
+    "afterGrading": false,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/compound-post13-question.mp3",
+    "duration": 22.152,
+    "sha256": "9f482714e5ad46e1fe901b4b1c99e0b2ae4db84f5e9b2f0194b4ed4517e7d21c"
+  },
+  {
+    "source": "0430",
+    "id": "fact-terraces",
+    "ranges": [
+      [
+        0,
+        14.136
+      ]
+    ],
+    "lesson": null,
+    "text": "تشكل المدرجات الزراعية الحجرية جزءًا من المشهد الثقافي لبتّير المسجل لدى اليونسكو. يوضح المكان ارتباط تصميم الأرض بالحياة الزراعية والموارد الطبيعية.",
+    "file": "assets/audio/teacher/compounds-20261130/fact-terraces.mp3",
+    "duration": 14.136,
+    "sha256": "67f041155a918f272bb18404cd0c2c511d9a7ab3ba47408fa28b3c70b2bd2c1a"
+  },
+  {
+    "source": "0429",
+    "id": "compound-post13-feedback",
+    "ranges": [
+      [
+        93.85,
+        103.02
+      ]
+    ],
+    "text": "تعطي ذرتا الهيدروجين أيوني هيدروجين موجبين، مع أيون كبريتات بشحنتين سالبتين، ويُحفظ مجموع الشحنة.",
+    "postQuestion": "post13",
+    "afterGrading": true,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/compound-post13-feedback.mp3",
+    "duration": 9.24,
+    "sha256": "d56dfa8865074f884a851f0604daaca848e729e1cbb363b4ca95b6fbb905e010"
+  },
+  {
+    "source": "0429",
+    "id": "compound-post14-question",
+    "ranges": [
+      [
+        105.32,
+        113.2
+      ]
+    ],
+    "text": "وازن معادلة تكوّن أكسيد الكالسيوم. ما المعامل أمام الكالسيوم والمعامل أمام أكسيد الكالسيوم؟",
+    "postQuestion": "post14",
+    "afterGrading": false,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/compound-post14-question.mp3",
+    "duration": 7.944,
+    "sha256": "e9582aee5ece0e8bd1d93ae1b51a8011e027685c0c167a4f9e86864d67d0d69b"
+  },
+  {
+    "source": "0431",
+    "id": "shared-lab-welcome",
+    "ranges": [
+      [
+        0,
+        11.17
+      ]
+    ],
+    "text": "أهلًا بك في مختبر اكتشف. اختر درسك وابدأ الاستكشاف. جميع الدروس متاحة لك، وتُحفظ رحلتك في حقيبة الإنجازات تلقائيًا.",
+    "lesson": "shared",
+    "page": null,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/shared-lab-welcome.mp3",
+    "duration": 11.232,
+    "sha256": "65d966bc2f06068aa6cddb744f8681752ed2ff6c976c7f7b6a4fd47b073762cf"
+  },
+  {
+    "source": "0431",
+    "id": "shared-transition",
+    "ranges": [
+      [
+        11.36,
+        17.46
+      ]
+    ],
+    "text": "هيا ننتقل إلى المحطة التالية. احتفظ بملاحظتك واربطها بالسؤال الجديد.",
+    "lesson": "reaction",
+    "page": 10,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/shared-transition.mp3",
+    "duration": 6.168,
+    "sha256": "651f818a0666109a64acbfdc31e65b2d4650190bc228d793e678c2e5df884003"
+  },
+  {
+    "source": "0431",
+    "id": "shared-hint",
+    "ranges": [
+      [
+        17.49,
+        25.45
+      ]
+    ],
+    "text": "راقب ما يتغير وما يبقى ثابتًا. غيّر عاملًا واحدًا، ثم استخدم الدليل لتفسير ما تراه.",
+    "lesson": "reaction",
+    "page": 10,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/shared-hint.mp3",
+    "duration": 8.016,
+    "sha256": "1c952245d6ffd034e3ae43eaf37a209e6f80109a3a34875c19826daba86c73af"
+  },
+  {
+    "source": "0431",
+    "id": "shared-retry",
+    "ranges": [
+      [
+        25.53,
+        33.94
+      ]
+    ],
+    "text": "فكّر مرة أخرى. راجع الملاحظة أو الرسم، وقارن بين الخيارات بهدوء. تستطيع المحاولة من جديد.",
+    "lesson": null,
+    "page": null,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/shared-retry.mp3",
+    "duration": 8.472,
+    "sha256": "acc50439d1cd5b8209f6ce1ef3ee820ba5bbfa8bfa1fb520891970cd6920ee1f"
+  },
+  {
+    "source": "0431",
+    "id": "shared-correct",
+    "ranges": [
+      [
+        34.13,
+        40.18
+      ]
+    ],
+    "text": "تفكير علمي متميز! لقد استندت إلى الدليل، وتوصلت إلى الإجابة الصحيحة.",
+    "lesson": null,
+    "page": null,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/shared-correct.mp3",
+    "duration": 6.12,
+    "sha256": "9666148aaf5f17539d1b38899a92179de362e5934cb2876c4092b43d3820093b"
+  },
+  {
+    "source": "0431",
+    "id": "shared-stars",
+    "ranges": [
+      [
+        40.4,
+        45.6
+      ]
+    ],
+    "text": "إنجاز علمي رائع! أُضيفت النجوم إلى حقيبة إنجازاتك.",
+    "lesson": null,
+    "page": null,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/shared-stars.mp3",
+    "duration": 5.256,
+    "sha256": "f07f9d8802bf1835f5ffee7e2f289ceed8ac268551b776c969aacf03072707eb"
+  },
+  {
+    "source": "0431",
+    "id": "shared-medal",
+    "ranges": [
+      [
+        46.05,
+        50.93
+      ]
+    ],
+    "text": "اكتشاف مذهل! حصلت على وسام جديد في رحلتك العلمية.",
+    "lesson": null,
+    "page": null,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/shared-medal.mp3",
+    "duration": 4.944,
+    "sha256": "0649a3505a6c78852c4fa4bc23593f20ae2809524f5d7617141d93e093cd44a8"
+  },
+  {
+    "source": "0431",
+    "id": "shared-lesson",
+    "ranges": [
+      [
+        51.38,
+        57.76
+      ]
+    ],
+    "text": "لقد أبدعت! أتممت مهمات هذا الدرس، وقطعت خطوة جديدة نحو الإتقان.",
+    "lesson": null,
+    "page": null,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/shared-lesson.mp3",
+    "duration": 6.432,
+    "sha256": "1a92decf2d3be6614ee3173acb079a7c48beb26094f1003e480636d2b7760248"
+  },
+  {
+    "source": "0431",
+    "id": "fact-battir",
+    "ranges": [
+      [
+        59.75,
+        77.23
+      ]
+    ],
+    "text": "من فلسطين نكتشف اليوم مدرّجات بتّير. تتجاور المدرّجات الحجرية المزروعة بالزيتون والعنب مع أراضٍ تُروى عبر قنوات تغذّيها ينابيع جوفية. مثال فلسطيني يربط البيئة بالمعرفة الزراعية.",
+    "lesson": null,
+    "page": null,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/fact-battir.mp3",
+    "duration": 17.544,
+    "sha256": "4128592e66c2e41a8496fe6ec45fcbb9e83a6e450da7e1a8115d5b13236e9d48"
+  },
+  {
+    "source": "0431",
+    "id": "fact-battir-water",
+    "ranges": [
+      [
+        80.25,
+        91.85
+      ]
+    ],
+    "text": "يرتبط نظام الري التقليدي في بتّير بتوزيع الماء بين العائلات. حفظ الماء لا يعتمد على الأدوات وحدها، بل على تنظيم استخدام المورد المشترك أيضًا.",
+    "lesson": null,
+    "page": null,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/fact-battir-water.mp3",
+    "duration": 11.664,
+    "sha256": "33970f93e12394149f9e6020fdfc3625f490264606281c98e237fe90dac1d11e"
+  },
+  {
+    "source": "0431",
+    "id": "fact-nayfeh",
+    "ranges": [
+      [
+        93.9,
+        106.49
+      ]
+    ],
+    "text": "الفيزيائي الفلسطيني منير نايفة باحث في الفيزياء الذرية وتقنية النانو. استضافته جامعة بيرزيت عام 2017 في محاضرة عن تطبيقات النانو.",
+    "lesson": null,
+    "page": null,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/fact-nayfeh.mp3",
+    "duration": 12.648,
+    "sha256": "4cdee94c9f46f583a75f6f91c8b8141b6641da0d7b97746bcb62cd2577ad15e9"
+  },
+  {
+    "source": "0431",
+    "id": "fact-nanoscale",
+    "ranges": [
+      [
+        109.55,
+        117.048
+      ]
+    ],
+    "text": "تتناول أبحاث منير نايفة في جامعة إلينوي البُنى النانوية من السيليكون وتفاعلات الضوء والمادة.",
+    "lesson": null,
+    "page": null,
+    "manualOnly": true,
+    "file": "assets/audio/teacher/compounds-20261130/fact-nanoscale.mp3",
+    "duration": 7.512,
+    "sha256": "97d7189636f3fe9b6a8e6669df2294d963ff8dd56b3df42b189d8e3f66196fcd"
+  }
+]
