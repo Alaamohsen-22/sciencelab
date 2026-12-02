@@ -1,11 +1,11 @@
 /* Durable, idempotent rewards. Scientific marks and certificate rules stay in their engines. */
 const LabAchievements = (() => {
-  const CONFIG = Object.freeze({task:5,answer:2,experiment:10,lesson:15,mastery:20});
+  const CONFIG = Object.freeze({task:5,answer:2,experiment:10,lesson:15,mastery:20,game:3});
   const LESSONS = {reaction:'التفاعل الكيميائي ودلالاته',bonds:'الروابط الكيميائية',compounds:'أنواع المركبات الكيميائية'};
   const LEVELS = [[0,'المستكشف المبتدئ'],[35,'المستكشف النشط'],[100,'الباحث العلمي'],[200,'عالم التجارب'],[350,'خبير المختبر'],[550,'بطل الاكتشاف']];
   const EXPERIMENTS = {reaction:['rust','balloon','heat','iodine','precipitate','cabbage','flash'],bonds:['lif','mgcl2','h2','o2','ch4'],compounds:['acid-paper','acid-current','hydrogen','base-paper','base-current','neutral','oxide']};
   const NAMES={rust:'تكوّن الصدأ',balloon:'الخارصين والبالون',heat:'حرارة وغاز',iodine:'تغيّر اللون',precipitate:'تشكّل راسب',cabbage:'الكاشف الطبيعي',flash:'إنتاج وميض',lif:'تكوين LiF',mgcl2:'تكوين MgCl₂',h2:'تكوين H₂',o2:'تكوين O₂',ch4:'تكوين CH₄',hcl:'تكوين HCl','acid-paper':'الحموض ودوار الشمس','acid-current':'توصيل الحموض',hydrogen:'الكشف الرقمي عن الهيدروجين','base-paper':'القواعد ودوار الشمس','base-current':'توصيل القواعد',neutral:'التعادل وبلورات الملح',oxide:'تكوّن الأكاسيد'};
-  const BADGES=[['first','وسام أول اكتشاف','أول إنجاز تعليمي'],['experiments','وسام عالم التجارب','تنفيذ خمس تجارب'],['thinking','وسام التفكير العلمي','عشر إجابات صحيحة'],['persistence','وسام المثابرة','تصحيح خطأ أو تحسين نتيجة'],['mastery','وسام الإتقان','تحقيق معيار الإتقان الأصلي'],['hero','وسام بطل المختبر','إتمام الدروس الثلاثة']];
+  const BADGES=[['first','وسام أول اكتشاف','أول إنجاز تعليمي'],['experiments','وسام عالم التجارب','تنفيذ خمس تجارب'],['thinking','وسام التفكير العلمي','عشر إجابات صحيحة'],['persistence','وسام المثابرة','تصحيح خطأ أو تحسين نتيجة'],['mastery','وسام الإتقان','تحقيق معيار الإتقان الأصلي'],['hero','وسام بطل المختبر','إتمام الدروس الثلاثة'],['games','وسام مستكشف الألعاب العلمية','إكمال الألعاب العلمية الثلاث']];
   let displayedTotal=0,deferHUDUntil=0;let ledger,storageKey='',studentName='',scheduled=false,lastWrong='',lastWrongTime=0,saveWarning=false;
   const empty=()=>({version:2,awards:{},tests:[],certificates:{},wrong:{},stations:{}});
   const safeName=()=>{try{return ((typeof student==='string'&&student.trim())||sessionStorage.getItem('lab-student')||document.querySelector('#cover-student')?.value||'').trim().slice(0,70);}catch{return '';}};
@@ -29,7 +29,7 @@ const LabAchievements = (() => {
   }
   function has(id){return !!ledger.awards[id]||id.startsWith('test:')&&ledger.tests.some(t=>'test:'+t.lesson+':'+t.key===id);}
   function progress(id){const all=requirements(id);return Math.round(all.filter(has).length/all.length*100);}
-  function badges(){const list=entries();return new Set([...(list.length?['first']:[]),...(list.filter(a=>a.kind==='experiment').length>=5?['experiments']:[]),...(list.filter(a=>a.kind==='answer').length>=10?['thinking']:[]),...(Object.values(ledger.wrong).some(v=>v.solved)||ledger.tests.some((t,i,a)=>a.slice(0,i).some(p=>p.lesson===t.lesson&&p.key===t.key&&p.score<t.score))?['persistence']:[]),...(list.some(a=>a.kind==='mastery')?['mastery']:[]),...(Object.keys(LESSONS).every(id=>ledger.awards['lesson:'+id])?['hero']:[])]);}
+  function badges(){const list=entries();return new Set([...(list.length?['first']:[]),...(list.filter(a=>a.kind==='experiment').length>=5?['experiments']:[]),...(list.filter(a=>a.kind==='answer').length>=10?['thinking']:[]),...(Object.values(ledger.wrong).some(v=>v.solved)||ledger.tests.some((t,i,a)=>a.slice(0,i).some(p=>p.lesson===t.lesson&&p.key===t.key&&p.score<t.score))?['persistence']:[]),...(list.some(a=>a.kind==='mastery')?['mastery']:[]),...(Object.keys(LESSONS).every(id=>ledger.awards['lesson:'+id])?['hero']:[]),...(Object.keys(LESSONS).every(id=>has('game:'+id))?['games']:[])]);}
   function finish(lesson,origin){
     // Completing optional rewards never changes scientific marks or unlocks content.
     if(progress(lesson)===100)award('lesson:'+lesson,'lesson',lesson,'إكمال '+LESSONS[lesson],origin);
@@ -117,5 +117,9 @@ const LabAchievements = (() => {
   window.addEventListener('storage',e=>{if(e.key===storageKey){ledger=read();schedule();}});
   new MutationObserver(schedule).observe(document.querySelector('#app'),{childList:true,subtree:true});
   document.addEventListener('lab-reward-earned',e=>{const quiet=document.body.classList.contains('phase1-reduced')||matchMedia('(prefers-reduced-motion:reduce)').matches;if(!quiet){displayedTotal=e.detail.before;deferHUDUntil=performance.now()+3800;setTimeout(schedule,3820);}});document.addEventListener('lab-star-arrived',()=>{deferHUDUntil=0;schedule();});document.addEventListener('lab-achievements-change',schedule);refresh();
-  return {CONFIG,LEVELS,badgeArt:badgeSVG,openBag,refresh:schedule,snapshot(){load();return JSON.parse(JSON.stringify({...ledger,total:total(),progress:Object.fromEntries(Object.keys(LESSONS).map(id=>[id,progress(id)])),badges:[...badges()]}));}};
+  function completeGame(lesson){
+    if(!Object.hasOwn(LESSONS,lesson))return false;
+    return award('game:'+lesson,'game',lesson,'التحدي العلمي · '+LESSONS[lesson]);
+  }
+  return {CONFIG,LEVELS,badgeArt:badgeSVG,openBag,refresh:schedule,completeGame,snapshot(){load();return JSON.parse(JSON.stringify({...ledger,total:total(),progress:Object.fromEntries(Object.keys(LESSONS).map(id=>[id,progress(id)])),badges:[...badges()]}));}};
 })();
