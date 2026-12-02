@@ -2,7 +2,7 @@ const TeacherGuideEntry = (() => {
   const icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10v10M3 9v9c3-.7 6 0 9 2 3-2 6-2.7 9-2V9M2 6l10-4 10 4-10 4L2 6Z"/><path d="M7 8v3c2 1.5 8 1.5 10 0V8"/></svg>';
 
   function home() {
-    return `<header class="teacher-guide-home-bar"><a class="teacher-guide-entry" data-effect-silent href="teacher-guide/">${icon}دليل المعلم</a>${ScienceGamesEntry.home()}</header>`;
+    return `<header class="teacher-guide-home-bar"><a class="teacher-guide-entry" data-effect-silent href="teacher-guide/">${icon}دليل المعلم</a></header>`;
   }
 
   function lesson(id) {

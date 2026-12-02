@@ -109,7 +109,11 @@ async function compounds(page, drag) {
 async function checkEntry(page) {
   await page.goto(base.href);
   assert(await page.getByRole('link',{name:'دليل المعلم',exact:true}).isVisible());
-  await page.getByRole('link',{name:'عالم الألعاب العلمية',exact:true}).click();
+  assert.equal(await page.getByRole('link',{name:'عالم الألعاب العلمية',exact:true}).count(), 0);
+  await page.locator('#cover-student').fill('مستكشف الألعاب');
+  await page.locator('#begin').click();
+  await page.locator('#lesson-catalog .lesson-cards + .catalog-games')
+    .getByRole('link',{name:'عالم الألعاب العلمية',exact:true}).click();
   await page.locator('#game-filter').waitFor();
   await page.locator('#game-filter').selectOption('reaction');
   assert.equal(await page.locator('.game-card:visible').count(),1);

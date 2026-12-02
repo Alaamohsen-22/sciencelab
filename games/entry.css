@@ -26,3 +26,8 @@
   background: #b9273e;
 }
 .science-game-dialog { width: min(1260px, calc(100% - 20px)); height: min(920px, calc(100% - 20px)); }
+.catalog-games {
+  display: flex;
+  justify-content: center;
+  margin-block-start: 1rem;
+}
