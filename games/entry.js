@@ -1,8 +1,5 @@
 const ScienceGamesEntry = (() => {
   const icon = '<span class="science-game-icon" aria-hidden="true"></span>';
-  function home() {
-    return `<a class="teacher-guide-entry science-game-entry" data-effect-silent href="games/">${icon}عالم الألعاب العلمية</a>`;
-  }
   function lesson(id) {
     return `<a class="teacher-guide-entry science-game-entry" data-effect-silent data-game-entry aria-haspopup="dialog" href="games/?game=${id}">${icon}تحدٍّ علمي</a>`;
   }
@@ -37,5 +34,5 @@ const ScienceGamesEntry = (() => {
     dialog.showModal();
   });
 
-  return {home, lesson};
+  return {lesson};
 })();

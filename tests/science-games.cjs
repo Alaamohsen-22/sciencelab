@@ -109,11 +109,31 @@ async function compounds(page, drag) {
 async function checkEntry(page) {
   await page.goto(base.href);
   assert(await page.getByRole('link',{name:'دليل المعلم',exact:true}).isVisible());
-  assert.equal(await page.getByRole('link',{name:'عالم الألعاب العلمية',exact:true}).count(), 0);
+  assert.equal(await page.getByText('عالم الألعاب التعليمية',{exact:true}).count(), 0);
+  assert.equal(await page.locator('.teacher-guide-home-bar a[href="games/"]').count(), 0);
   await page.locator('#cover-student').fill('مستكشف الألعاب');
   await page.locator('#begin').click();
-  await page.locator('#lesson-catalog .lesson-cards + .catalog-games')
-    .getByRole('link',{name:'عالم الألعاب العلمية',exact:true}).click();
+  const grid = page.locator('#lesson-catalog .p1-map');
+  const card = grid.locator('.lesson-card.p1-station[data-catalog-card="games"]');
+  const lesson = grid.locator('.lesson-card.p1-station[data-catalog-card="bonds"]');
+  await card.waitFor();
+  assert.deepEqual(await grid.locator('.lesson-card h3').allTextContents(), [
+    'الروابط الكيميائية', 'التفاعل الكيميائي ودلالاته', 'أنواع المركبات الكيميائية', 'عالم الألعاب التعليمية'
+  ]);
+  assert(await card.locator('.p1-station-art svg.games .p1-station-tools').isVisible());
+  const [cardBox,lessonBox,previousBox] = await Promise.all([
+    card.boundingBox(), lesson.boundingBox(),
+    grid.locator('[data-catalog-card="compounds"]').boundingBox()
+  ]);
+  assert(cardBox.y >= previousBox.y + previousBox.height);
+  assert(Math.abs(cardBox.width - lessonBox.width) < 1);
+  assert(Math.abs(cardBox.height - lessonBox.height) < 1);
+  for (const prop of ['background','borderRadius','boxShadow','padding','transition']) {
+    assert.equal(await card.evaluate((node,p) => getComputedStyle(node)[p],prop),
+      await lesson.evaluate((node,p) => getComputedStyle(node)[p],prop),prop);
+  }
+  if (page.viewportSize().width >= 1000) await card.locator('.p1-station-art').click();
+  else await card.getByRole('button',{name:'عالم الألعاب التعليمية'}).press('Enter');
   await page.locator('#game-filter').waitFor();
   await page.locator('#game-filter').selectOption('reaction');
   assert.equal(await page.locator('.game-card:visible').count(),1);

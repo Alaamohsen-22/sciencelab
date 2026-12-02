@@ -26,8 +26,9 @@
   background: #b9273e;
 }
 .science-game-dialog { width: min(1260px, calc(100% - 20px)); height: min(920px, calc(100% - 20px)); }
-.catalog-games {
-  display: flex;
-  justify-content: center;
-  margin-block-start: 1rem;
+#lesson-catalog .lesson-cards { grid-auto-rows: 1fr; }
+.lesson-card[data-catalog-card="games"] { cursor: pointer; }
+.lesson-card[data-catalog-card="games"] button { margin-block-start: auto; }
+@media (min-width: 1001px) {
+  .p1-map > [data-catalog-card="games"] { grid-column: 2; }
 }
