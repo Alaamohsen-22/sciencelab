@@ -1,0 +1,32 @@
+/* Zoom viewer */
+.zv-dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;padding:0;border:0;background:#fffdf7;color:#1f2d29;flex-direction:column}
+.zv-dialog[open]{display:flex}
+.zv-dialog::backdrop{background:#10271ecc}
+.zv-bar{display:flex;gap:10px;align-items:center;padding:10px 12px;border-bottom:3px solid #14835a;background:#f2faf5;flex:0 0 auto}
+.zv-bar button{min-width:48px;min-height:48px;font-size:22px;padding:6px 16px}
+.zv-bar .zv-close{margin-inline-start:auto;font-size:16px}
+.zv-level{font-weight:bold;min-width:52px;text-align:center;direction:ltr}
+.zv-stage{flex:1 1 auto;overflow:auto;direction:ltr;touch-action:pan-x pan-y pinch-zoom;-webkit-overflow-scrolling:touch;padding:12px}
+.zv-clone{max-height:none!important;overflow:visible!important;border:0!important;margin:0 auto}
+.zv-clone svg,.zv-clone .bond-diagram,.zv-clone .cp-svg{display:block;width:100%!important;max-width:none!important;max-height:none!important;height:auto}
+.zv-clone .bond-symbol{font-size:24px}
+/* Palestinian identity, softer shapes */
+:root{--tatreez:repeating-linear-gradient(90deg,#b9273e 0 10px,#fff 10px 14px,#08794e 14px 24px,#fff 24px 28px,#202923 28px 38px,#fff 38px 42px)}
+body button{border-radius:16px;padding:11px 24px;font-weight:700;letter-spacing:.2px;border:0;background:linear-gradient(160deg,#cf3a52,#a81e34);box-shadow:inset 0 1px 0 #ffffff55,0 4px 0 #7d1426,0 8px 14px #7d142633}
+body .secondary,body button.secondary{background:linear-gradient(#fff,#ecf6f0);color:#1f5638;border:2px solid #9fcbb0;box-shadow:inset 0 1px 0 #fff,0 3px 0 #a9cdb7,0 6px 12px #1f56381a}
+body button:active{transform:translateY(3px);box-shadow:0 1px 0 #7d1426}
+body .secondary:active{box-shadow:0 0 0 #a9cdb7}
+body button:disabled{opacity:.55;box-shadow:none}
+.bond-diagram-toolbar button,[data-zoom],[data-zoom-practice],[data-hcl-zoom]{display:inline-flex;align-items:center;gap:8px;min-height:46px}
+[data-zoom]::before,[data-zoom-practice]::before,[data-hcl-zoom]::before{content:"⤢";font-size:20px;line-height:1}
+.card,.lesson-card,.bond-map,.cp-map{border-radius:22px;position:relative;border-top:0!important}
+.card::before,.lesson-card::before{content:"";display:block;height:7px;margin:-1px -1px 12px;border-radius:22px 22px 0 0;background:var(--tatreez);opacity:.9}
+.card.bond-practice::before,.card.bond-check::before{height:6px}
+.topbar{border-bottom:0;position:relative}
+.topbar::before{content:"";position:absolute;inset-inline:0;bottom:0;height:6px;background:var(--tatreez)}
+.answer-tile{border-radius:18px!important}
+.nav button,.steps button{border-radius:16px}
+.steps button.active{box-shadow:0 4px 0 #801426,0 8px 14px #80142633}
+.badge{border-radius:999px}
+@media(max-width:700px){body button{padding:11px 18px}.zv-bar{gap:6px}}
+@media(prefers-reduced-motion:reduce){body button{transition:none}}
