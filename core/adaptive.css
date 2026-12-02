@@ -1,0 +1,21 @@
+/* Adaptive learning paths: level badge and adaptive cards. */
+.adaptive-badge{position:fixed;inset-inline-start:14px;inset-block-end:14px;z-index:90;display:flex;align-items:center;gap:8px;background:#fffdf4f2;border:1px solid #b6d8cb;border-radius:999px;padding:8px 16px;box-shadow:0 6px 18px #203d3b22;font-size:17px;font-weight:700;color:#17462f;line-height:1.4;max-width:calc(100vw - 28px)}
+.adaptive-badge[hidden]{display:none}
+.adaptive-badge-dot{width:12px;height:12px;border-radius:50%;flex:none;background:#e0a32e}
+.adaptive-badge[data-level="1"] .adaptive-badge-dot{background:#ce7a3c}
+.adaptive-badge[data-level="2"] .adaptive-badge-dot{background:#e0a32e}
+.adaptive-badge[data-level="3"] .adaptive-badge-dot{background:#126b48}
+.adaptive-badge-change{font-size:14px;font-weight:600;color:#0e7a55;border-inline-start:1px solid #b6d8cb;padding-inline-start:8px}
+.adaptive-pulse{animation:adaptive-pulse .9s ease-out}
+@keyframes adaptive-pulse{0%{transform:scale(1)}35%{transform:scale(1.07)}100%{transform:scale(1)}}
+.adaptive-review{border-inline-start:5px solid #e0a32e;background:#fffaf0}
+.adaptive-challenge{border-inline-start:5px solid #126b48;background:#f2faf5}
+.adaptive-reveal{border-inline-start:5px solid #149bba;background:#f2fafc}
+.adaptive-summary{border-inline-start:5px solid #7049b5;background:#f8f5fd}
+.adaptive-note{font-size:15px;color:#4f627b}
+.adaptive-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.adaptive-challenge-feedback{margin:10px 0 0;font-size:17px;line-height:1.8}
+.adaptive-placement-form{display:grid;gap:6px}
+@media(max-width:700px){.adaptive-badge{font-size:15px;padding:6px 12px;inset-inline-start:10px;inset-block-end:10px}}
+@media(prefers-reduced-motion:reduce){.adaptive-pulse{animation:none}}
+@media print{.adaptive-badge{display:none!important}}
