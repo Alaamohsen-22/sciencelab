@@ -16,3 +16,5 @@
 .cover .cover-teacher.cover-supervisor{margin-top:-4px}
 .cover-break{flex-basis:100%;height:0;width:100%}
 .p2-cover-heading .cover-teacher.cover-supervisor{display:block;width:fit-content;margin:0 auto 12px}.p2-cover-heading .cover-break{display:none}
+
+.cover h1 .tagline,.p2-cover-heading h1 .tagline{display:block;font-size:.3em;font-weight:700;line-height:1.5;letter-spacing:0;margin-top:6px;color:#126B48;text-shadow:none}
