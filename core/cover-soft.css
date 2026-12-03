@@ -10,7 +10,7 @@ body:has(main.cover) .topbar{border-bottom:1px solid #dcebe1!important;backgroun
 /* buttons: soft glow instead of hard offset shadow */
 body .cover #begin,body .p1-cover #begin{background:linear-gradient(125deg,#d2404c,#b0273d)!important;border:0!important;border-radius:18px;box-shadow:0 12px 28px rgba(206,48,60,.28)!important;transition:transform .25s,box-shadow .25s}
 body .cover #begin:hover{box-shadow:0 16px 34px rgba(206,48,60,.34)!important;transform:translateY(-2px)}
-body .audio-listen,body .cover .welcome-toggle,body .cover .p1-motion,body .p1-cover .p1-motion,body .teacher-guide-entry,body .cover .p2-cover-bottom button{
+body .audio-listen,body .cover .welcome-toggle,body .cover .p1-motion,body .p1-cover .p1-motion,body .teacher-guide-entry,body .cover .p2-cover-bottom button:not(#begin){
  box-shadow:0 8px 20px rgba(35,78,53,.10)!important;border:1px solid rgba(180,210,190,.7)!important;border-radius:999px;background:linear-gradient(135deg,#fff,#eef8f1)!important;color:#28583e}
 body .teacher-guide-entry{border-radius:18px}
 /* cards and portrait */
@@ -32,3 +32,23 @@ html.sx-reduce main.cover>*{animation:none}
 @media(prefers-reduced-motion:reduce){body main.cover>*{animation:none}}
 body .teacher-guide-home-bar{border-bottom:1px solid #dcebe1!important;background:linear-gradient(180deg,rgba(255,253,247,.95),rgba(246,251,247,.9))!important;box-shadow:0 8px 24px rgba(35,78,53,.06)}
 body main.cover button:not(#begin){box-shadow:0 8px 20px rgba(35,78,53,.10)!important;border-color:rgba(180,210,190,.7)!important}
+
+/* ---- Compact cover: the intro already shows the big title/photo, so here they are miniatures ---- */
+body main.cover.p1-cover{padding:22px 16px 18px!important;gap:12px!important;min-height:0}
+body main.cover.p1-cover>div:first-child{padding-top:4px!important;display:flex;flex-direction:column;align-items:center;gap:2px}
+body main.cover.p1-cover>div:first-child>.badge,body main.cover.p1-cover .lead,body main.cover.p1-cover .tagline{display:none!important}
+body main.cover.p1-cover h1{font-size:clamp(30px,8vw,40px)!important;margin:0!important;line-height:1.3!important}
+body main.cover.p1-cover .cover-teacher{font-size:13px!important;margin:0!important;padding-block:0;border-inline-start-width:3px;line-height:1.7}
+body main.cover.p1-cover .welcome-card{display:flex!important;flex-direction:row!important;align-items:center;justify-content:center;gap:14px;padding:12px 18px!important;border-radius:999px!important;max-width:min(430px,100%)!important;margin-inline:auto!important}
+body main.cover.p1-cover .welcome-card::before,body main.cover.p1-cover .welcome-card::after{display:none!important}
+body main.cover.p1-cover .teacher-portrait{width:84px!important;max-width:84px!important;flex:none;margin:0!important;padding:4px!important;border-radius:50%!important}
+body main.cover.p1-cover .teacher-portrait::before,body main.cover.p1-cover .teacher-portrait::after,body main.cover.p1-cover .portrait-note{display:none!important}
+body main.cover.p1-cover .teacher-portrait img{border-radius:50%!important;aspect-ratio:1/1;object-fit:cover;object-position:50% 18%;border-width:3px!important;width:100%;height:auto}
+body main.cover.p1-cover .welcome-message{display:flex;flex-direction:column;align-items:flex-start;gap:0}
+body main.cover.p1-cover .welcome-message>.badge,body main.cover.p1-cover #welcome-title,body main.cover.p1-cover .welcome-message>p{display:none!important}
+body main.cover.p1-cover .compact-welcome{margin:0!important}
+body main.cover.p1-cover .p2-cover-bottom>p:not(.eyebrow),body main.cover.p1-cover .p2-cover-bottom>.eyebrow{display:none!important}
+body main.cover.p1-cover .student-entry{margin-top:0!important}
+body main.cover.p1-cover .badge{display:none!important}
+body main.cover.p1-cover .compact-welcome .welcome-toggle{white-space:nowrap;font-size:13.5px;padding:6px 12px;min-height:44px;margin:0}
+body main.cover.p1-cover #begin{color:#fff!important}
