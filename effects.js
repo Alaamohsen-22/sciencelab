@@ -28,7 +28,7 @@ const Effects=(()=>{
   if(!enabled)return;
   try{
    if(!context){context=new (window.AudioContext||window.webkitAudioContext)();
-    ready=Promise.all(['click','error','success'].map(async kind=>{try{buffers[kind]=await decode(`assets/sounds/${kind}.wav`);}catch{}}));
+    ready=Promise.all(['click','error','success'].map(async kind=>{try{buffers[kind]=await decode(`assets/sounds/${kind}.wav?v=20261203-soft`);}catch{}}));
     rewardsReady=(async()=>{try{const response=await fetch('assets/audio/rewards/manifest.json?v=20261201-clean');if(!response.ok)return;const list=await response.json();await Promise.all(/* P2:start */(window.RazanRewardPool||/* P2:end */list/* P2:start */)/* P2:end */.map(async item=>{try{const buffer=await decode(/* P2:start */item.sourceFile||window.NarrationAssets?.['reward-'+item.id]?.file||/* P2:end */`assets/audio/rewards/${item.file}`);rewards.push({...item,buffer});}catch{}}));}catch{}})();
    }
    if(context.state==='suspended')context.resume().catch(()=>{});

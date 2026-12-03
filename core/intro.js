@@ -6,7 +6,7 @@
  let calm=false;try{calm=matchMedia('(prefers-reduced-motion:reduce)').matches||!!JSON.parse(localStorage.getItem('lab-settings-v1')||'{}').reduce;}catch{}
  const bar=el.querySelector('.bar i'),msg=el.querySelector('.msg'),prog=el.querySelector('.bar'),t0=performance.now();
  const MIN=calm?500:3600;let loaded=document.readyState==='complete',pct=0,done=false;
- const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+ const ar=n=>String(n);
  if(!loaded)addEventListener('load',()=>{loaded=true;});
  /* warm the images the cover shows */
  try{const i=new Image();i.src='assets/welcome-teacher.png';}catch{}
