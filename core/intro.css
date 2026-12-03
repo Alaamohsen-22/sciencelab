@@ -45,11 +45,3 @@ html.sx-introing,html.sx-introing body{overflow:hidden}
 #sx-intro.welcome .msg{font-size:19px;font-weight:800;color:#ba263d;animation:sxi-up .6s both}
 html.sx-reduce #sx-intro *,html.sx-reduce #sx-intro{animation-duration:.01s!important;animation-delay:0s!important}
 @media(prefers-reduced-motion:reduce){#sx-intro *{animation-duration:.01s!important;animation-delay:0s!important}}
-
-/* step button */
-#sx-intro .enter{margin:10px auto 0;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:200px;min-height:50px;padding:10px 28px;border:0;border-radius:18px;font-family:inherit;font-size:18px;font-weight:800;color:#fff;
- background:linear-gradient(125deg,#ce303c,#a91e32);box-shadow:0 12px 28px rgba(206,48,60,.28);animation:sxi-up .6s .1s both,sxi-pulse 2.4s .9s ease-in-out infinite}
-#sx-intro .enter[hidden]{display:none}
-#sx-intro .enter:focus-visible{outline:3px solid #126B48;outline-offset:3px}
-#sx-intro.ready .bar{display:none}
-@keyframes sxi-pulse{50%{box-shadow:0 14px 34px rgba(206,48,60,.42);transform:translateY(-2px)}}
