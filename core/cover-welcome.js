@@ -18,12 +18,13 @@
  function stop(){if(song){try{song.pause();}catch{}}done=true;disarm();}
  function start(){
   if(done||intro()||!onCover())return;
-  const a=get();try{window.LabAudio&&LabAudio.listen&&LabAudio.listen();}catch{}
+  if(window.LabAudio&&LabAudio.muted){done=true;disarm();return;}
+  const a=get();
   a.play().then(()=>{done=true;disarm();}).catch(()=>arm());
  }
  function onGesture(e){
   if(done||!onCover())return;
-  if(e.target.closest&&e.target.closest('.sx-ov,.sx-gear,input,textarea,a,#begin,.welcome-toggle'))return;
+  if(e.target.closest&&e.target.closest('.sx-ov,.sx-gear,#begin'))return;
   start();
  }
  function arm(){if(armed||done)return;armed=true;['pointerdown','keydown','touchend'].forEach(t=>document.addEventListener(t,onGesture,true));}
