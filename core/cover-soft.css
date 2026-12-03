@@ -1,0 +1,34 @@
+/* Soft, harmonious cover. Same palette as before (cream, blush, mint, red, green), gentler edges and shadows. */
+body:has(main.cover){background:linear-gradient(180deg,#fbf5e8,#eef8f2)}
+body main.cover.p1-cover{
+ background:linear-gradient(rgba(255,255,255,.28),rgba(255,255,255,.28)),radial-gradient(ellipse at 0 20%,#e6c9c7,transparent 45%),radial-gradient(ellipse at 100% 80%,#b9e5d1,transparent 50%),linear-gradient(130deg,#fff8e9,#f1fbf7)!important;
+ border-radius:36px;box-shadow:0 24px 70px rgba(35,78,53,.10),inset 0 0 0 1px rgba(255,255,255,.7)}
+body .p1-cover::before{background-image:none!important;border:1px solid rgba(255,255,255,.85)!important;animation:none!important;border-radius:28px}
+body .p1-cover::after{opacity:.14!important;animation:none!important}
+body:has(main.cover) .topbar::before{display:none}
+body:has(main.cover) .topbar{border-bottom:1px solid #dcebe1!important;background:linear-gradient(180deg,#fffdf7,#f6fbf7)!important;box-shadow:0 8px 24px rgba(35,78,53,.06)}
+/* buttons: soft glow instead of hard offset shadow */
+body .cover #begin,body .p1-cover #begin{background:linear-gradient(125deg,#d2404c,#b0273d)!important;border:0!important;border-radius:18px;box-shadow:0 12px 28px rgba(206,48,60,.28)!important;transition:transform .25s,box-shadow .25s}
+body .cover #begin:hover{box-shadow:0 16px 34px rgba(206,48,60,.34)!important;transform:translateY(-2px)}
+body .audio-listen,body .cover .welcome-toggle,body .cover .p1-motion,body .p1-cover .p1-motion,body .teacher-guide-entry,body .cover .p2-cover-bottom button{
+ box-shadow:0 8px 20px rgba(35,78,53,.10)!important;border:1px solid rgba(180,210,190,.7)!important;border-radius:999px;background:linear-gradient(135deg,#fff,#eef8f1)!important;color:#28583e}
+body .teacher-guide-entry{border-radius:18px}
+/* cards and portrait */
+body .p1-cover .welcome-card{background:linear-gradient(145deg,rgba(255,255,255,.88),rgba(241,251,246,.88));border:1px solid rgba(255,255,255,.95);box-shadow:0 26px 64px rgba(35,78,53,.11);border-radius:72px 72px 32px 32px}
+body .p1-cover .welcome-card::before{border-color:rgba(190,215,200,.5)}
+body .p1-cover .welcome-card::after{height:3px;opacity:.28}
+body .cover .teacher-portrait{background:linear-gradient(145deg,#cfe6d9,#fff 42%,#f0d3d3);box-shadow:0 16px 40px rgba(35,78,53,.16)}
+body .cover .portrait-note{background:rgba(255,255,255,.9);box-shadow:0 6px 16px rgba(35,78,53,.08)}
+body .cover .student-entry{background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.95);border-radius:28px;box-shadow:0 18px 44px rgba(35,78,53,.10)}
+body .cover .student-entry input{border:1.5px solid #cfe0d5;border-radius:16px;background:#fff;box-shadow:inset 0 2px 6px rgba(35,78,53,.04)}
+body .cover .student-entry input:focus{border-color:#4aa07b;box-shadow:0 0 0 4px rgba(74,160,123,.15)}
+body .cover .welcome-message>.badge,body .cover>div:first-child>.badge{background:rgba(255,255,255,.75);border:1px solid rgba(190,215,200,.8);box-shadow:none;color:#21613e}
+body .cover .welcome-message p{color:#35503f}
+/* gentle entrance after the intro */
+@keyframes cs-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+body main.cover>*{animation:cs-in .8s cubic-bezier(.2,.8,.2,1) both}
+body main.cover>*:nth-child(2){animation-delay:.1s}body main.cover>*:nth-child(3){animation-delay:.2s}body main.cover>*:nth-child(4){animation-delay:.3s}body main.cover>*:nth-child(5){animation-delay:.4s}
+html.sx-reduce main.cover>*{animation:none}
+@media(prefers-reduced-motion:reduce){body main.cover>*{animation:none}}
+body .teacher-guide-home-bar{border-bottom:1px solid #dcebe1!important;background:linear-gradient(180deg,rgba(255,253,247,.95),rgba(246,251,247,.9))!important;box-shadow:0 8px 24px rgba(35,78,53,.06)}
+body main.cover button:not(#begin){box-shadow:0 8px 20px rgba(35,78,53,.10)!important;border-color:rgba(180,210,190,.7)!important}
