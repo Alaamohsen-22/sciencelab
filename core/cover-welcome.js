@@ -1,35 +1,37 @@
-/* Start the welcome recording by itself when the visitor reaches the cover.
+/* The discovery song starts by itself on the name page, as soon as loading finishes (it used to start at the begin button).
    Browsers only allow sound after a tap or key press, so: try right away; if blocked, start on the first tap/key. */
 (function(){
  const app=document.querySelector('#app');if(!app)return;
- let done=false,armed=false,tries=0,own=false;
- function press(b){own=true;try{b.click();}finally{own=false;}}
- try{if(sessionStorage.getItem('lab-welcome-auto'))done=true;}catch{}
- const intro=()=>{const i=document.getElementById('sx-intro');return i&&!i.classList.contains('welcome')&&!i.classList.contains('out')?i:null;}; /* loading finished = go */
- const btn=()=>document.getElementById('welcome-button');
- const audio=()=>btn()&&btn().parentElement.querySelector('audio');
- function mark(){done=true;try{sessionStorage.setItem('lab-welcome-auto','1');}catch{}disarm();}
- function attempt(){
-  const b=btn(),a=audio();if(done||!b||!a||intro())return;
-  if(!a.paused){mark();return;}
-  press(b);
-  setTimeout(()=>{if(!a.paused)mark();else arm();},350);
+ const SRC='assets/audio/__ أغنية العلوم للأطفال _ هيا نتعلم ونكتشف مع نجومي __ _ رسوم متحركة 3D _اكسبلور _أطفا_MP3_16.mp3';
+ let song=null,done=false,armed=false;
+ const intro=()=>{const i=document.getElementById('sx-intro');return i&&!document.documentElement.classList.contains('sx-skip')&&!i.classList.contains('welcome')&&!i.classList.contains('out')?i:null;};
+ const onCover=()=>!!document.querySelector('main.cover');
+ function btn(){
+  const c=document.querySelector('main.cover');if(!c||c.querySelector('.sx-song-btn'))return;
+  const b=document.createElement('button');b.type='button';b.className='sx-song-btn';b.setAttribute('data-effect-silent','');
+  const lab=()=>{b.textContent=(song&&!song.paused)?'إيقاف الأغنية':'تشغيل الأغنية';};lab();
+  b.onclick=()=>{const a=get();if(a.paused){done=true;disarm();a.play().then(lab);}else{a.pause();lab();}};
+  const ev=['play','pause'];setInterval(lab,700);
+  const bottom=c.querySelector('.p2-cover-bottom');bottom?bottom.before(b):c.append(b);
+ }
+ function get(){if(!song){song=new Audio();song.preload='auto';song.src=SRC;song.dataset.discoverySong='';window.sxSong=song;}return song;}
+ function stop(){if(song){try{song.pause();}catch{}}done=true;disarm();}
+ function start(){
+  if(done||intro()||!onCover())return;
+  const a=get();try{window.LabAudio&&LabAudio.listen&&LabAudio.listen();}catch{}
+  a.play().then(()=>{done=true;disarm();}).catch(()=>arm());
  }
  function onGesture(e){
-  if(done)return;const b=btn(),a=audio();if(!b||!a||intro())return;
-  if(b.contains(e.target))return;            /* she pressed the button herself: let it work normally */
-  if(e.target.closest&&e.target.closest('.sx-ov,.sx-gear,input,textarea,a'))return;
-  if(a.paused)press(b);
-  setTimeout(()=>{if(!a.paused)mark();},350);
+  if(done||!onCover())return;
+  if(e.target.closest&&e.target.closest('.sx-ov,.sx-gear,input,textarea,a,#begin,.welcome-toggle'))return;
+  start();
  }
  function arm(){if(armed||done)return;armed=true;['pointerdown','keydown','touchend'].forEach(t=>document.addEventListener(t,onGesture,true));}
  function disarm(){armed=false;['pointerdown','keydown','touchend'].forEach(t=>document.removeEventListener(t,onGesture,true));}
- function watch(){if(done)return;if(btn()&&!intro())attempt();}
- new MutationObserver(()=>{if(!done)setTimeout(watch,120);}).observe(app,{childList:true,subtree:true});
- /* when the intro fades out, or is skipped by a tap (a real gesture, so sound is allowed) */
- const iv=setInterval(()=>{if(done||++tries>400){clearInterval(iv);return;}if(!intro())watch();},250);
- document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#sx-intro .skip'))setTimeout(watch,900);},true);
- /* pressing the button herself pauses on purpose: count that as handled */
- document.addEventListener('click',e=>{const b=btn();if(!own&&b&&b.contains(e.target))mark();},true);
- arm();
+ try{if(sessionStorage.getItem('lab-song-auto'))done=true;}catch{}
+ /* once she leaves the name page the song stops; it never restarts in the lessons */
+ document.addEventListener('submit',e=>{if(e.target.id==='entry-form'){try{sessionStorage.setItem('lab-song-auto','1');}catch{}stop();}},true);
+ new MutationObserver(()=>{if(song&&!onCover())stop();else if(onCover())btn();}).observe(app,{childList:true,subtree:true});
+ const iv=setInterval(()=>{if(done){clearInterval(iv);return;}btn();if(!intro()&&!armed)start();},250);
+ setTimeout(()=>clearInterval(iv),120000);
 })();
