@@ -1,6 +1,18 @@
 /* Aoede recordings for lesson sections that had no recording. Key: lesson|step|kind|heading, o = nth match on the page. */
 window.SectionClips=[
 {
+"k": "bonds|1|section|الأهداف التعليمية",
+"o": 0,
+"f": "assets/audio/teacher/sections-20261203/bonds-01-goals.mp3",
+"id": "bonds-01-goals"
+},
+{
+"k": "compounds|1|section|ماذا سأكتشف؟",
+"o": 0,
+"f": "assets/audio/teacher/sections-20261203/compounds-01-goals.mp3",
+"id": "compounds-01-goals"
+},
+{
 "k": "bonds|1|question|1. ما الرابطة الكيميائية؟",
 "o": 0,
 "f": "assets/audio/teacher/sections-20261203/bonds-01-01.mp3",
