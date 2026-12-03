@@ -29,3 +29,6 @@ body :is(span,em,strong,caption,summary,footer,.eyebrow,.portrait-note){font-siz
 /* Shared speaker action; original recording handlers remain attached. */
 body .audio-listen{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 16px!important;margin:0;border:1px solid #d7d8ec;border-radius:18px;background:linear-gradient(120deg,#edfaff,#f1eafd);color:#60418f;font-size:18px!important;line-height:1.8;box-shadow:0 4px 14px #7049b50b;max-width:100%}.audio-listen svg{width:27px;height:27px;flex-shrink:0}.lab-guide .slide-audio{margin:0;min-width:0}.lab-guide>.audio-listen,.lab-guide>.slide-audio{max-width:calc(100% - 98px)}
 @media(max-width:700px){.lab-guide>.audio-listen,.lab-guide>.slide-audio{max-width:calc(100% - 84px)}}
+.sa-btn{margin:6px 0 10px!important;min-height:40px!important;font-size:.95rem}
+.sa-note{position:fixed;left:12px;right:12px;bottom:14px;z-index:99999;background:#234e35;color:#fff;padding:10px 14px;border-radius:12px;text-align:center;font:600 14px/1.5 inherit}
+.sa-note[hidden]{display:none}

@@ -2339,5 +2339,7 @@ window.NarrationAssets = {
     "postQuestion": "post14",
     "afterGrading": true,
     "manualOnly": true
-  }
+  },
+  "reaction-slide-goals": {"file":"assets/audio/goals.mp3","lesson":"reaction","page":1,"gate":"page","selector":"#content","kind":"page","duration":26,"text":"عزيزي الطالب، يتوقع منك في نهاية الدرس أن تكون قادراً على أن تميز بين المواد المتفاعلة والمواد الناتجة، تعرف التفاعل الكيميائي، توازن معادلة كيميائية بسيطة، تعدد دلالات حدوث التفاعل الكيميائي، تحاكي تجربة كيميائية باستخدام المختبر الرقمي."},
+  "reaction-slide-reactants": {"file":"assets/audio/reactants-products.mp3","lesson":"reaction","page":3,"gate":"page","selector":"#content","kind":"page","duration":29,"text":"أعزائي، هل تساءلتم يوماً ماذا يحدث للمواد أثناء التفاعل الكيميائي؟ المواد التي نبدأ بها التفاعل تسمى المواد المتفاعلة، أما المواد الجديدة التي تتكون فتسمى المواد الناتجة."}
 };
