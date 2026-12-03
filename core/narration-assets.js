@@ -126,9 +126,9 @@ window.NarrationAssets = {
     "manualOnly": true
   },
   "shared-lab-welcome": {
-    "file": "assets/audio/teacher/compounds-20261130/shared-lab-welcome.mp3",
-    "text": "أهلًا بك في مختبر اكتشف. اختر درسك وابدأ الاستكشاف. جميع الدروس متاحة لك، وتُحفظ رحلتك في حقيبة الإنجازات تلقائيًا.",
-    "duration": 11.232,
+    "file": "assets/audio/teacher/compounds-20261130/shared-lab-welcome.mp3?v=20261203-newname",
+    "text": "أهلًا بك في اكتشف: مختبر التصوّر العلمي. اختر درسك وابدأ الاستكشاف. جميع الدروس متاحة لك، وتُحفظ رحلتك في حقيبة الإنجازات تلقائيًا.",
+    "duration": 13.96,
     "lesson": "shared",
     "page": null,
     "manualOnly": true
