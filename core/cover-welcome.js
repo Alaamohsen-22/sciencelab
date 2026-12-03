@@ -28,7 +28,7 @@
  new MutationObserver(()=>{if(!done)setTimeout(watch,120);}).observe(app,{childList:true,subtree:true});
  /* when the intro fades out, or is skipped by a tap (a real gesture, so sound is allowed) */
  const iv=setInterval(()=>{if(done||++tries>400){clearInterval(iv);return;}if(!intro())watch();},400);
- document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#sx-intro .skip'))setTimeout(watch,900);},true);
+ document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#sx-intro .skip,#sx-intro .enter'))setTimeout(watch,900);},true);
  /* pressing the button herself pauses on purpose: count that as handled */
  document.addEventListener('click',e=>{const b=btn();if(!own&&b&&b.contains(e.target))mark();},true);
  arm();
