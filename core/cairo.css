@@ -1,0 +1,3 @@
+/* Site font: Cairo (SIL OFL), self-hosted, Arabic + Latin subset, weights 300-900. */
+@font-face{font-family:"Cairo";src:url(../assets/fonts/Cairo-ar-lat.woff?v=20261203-cairo) format("woff");font-weight:300 900;font-style:normal;font-display:swap}
+body:not(.a11y-font),body:not(.a11y-font) *:not(svg *):not(svg),body:not(.a11y-font) svg text,body:not(.a11y-font) svg tspan{font-family:"Cairo",Tahoma,Arial,sans-serif!important}
