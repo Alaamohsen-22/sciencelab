@@ -15,7 +15,7 @@ body .a11y-open.a11y-float{position:fixed;top:8px;inset-inline-start:8px;z-index
 .a11y-panel button{font-family:inherit;font-size:16px;font-weight:700;min-height:48px;border-radius:14px;border:2px solid #08794e!important;background:#fff!important;color:#14392a!important;box-shadow:0 3px 0 #bfd9cc!important;padding:8px 12px;cursor:pointer;letter-spacing:0}
 .a11y-panel button:focus-visible,.a11y-open:focus-visible{outline:4px solid #f4a300!important;outline-offset:3px}
 .a11y-panel button[aria-pressed="true"]{background:#08794e!important;color:#fff!important}
-.a11y-presets{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.a11y-presets{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .a11y-preset{display:flex!important;flex-direction:column;align-items:center;gap:2px;font-size:15px!important}
 .a11y-ico{font-size:22px;line-height:1}
 .a11y-size{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}

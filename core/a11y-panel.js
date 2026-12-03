@@ -17,8 +17,6 @@
   function set(patch){Object.assign(s,patch);save();apply();}
   const PRESETS=[
     ['👁️','بصري',{size:2,contrast:true,space:true,big:true}],
-    ['👂','سمعي',{quiet:true}],
-    ['✋','حركي',{big:true,calm:true}],
     ['📖','عسر قراءة',{font:true,space:true,size:1}],
     ['🎨','ألوان',{cb:true,contrast:true}],
     ['🎯','تركيز',{focus:true,calm:true,quiet:true}]
