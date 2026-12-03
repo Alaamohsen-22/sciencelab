@@ -104,7 +104,7 @@ function awardIfComplete(game, count) {
 function showGallery() {
   root.innerHTML = `<section class="hero">
     <div class="hero-copy">
-      <p class="eyebrow">مختبر التصوّر العلمي</p>
+      <p class="eyebrow">اكتشف: مختبر التصوّر العلمي</p>
       <h1>عالم الألعاب<br>العلمية</h1>
       <p class="intro">أعد بناء شبكة، حقّق في دليل، أو صنّف شحنة مجهولة. اختر تحدّيك وانطلق.</p>
       <a class="button bright" href="#challenges">اختر لعبة</a>
