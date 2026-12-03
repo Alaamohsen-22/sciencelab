@@ -1,7 +1,7 @@
 /* Accessibility settings panel (step 2). Saved per student in localStorage. */
 (function(){
   const KEY='lab-a11y:',DEF={size:0,space:false,contrast:false,calm:false,font:false,cb:false,big:false,quiet:false,focus:false};
-  const body=document.body;let s={...DEF},panel,btn,lastFocus=null,reading=false;
+  const body=document.body;let addedReduced=false;let s={...DEF},panel,btn,lastFocus=null,reading=false;
   const nameNow=()=>{try{return (sessionStorage.getItem('lab-student')||document.querySelector('#cover-student')?.value||localStorage.getItem('lab-last-student')||'').trim().slice(0,70);}catch{return '';}};
   const keyFor=n=>KEY+(n||'_default');
   function read(n){try{const d=JSON.parse(localStorage.getItem(keyFor(n)));return d?{...DEF,...d}:null;}catch{return null;}}
@@ -10,7 +10,7 @@
     const c=body.classList;
     c.toggle('a11y-space',s.space);c.toggle('a11y-hc',s.contrast);c.toggle('a11y-calm',s.calm||s.focus);c.toggle('a11y-font',s.font);c.toggle('a11y-cb',s.cb);c.toggle('a11y-big',s.big);c.toggle('a11y-focus',s.focus);
     c.remove('a11y-size-1','a11y-size-2');if(s.size)c.add('a11y-size-'+s.size);
-    if(s.calm||s.focus){c.add('phase1-reduced');}
+    if(s.calm||s.focus){if(!c.contains('phase1-reduced')){c.add('phase1-reduced');addedReduced=true;}}else if(addedReduced){c.remove('phase1-reduced');addedReduced=false;}
     try{if(typeof LabAudio!=='undefined')LabAudio.setEffectsMuted(!!s.quiet);}catch{}
     sync();
   }
