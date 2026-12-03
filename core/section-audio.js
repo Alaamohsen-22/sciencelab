@@ -50,6 +50,8 @@
   root.dataset.sectionAudioCount=made;
   if(made||[...document.querySelectorAll('#content .question-listen,#content [data-p2-voice-id],#content .audio-listen')].some(x=>!x.closest('.lab-guide')))document.querySelectorAll('.lab-guide [data-guide-listen]:not([data-p2-voice-id]),.lab-guide>.audio-listen:not([data-p2-voice-id]),.slide-audio').forEach(n=>{n.hidden=true;n.style.display='none';});
  }
+ function voices(){try{const has=(speechSynthesis.getVoices()||[]).some(v=>/^ar/i.test(v.lang));document.documentElement.toggleAttribute('data-no-ar-voice',!has);}catch{document.documentElement.setAttribute('data-no-ar-voice','');}}
+ voices();try{speechSynthesis.addEventListener('voiceschanged',voices);}catch{}setTimeout(voices,1500);setTimeout(voices,5000);
  let pend=0;const sched=()=>{if(pend)return;pend=setTimeout(()=>{pend=0;try{scan();}catch{}},250);};
  new MutationObserver(sched).observe(document.documentElement,{childList:true,subtree:true});
  addEventListener('load',sched);document.addEventListener('DOMContentLoaded',sched);

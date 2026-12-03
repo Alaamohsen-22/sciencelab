@@ -32,3 +32,7 @@ body .audio-listen{display:inline-flex;align-items:center;justify-content:center
 .sa-btn{margin:6px 0 10px!important;min-height:40px!important;font-size:.95rem}
 .sa-note{position:fixed;left:12px;right:12px;bottom:14px;z-index:99999;background:#234e35;color:#fff;padding:10px 14px;border-radius:12px;text-align:center;font:600 14px/1.5 inherit}
 .sa-note[hidden]{display:none}
+/* teacher photo on every listen icon, same picture as the guide at the top */
+#content :is(.audio-listen,.question-listen,[data-p2-voice-id],[data-concept-voice],[data-hint-voice],.teacher-audio-toggle)::before{content:"";flex:0 0 30px;width:30px;height:30px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 5px #244c3433;background:#fff url(../assets/welcome-teacher.png) 50% 6%/190% auto no-repeat;margin-inline-end:8px}
+/* device-voice buttons do nothing on phones without an Arabic voice: hide them there */
+html[data-no-ar-voice] .sa-btn,html[data-no-ar-voice] #content .question-listen:not([data-p2-voice-id]),html[data-no-ar-voice] #content [data-concept-voice],html[data-no-ar-voice] #content [data-hint-voice]{display:none!important}
