@@ -12,6 +12,7 @@
   fetch('assets/sounds/pageturn.wav?v=20261203-soft').then(r=>r.arrayBuffer()).then(b=>ctx.decodeAudioData(b)).then(d=>{buf=d;}).catch(()=>{});
  }
  ['pointerdown','keydown','touchend'].forEach(t=>addEventListener(t,()=>{prep();if(ctx&&ctx.state==='suspended')ctx.resume().catch(()=>{});},{capture:true,passive:true}));
+ setTimeout(prep,400); /* decode the page-turn sound early so even the first turn has it; the context starts on the first tap */
  function allowed(){
   try{if(typeof LabAudio!=='undefined'&&(LabAudio.muted||LabAudio.effectsMuted||LabAudio.volume===0))return false;}catch{}
   try{if(JSON.parse(localStorage.getItem('lab-settings-v1')||'{}').sound===false)return false;}catch{}

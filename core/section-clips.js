@@ -1,6 +1,24 @@
 /* Aoede recordings for lesson sections that had no recording. Key: lesson|step|kind|heading, o = nth match on the page. */
 window.SectionClips=[
 {
+"k": "bonds|4|question|توقّع طريقة الارتباط في H₂",
+"o": 0,
+"f": "assets/audio/teacher/sections-20261203/bonds-predict-h2.mp3",
+"id": "bonds-predict-h2"
+},
+{
+"k": "bonds|5|question|توقّع طريقة الارتباط في O₂",
+"o": 0,
+"f": "assets/audio/teacher/sections-20261203/bonds-predict-o2.mp3",
+"id": "bonds-predict-o2"
+},
+{
+"k": "bonds|6|question|توقّع طريقة الارتباط في CH₄",
+"o": 0,
+"f": "assets/audio/teacher/sections-20261203/bonds-predict-ch4.mp3",
+"id": "bonds-predict-ch4"
+},
+{
 "k": "bonds|1|section|الأهداف التعليمية",
 "o": 0,
 "f": "assets/audio/teacher/sections-20261203/bonds-01-goals.mp3",
