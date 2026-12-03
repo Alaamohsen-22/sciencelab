@@ -1,8 +1,10 @@
 /* Accessibility step 1 */
 .skip-link{position:fixed;top:-60px;inset-inline-start:8px;z-index:100000;padding:12px 18px;background:#fff;color:#12392a;border:3px solid #08794e;border-radius:12px;font-weight:bold;text-decoration:none}
 .skip-link:focus{top:8px}
-li .step-btn{all:unset;box-sizing:border-box;display:flex;align-items:center;min-height:44px;width:100%;cursor:pointer;color:inherit;font:inherit;line-height:inherit;text-align:inherit}
-li .step-btn:focus-visible{outline:3px solid #08794e;outline-offset:3px;border-radius:8px}
+li:has(>.step-btn){position:relative;min-height:44px}
+li .step-btn{all:unset;display:contents;cursor:pointer;color:inherit;font:inherit;line-height:inherit}
+
+li:has(>.step-btn:focus-visible){outline:3px solid #08794e;outline-offset:3px}
 li .step-btn[aria-disabled="true"]{cursor:default}
 /* Contrast (AA 4.5:1) */
 .bond-diagram-toolbar>span{color:#4f5f74}
