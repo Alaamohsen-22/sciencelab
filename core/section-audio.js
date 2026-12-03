@@ -59,13 +59,13 @@
  const headOf=b=>{const sec=b.closest('fieldset,.question-surface,.quiz-item,article,section,.card,.cp-card')||b.parentElement;const h=sec.querySelector('h2,h3,h4,legend');return h?h.textContent.trim().slice(0,60):'';};
  const kindOf=b=>b.dataset.sectionAudio?'section':(b.classList.contains('question-listen')||/السؤال/.test(b.textContent))?'question':'other';
  let clipPlayer=null,clipBtn=null;
- function stopClip(){if(clipPlayer){try{clipPlayer.pause();}catch{}}if(clipBtn){clipBtn.setAttribute('aria-pressed','false');clipBtn.classList.remove('is-playing');}clipBtn=null;}
+ function stopClip(){const old=clipBtn,ended=!!(clipPlayer&&clipPlayer.ended);if(clipPlayer){try{clipPlayer.pause();}catch{}}if(clipBtn){clipBtn.setAttribute('aria-pressed','false');clipBtn.classList.remove('is-playing');}clipBtn=null;if(old)document.dispatchEvent(new CustomEvent('sa-clip',{detail:{file:old.dataset.clip,state:'stop',ended,audio:clipPlayer}}));}
  function playClip(b){
   if(clipBtn===b){stopClip();return;}
   stopClip();halt();try{LabNarration.stop();}catch{}try{Effects.stop(false);}catch{}try{LabAudio.stop();}catch{}
   document.querySelectorAll('audio').forEach(a=>{if(a!==clipPlayer&&!a.paused&&!a.dataset.discoverySong)a.pause();});
   clipPlayer??=new Audio();clipPlayer.preload='auto';clipPlayer.src=b.dataset.clip;clipPlayer.volume=LabAudio.muted?0:Math.min(1,LabAudio.volume*1.35);
-  clipBtn=b;b.setAttribute('aria-pressed','true');b.classList.add('is-playing');
+  clipBtn=b;b.setAttribute('aria-pressed','true');b.classList.add('is-playing');document.dispatchEvent(new CustomEvent('sa-clip',{detail:{file:b.dataset.clip,state:'play',audio:clipPlayer}}));
   clipPlayer.onended=clipPlayer.onerror=()=>{if(clipBtn===b)stopClip();};
   clipPlayer.play().catch(()=>{if(clipBtn===b)stopClip();note('تعذر تشغيل التسجيل، اضغط مرة أخرى.');});
  }

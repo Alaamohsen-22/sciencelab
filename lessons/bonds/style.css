@@ -11,3 +11,12 @@
 @media print{.lesson-catalog,.bond-toast{display:none!important}.bond-certificate-name{font-size:26pt!important}.bond-certificate .certificate-copy{font-size:13pt!important}.bond-certificate .certificate-footer{font-size:11pt!important}}
 
 .bond-diagram-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:10px 0;font-size:12px;color:#687a90}.bond-diagram-toolbar button{font-size:12px;white-space:nowrap;min-height:44px;padding:8px 14px}.bond-view.is-zoomed,.bond-practice-view.is-zoomed{overflow:auto;max-height:450px;direction:ltr}.bond-view.is-zoomed .bond-diagram,.bond-practice-view.is-zoomed .bond-diagram{width:700px;max-width:none;max-height:none}.bond-view.is-zoomed .bond-symbol,.bond-practice-view.is-zoomed .bond-symbol{font-size:24px}
+
+/* Bond definition simulation (core/bond-def-sim.js) */
+.bond-intro .bd-sim{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%;min-width:0}
+.bond-intro .bd-sim svg{width:100%;max-width:420px;height:auto;max-height:none!important;aspect-ratio:300/230;touch-action:none}
+.bond-intro .bd-sim .bd-cap{margin:0;text-align:center;font-weight:700;color:#4b3677;font-size:15px;line-height:1.6;min-height:3.2em}
+.bond-intro .bd-sim .bd-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.bond-intro .bd-sim .bd-chips span{background:#f1ecfa;border:1px solid #d9cdee;border-radius:999px;padding:5px 12px;font-size:13px;color:#4b3677;font-weight:700}
+@media(max-width:650px){.bond-intro .bd-sim svg{max-width:340px}}
+.bond-intro .bd-sim .bd-chips[hidden]{display:none}
