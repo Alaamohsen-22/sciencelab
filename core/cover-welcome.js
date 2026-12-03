@@ -5,7 +5,7 @@
  let done=false,armed=false,tries=0,own=false;
  function press(b){own=true;try{b.click();}finally{own=false;}}
  try{if(sessionStorage.getItem('lab-welcome-auto'))done=true;}catch{}
- const intro=()=>document.getElementById('sx-intro');
+ const intro=()=>{const i=document.getElementById('sx-intro');return i&&!i.classList.contains('welcome')&&!i.classList.contains('out')?i:null;}; /* loading finished = go */
  const btn=()=>document.getElementById('welcome-button');
  const audio=()=>btn()&&btn().parentElement.querySelector('audio');
  function mark(){done=true;try{sessionStorage.setItem('lab-welcome-auto','1');}catch{}disarm();}
@@ -27,7 +27,7 @@
  function watch(){if(done)return;if(btn()&&!intro())attempt();}
  new MutationObserver(()=>{if(!done)setTimeout(watch,120);}).observe(app,{childList:true,subtree:true});
  /* when the intro fades out, or is skipped by a tap (a real gesture, so sound is allowed) */
- const iv=setInterval(()=>{if(done||++tries>400){clearInterval(iv);return;}if(!intro())watch();},400);
+ const iv=setInterval(()=>{if(done||++tries>400){clearInterval(iv);return;}if(!intro())watch();},250);
  document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#sx-intro .skip'))setTimeout(watch,900);},true);
  /* pressing the button herself pauses on purpose: count that as handled */
  document.addEventListener('click',e=>{const b=btn();if(!own&&b&&b.contains(e.target))mark();},true);

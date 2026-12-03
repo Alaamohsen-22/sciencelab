@@ -52,3 +52,8 @@ body main.cover.p1-cover .student-entry{margin-top:0!important}
 body main.cover.p1-cover .badge{display:none!important}
 body main.cover.p1-cover .compact-welcome .welcome-toggle{white-space:nowrap;font-size:13.5px;padding:6px 12px;min-height:44px;margin:0}
 body main.cover.p1-cover #begin{color:#fff!important}
+
+/* ---- Minimal name page: loading page -> this page. Photo/credits/welcome live on the loading page only ---- */
+body main.cover.p1-cover .cover-teacher,body main.cover.p1-cover .welcome-card{display:none!important}
+body main.cover.p1-cover{max-width:460px;margin-inline:auto;justify-content:center;gap:16px!important;padding:34px 16px 28px!important}
+body main.cover.p1-cover h1{font-size:clamp(40px,11vw,56px)!important}
