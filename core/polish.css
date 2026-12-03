@@ -1,7 +1,7 @@
 /* Inline zoom: diagram grows in place, same screen; press again to shrink. */
 .bond-view.is-zoomed,.bond-practice-view.is-zoomed,.bond-hcl-view.is-zoomed,.cp-bench.cp-zoomed{overflow:auto!important;max-height:min(78dvh,640px)!important;direction:ltr;touch-action:pan-x pan-y pinch-zoom;-webkit-overflow-scrolling:touch;border:2px solid #14835a;box-shadow:inset 0 0 0 3px #fff,0 0 0 3px #14835a22}
 .bond-view.is-zoomed>.bond-diagram,.bond-practice-view.is-zoomed>.bond-diagram,.bond-hcl-view.is-zoomed>.bond-diagram{width:640px!important;min-width:640px!important;max-width:none!important;max-height:none!important}
-.cp-bench.cp-zoomed>.cp-svg{min-width:900px!important;width:900px!important;max-height:none!important}
+.cp-bench.cp-zoomed>.cp-svg{min-width:760px!important;width:760px!important;max-height:none!important}
 [data-zoom][aria-pressed="true"]::before,[data-zoom-practice][aria-pressed="true"]::before,[data-hcl-zoom][aria-pressed="true"]::before{content:"⤡"}
 /* Palestinian identity, softer shapes */
 :root{--tatreez:repeating-linear-gradient(90deg,#b9273e 0 10px,#fff 10px 14px,#08794e 14px 24px,#fff 24px 28px,#202923 28px 38px,#fff 38px 42px)}
@@ -27,3 +27,12 @@ body button:disabled{opacity:.55;box-shadow:none}
 /* Show the whole diagram at normal size (it was cropped on phones); zoom enlarges it in place. */
 .bond-view:not(.is-zoomed)>.bond-diagram,.bond-practice-view:not(.is-zoomed)>.bond-diagram,.bond-hcl-view:not(.is-zoomed)>.bond-diagram{min-width:0!important;width:100%!important}
 .bond-view:not(.is-zoomed),.bond-practice-view:not(.is-zoomed),.bond-hcl-view:not(.is-zoomed){direction:ltr}
+
+/* Lesson 3 (compounds): same inline zoom for molecule views and map figures; whole scene visible at normal size. */
+.zv-on{overflow:auto!important;max-height:min(78dvh,640px)!important;direction:ltr;touch-action:pan-x pan-y pinch-zoom;-webkit-overflow-scrolling:touch;border:2px solid #14835a;box-shadow:inset 0 0 0 3px #fff,0 0 0 3px #14835a22}
+.zv-on>svg{width:640px!important;min-width:640px!important;max-width:none!important;max-height:none!important}
+.zv-box{border-radius:18px}
+.zv-btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;margin:8px 0}
+.zv-btn::before{content:"⤢";font-size:20px;line-height:1}.zv-btn[aria-pressed="true"]::before{content:"⤡"}
+.p1-figure-zoom[aria-pressed="true"]{background:#e0f2e7!important}
+.cp-bench:not(.cp-zoomed)>.cp-svg,.cp-molecule-view:not(.zv-on)>.cp-svg{min-width:0!important;width:100%!important}
