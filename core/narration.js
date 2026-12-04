@@ -1,6 +1,6 @@
 /* Static recordings only. Supplied teacher clips and existing audio share one bus. */
 const LabNarration=(()=>{
- let scripts=null,request=null,player=null,activeId='',currentRoot=null,caption=null,origin=null,lastAuto='',auto=true,unlocked=false;const EVENT_AUTO=false;
+ let scripts=null,request=null,player=null,activeId='',currentRoot=null,caption=null,origin=null,lastAuto='',auto=false,unlocked=false;const EVENT_AUTO=false;
  let trackIndex=0,tracks=[],playbackVersion=0,guideScope='',activeTarget=null;
  // Teacher recordings start by explicit choice; existing laboratory effects are unchanged.
  const assets=()=>window.NarrationAssets||{};
