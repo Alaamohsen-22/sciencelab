@@ -4,7 +4,7 @@ const LabNarration=(()=>{
  let trackIndex=0,tracks=[],playbackVersion=0,guideScope='',activeTarget=null;
  // Teacher recordings start by explicit choice; existing laboratory effects are unchanged.
  const assets=()=>window.NarrationAssets||{};
- const tracksFor=id=>{const a=assets()[id];return a?.playlist?a.playlist.map(key=>assets()[key]).filter(a=>a?.file):a?.file?[a]:[];};
+ const tracksFor=id=>{if(id==='bonds-page-0'&&document.querySelector('.adaptive-placement'))id='bond-placement-intro';const a=assets()[id];return a?.playlist?a.playlist.map(key=>assets()[key]).filter(a=>a?.file):a?.file?[a]:[];};
  const sourceFor=id=>tracksFor(id)[0]?.file||null;
  async function catalogue(){if(scripts)return scripts;request??=fetch('phase2/scripts.json').then(r=>{if(!r.ok)throw Error('Narration scripts unavailable');return r.json();}).then(c=>scripts=new Map(c.map(s=>[s.id,s]))).catch(()=>new Map());return request;}
  function context(){if(document.querySelector('.cover'))return {lesson:'cover',page:null};if(document.querySelector('#lesson-catalog'))return {lesson:'shared',page:null};return LabLearning.context();}
