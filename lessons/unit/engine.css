@@ -1,0 +1,58 @@
+/* Shared unit-lesson engine styles. Reuses global .card/.badge/.shell/.steps/.choices classes. */
+.unit-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:80;max-width:min(90vw,600px);border-radius:18px;padding:14px 24px;box-shadow:0 12px 40px #24344b26;font-size:18px;font-weight:bold;line-height:1.8;text-align:center;pointer-events:none}
+.unit-toast[hidden]{display:none}
+.unit-toast.is-success{background:#eefaf3;color:#246248;border:1px solid #c4dfd1}
+.unit-toast.is-error{background:#fff3e9;color:#855520;border:1px solid #e9d5bd;font-size:15px}
+.unit-stars{display:inline-block;color:#c49a27;animation:unit-pop 1.8s ease-out both}
+@keyframes unit-pop{0%{opacity:0;transform:translateY(8px) scale(.8)}20%,65%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-12px)}}
+.unit-heading{margin:6px 0 4px}
+.unit-check{border-right:4px solid #b19acc}
+.unit-check .choices,.unit-quiz-item .choices{display:grid;grid-template-columns:1fr}
+.unit-check .choices button,.unit-quiz-item .choices button{text-align:right;line-height:1.8;min-height:48px}
+.unit-check [data-answer-feedback]:empty,.unit-quiz-item [data-answer-feedback]:empty{display:none}
+.unit-quiz-item{padding:20px;background:#f9fbff;border:1px solid #dce6f1;border-radius:18px;margin:20px 0}
+.unit-quiz-summary{margin-top:22px}
+.unit-art{margin:14px auto;max-width:520px}
+.unit-art svg{width:100%;height:auto;display:block}
+.unit-example{background:#f4f0fa;border:1px solid #d9cdea;border-radius:16px;padding:14px 20px;margin:16px 0}
+.unit-example h4{margin:0 0 6px;font-size:18px;color:#5e3f91}
+.unit-example p{margin:4px 0}
+.unit-note{font-size:13px;color:#62778e;border-right:3px solid #b7a1d1;padding:10px 14px;margin:20px 0;background:#f4f6fb;border-radius:4px 12px 12px 4px}
+.unit-explain{background:#edf8f4;border:1px solid #cfe8de;border-radius:16px;padding:16px 20px;color:#346753;margin-top:20px}
+.unit-explain h4{margin:0 0 5px;font-size:18px}
+.unit-explain p{margin:5px 0}
+.unit-calc .equation{margin:14px 0}
+.unit-calc-row{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin:16px 0}
+.unit-calc-row label{display:grid;gap:6px;font-weight:bold}
+.unit-calc-row input{width:140px}
+.unit-match-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:14px 16px;border:1px solid #dce6f1;border-radius:14px;margin:12px 0;background:#f9fbff}
+.unit-match-row>span{font-weight:bold;flex:1 1 200px}
+.unit-match-row select{flex:1 1 220px}
+.unit-order-pool{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.unit-order-pool button,.unit-order-seq button{flex:1 1 160px}
+.unit-order-seq{display:grid;gap:10px;margin:14px 0;padding:14px;border:1.5px dashed #b8c4d4;border-radius:14px;min-height:70px;counter-reset:unit-order}
+.unit-order-seq:empty:before{content:'اضغط البطاقات بالترتيب الصحيح لتظهر هنا.';color:#687a90;font-size:15px}
+.unit-order-seq button:before{counter-increment:unit-order;content:counter(unit-order) '. ';font-weight:bold}
+.unit-order-pool button:disabled{opacity:.45}
+.unit-sim{padding:6px 0}
+.unit-sim-view{margin:10px auto;max-width:560px;background:#fbfcfe;border:1px solid #dce6f1;border-radius:16px;padding:10px}
+.unit-sim-view svg{width:100%;height:auto;display:block}
+.unit-sim-controls{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.unit-sim-controls button{min-height:44px;font-size:14px}
+.unit-sim>progress{width:100%;accent-color:#7956b1;height:7px}
+.unit-sim [data-phase]{color:#415b74;min-height:58px;background:#edf6fb;padding:12px 16px;border-radius:12px;font-size:15px;margin:12px 0}
+.unit-stage-list{display:flex;gap:7px;flex-wrap:wrap;list-style:none;padding:0;margin:18px 0 0;counter-reset:unit-stages}
+.unit-stage-list li{counter-increment:unit-stages;flex:1 1 140px;font-size:12px;color:#65748b;background:#f0f2f8;padding:8px 12px;border-radius:12px;border:1px solid transparent}
+.unit-stage-list li:before{content:counter(unit-stages) '. ';font-weight:bold}
+.unit-stage-list li.current{background:#eee6f8;color:#5e3f91;border-color:#cdb9e6}
+.unit-widget-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.unit-feedback-line{margin-top:12px}
+.unit-feedback-line:empty{display:none}
+@media(max-width:650px){
+  .unit-toast{font-size:16px;padding:12px 18px;bottom:18px;width:max-content;max-width:90vw}
+  .unit-content .card{padding:20px 16px}
+  .unit-match-row{display:grid}
+  .unit-match-row select{width:100%}
+}
+@media(prefers-reduced-motion:reduce){.unit-stars{animation:none}}
+@media print{.unit-toast{display:none!important}}
