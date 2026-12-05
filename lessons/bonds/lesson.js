@@ -21,7 +21,7 @@ const Bonds=(()=>{
   document.querySelectorAll('[data-bond-page]').forEach(button=>button.onclick=()=>show(+button.dataset.bondPage));
   document.querySelector('[data-entry-home]').onclick=Lessons.home;document.querySelector('#bond-lessons').onclick=()=>{close();back();};document.querySelector('#bond-prev').onclick=()=>show(p-1);document.querySelector('#bond-next').onclick=()=>show(p+1);
   const c=document.querySelector('#content');
-  if(p===0)intro(c);else if(p<=5)example(c,BondData.models[p-1]);else if(p===6)comparison(c);else if(p===7)BondMap.render(c,()=>show(8));else if(p===8)quiz(c);else certificate(c);
+  if(p===0)intro(c);else if(p<=5)example(c,BondData.models[p-1]);else if(p===6)comparison(c);else if(p===7){BondMap.render(c,()=>show(8));PacketChemistry.add(c,'bonds');}else if(p===8)quiz(c);else certificate(c);
   window.scrollTo(0,0);
  }
  function choices(host,key,q){LabAssessment.choices(host,q,{solved:state.done.has(key),onCorrect:()=>state.done.add(key),onAnswer:ok=>feedback(ok,key,host,q.hint,q.explain)});}

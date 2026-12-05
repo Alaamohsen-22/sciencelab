@@ -176,6 +176,8 @@ const UnitLesson = (() => {
     else if (p === lesson.pages.length + 2) renderSummary(c);
     else renderQuiz(c);
     attachNarration(p);
+    if (p === lesson.pages.length + 1) PacketModels.add(c, lesson.id, 'lab');
+    else if (p === lesson.pages.length + 2) PacketModels.add(c, lesson.id, 'summary');
     window.scrollTo(0, 0);
   }
 
