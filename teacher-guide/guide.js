@@ -4,13 +4,18 @@
   const embedded = Boolean(selected && params.get('embedded') === '1' && window.parent !== window);
   const planList = document.querySelector('#plan-list');
   const title = document.querySelector('#guide-title');
+  const semester = document.querySelector('#plan-semester');
   const grade = document.querySelector('#plan-grade');
   const unit = document.querySelector('#plan-unit');
   const search = document.querySelector('#plan-search');
   const planCount = document.querySelector('#plan-count');
   const labels = ['المرحلة', 'الزمن', 'الهدف', 'الاستراتيجية', 'إجراءات المعلم', 'نشاط المتعلم', 'التقويم'];
   const number = new Intl.NumberFormat('ar-PS');
-  const catalog = teacherPlans.map(plan => ({grade: 'الصف الثامن', unit: 'الكيمياء', ...plan}));
+  const semNames = {1: 'الفصل الأول', 2: 'الفصل الثاني'};
+  const baseOrder = {bonds: 11, reaction: 12, compounds: 13};
+  const catalog = teacherPlans.map(plan => ({grade: 'الصف الثامن', unit: 'الكيمياء', semester: 2, ...plan}))
+    .map(plan => ({...plan, order: plan.order || baseOrder[plan.id] || 99, semesterName: semNames[plan.semester]}))
+    .sort((a, b) => a.order - b.order);
 
   function definitionList(items) {
     return `<dl class="plan-facts">${Object.entries(items).map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl>`;
@@ -22,7 +27,7 @@
       return i === 0 ? `<th scope="row">${value}</th>` : `<td>${value}</td>`;
     }).join('')}</tr>`).join('');
     return `<div class="plan-body">
-      ${definitionList({'الصف': plan.grade + ' الفلسطيني', 'المبحث': 'العلوم والحياة · الفصل الثاني', 'الوحدة': plan.unit, 'الزمن المقترح': plan.duration})}
+      ${definitionList({'الصف': plan.grade + ' الفلسطيني', 'المبحث': 'العلوم والحياة · ' + plan.semesterName, 'الوحدة': plan.unit, 'الزمن المقترح': plan.duration})}
       <section><h3>نواتج التعلم</h3>${definitionList(plan.outcomes)}</section>
       <section><h3>التحضير للحصة</h3>${definitionList({'المعارف السابقة': plan.prerequisites, 'التهيئة والتمهيد': plan.warmup, 'الوسائل التعليمية': plan.materials, 'استراتيجيات التدريس': plan.strategies, 'توظيف الصوت والرسم والمحاكاة': plan.media})}</section>
       <section><h3 id="stages-${plan.id}">إجراءات التنفيذ</h3>
@@ -59,7 +64,7 @@
     let count = 0;
     for (const plan of catalog) {
       const text = normalize(`${plan.title} ${plan.grade} ${plan.unit}`);
-      const match = (!grade.value || grade.value === plan.grade) && (!unit.value || unit.value === plan.unit) && words.every(word => text.includes(word));
+      const match = (!semester.value || semester.value === plan.semesterName) && (!grade.value || grade.value === plan.grade) && (!unit.value || unit.value === plan.unit) && words.every(word => text.includes(word));
       document.querySelector('#plan-' + plan.id).hidden = !match;
       if (match) count++;
     }
@@ -91,7 +96,7 @@
     document.querySelector('[data-print]').onclick = () => window.print();
   } else {
     planList.innerHTML = catalog.map(plan => renderPlan(plan, false)).join('');
-    for (const [select, key] of [[grade, 'grade'], [unit, 'unit']]) {
+    for (const [select, key] of [[semester, 'semesterName'], [grade, 'grade'], [unit, 'unit']]) {
       select.replaceChildren(select.options[0], ...[...new Set(catalog.map(plan => plan[key]))].map(value => new Option(value)));
       select.addEventListener('change', filterPlans);
     }
