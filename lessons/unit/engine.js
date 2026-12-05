@@ -30,7 +30,28 @@ const UnitLesson = (() => {
     updateNarrationButtons();
   }
 
+  /* The teacher-guide button ("استمع إلى شرح المعلمة") used the phone's Arabic text-to-speech, which many phones lack.
+     In these lessons it plays this section's recorded teacher voice instead. */
+  function guideClip() {
+    if (!active || !lesson || !states[lesson.id]) return null;
+    const list = (lesson.narration || []).filter(e => e.s === states[lesson.id].page);
+    return (list.find(e => !e.btn) || list[0] || {}).f || null;
+  }
+  document.addEventListener('click', e => {
+    const g = e.target.closest && e.target.closest('[data-guide-listen]');
+    const f = g && document.body.classList.contains('unit-lesson-active') ? guideClip() : null;
+    if (!f) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    playClip(f);
+  }, true);
+
   function updateNarrationButtons(error = false) {
+    const gf = guideClip();
+    document.querySelectorAll('[data-guide-listen]').forEach(b => {
+      const on = !!gf && gf === playingFile;
+      b.setAttribute('aria-pressed', String(on));
+      b.classList.toggle('is-playing', on);
+    });
     document.querySelectorAll('[data-unit-clip]').forEach(b => {
       const on = b.dataset.unitClip === playingFile;
       b.setAttribute('aria-pressed', String(on));
