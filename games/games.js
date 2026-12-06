@@ -93,7 +93,7 @@ function hrefFor(id) {
 function bagSummary() {
   const snapshot = LabAchievements.snapshot();
   const games = catalog.filter(game => snapshot.awards['game:' + game.id]).length;
-  return games === 3 ? 'وسام مستكشف الألعاب العلمية مكتسب' : `${numeral.format(games)} / ٣ ألعاب مكتملة في حقيبة الإنجازات`;
+  return games === 3 ? 'وسام مستكشف الألعاب العلمية مكتسب' : `${numeral.format(games)} / 3 ألعاب مكتملة في حقيبة الإنجازات`;
 }
 
 function awardIfComplete(game, count) {
@@ -119,7 +119,7 @@ function showGallery() {
       <a href="${hrefFor(game.id)}" class="card-visual" tabindex="-1" aria-hidden="true">${illustration(game.id)}</a>
       <div class="card-body">
         <p class="tag">${game.concept}</p><h3>${game.title}</h3><p>${game.description}</p>
-        <div class="card-action"><a class="button" href="${hrefFor(game.id)}" aria-label="العب ${game.title}">العب الآن</a><span>٣ مهمات</span></div>
+        <div class="card-action"><a class="button" href="${hrefFor(game.id)}" aria-label="العب ${game.title}">العب الآن</a><span>3 مهمات</span></div>
       </div>
     </article>`).join('')}</div>
   </section>`;
@@ -183,7 +183,7 @@ async function showGame(game) {
     profile.hidden = Boolean(player);
     if (player) {
       const snapshot = LabAchievements.snapshot();
-      status.textContent = (snapshot.awards['game:' + game.id] ? '★ ٣ نجوم لهذه اللعبة. ' : '★ ٣ نجوم عند إكمال المهمات الثلاث لأول مرة. ') + bagSummary() + '.';
+      status.textContent = (snapshot.awards['game:' + game.id] ? '★ 3 نجوم لهذه اللعبة. ' : '★ 3 نجوم عند إكمال المهمات الثلاث لأول مرة. ') + bagSummary() + '.';
     } else {
       status.textContent = 'يمكنك اللعب ضيفًا. أضف اسمك لحفظ نجومك في الحقيبة.';
     }
@@ -221,7 +221,7 @@ async function showGame(game) {
     report(message, 'success');
     const next = missions.findIndex((_, i) => !done.has(i));
     result.hidden = false;
-    result.innerHTML = `<div class="result-card"><span class="result-mark" aria-hidden="true">✓</span><div><h3>${next === -1 ? 'أكملت التحدي' : 'تمت المهمة'}</h3><p>${awarded ? 'أضيفت ٣ نجوم إلى حقيبة إنجازاتك.' : next === -1 && !player ? 'أضف اسمك لحفظ النجوم في الحقيبة.' : 'يمكنك مراجعة حلك أو إعادة اللعب.'}</p></div>
+    result.innerHTML = `<div class="result-card"><span class="result-mark" aria-hidden="true">✓</span><div><h3>${next === -1 ? 'أكملت التحدي' : 'تمت المهمة'}</h3><p>${awarded ? 'أضيفت 3 نجوم إلى حقيبة إنجازاتك.' : next === -1 && !player ? 'أضف اسمك لحفظ النجوم في الحقيبة.' : 'يمكنك مراجعة حلك أو إعادة اللعب.'}</p></div>
       <button type="button" class="button">${next === -1 ? 'العب من جديد' : 'المهمة التالية'}</button></div>`;
     result.querySelector('button').onclick = () => {
       if (next === -1) prepare(0, true);
