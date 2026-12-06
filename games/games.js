@@ -27,7 +27,7 @@ const params = new URLSearchParams(location.search);
 const selectedGame = catalog.find(item => item.id === params.get('game'));
 const embedded = params.get('embedded') === '1' && window.parent !== window;
 const galleryUrl = embedded ? './?embedded=1' : './';
-const numeral = new Intl.NumberFormat('ar-PS');
+const numeral = new Intl.NumberFormat('en-US');
 
 function readSession(key) {
   try { return sessionStorage.getItem(key) || ''; } catch { return ''; }

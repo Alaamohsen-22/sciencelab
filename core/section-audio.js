@@ -44,7 +44,7 @@
    if(h.closest('button,.lab-guide,dialog,[hidden],.hidden,summary,.quiz-item,[data-question],[data-post-question],[data-check],.p2-bag,.bond-quiz-item'))return;
    if(h.nextElementSibling?.matches('[data-section-audio]')){made++;return;}
    if(h.parentElement&&h.parentElement.querySelector(':scope>[data-scoped-audio],:scope>[data-p2-voice-id],:scope>.audio-listen:not([data-section-audio]),:scope>.question-listen'))return;const card=h.closest('article,section,.card,.cp-card,.cp-lab');if(card&&card.querySelectorAll('h2,h3,h4').length<=1&&card.querySelector(LISTEN.replace(',[data-section-audio]','')))return;const b=blockText(h);if(b.has||b.parts<2||b.text.length<40)return;
-   const btn=document.createElement('button');btn.type='button';btn.className='welcome-toggle audio-listen sa-btn';btn.dataset.sectionAudio='1';btn.setAttribute('aria-pressed','false');btn.title='استمع إلى هذا الجزء';btn.innerHTML=ICON+'<span>استمع إلى هذا الجزء</span>';
+   const btn=document.createElement('button');btn.type='button';btn.className='welcome-toggle audio-listen sa-btn';btn.dataset.sectionAudio='1';btn.setAttribute('aria-pressed','false');btn.title='استمع إلى الشرح';btn.innerHTML=ICON+'<span>استمع إلى الشرح</span>';
    btn.onclick=()=>click(btn,blockText(h).text);h.after(btn);made++;
   });
   document.querySelectorAll('[data-section-audio]').forEach(b=>{const h=b.previousElementSibling;if(!h||!isHead(h))return;const bt=blockText(h);if(bt.has||h.parentElement.querySelector(':scope>[data-scoped-audio],:scope>[data-p2-voice-id]')){if(active===b)halt();b.remove();made--;}});

@@ -12,7 +12,7 @@
   old.replaceWith(wrap);
   const atoms=[...wrap.querySelectorAll('.bd-atom')],lines=[...wrap.querySelectorAll('.bd-bonds line')],ring=wrap.querySelector('.bd-ring'),cap=wrap.querySelector('.bd-cap'),chips=wrap.querySelector('.bd-chips'),svg=wrap.querySelector('svg');
   const off=[[0,0],[0,0],[0,0]];let prog=0,mode='idle',audio=null,drag=-1,raf=0,t0=performance.now(),pulse=0;
-  const IDLE='اضغط «استمع إلى هذا الجزء» وشاهد كيف تتحد الذرات. ويمكنك سحب الذرات بإصبعك.';
+  const IDLE='اضغط «استمع إلى الشرح» وشاهد كيف تتحد الذرات. ويمكنك سحب الذرات بإصبعك.';
   cap.textContent=IDLE;
   function pos(i){const k=ease(prog),f=calm()||drag>=0?0:Math.sin((performance.now()-t0)/700+i*2)*(1-k)*4;return [SEP[i][0]+(REST[i][0]-SEP[i][0])*k+off[i][0],SEP[i][1]+(REST[i][1]-SEP[i][1])*k+off[i][1]+f];}
   function draw(){
