@@ -9,7 +9,7 @@
  const ar=n=>String(n);
  if(!loaded)addEventListener('load',()=>{loaded=true;});
  /* warm the images the cover shows */
- try{const i=new Image();i.src='assets/welcome-teacher.png';}catch{}
+ try{const i=new Image();i.src='assets/welcome-teacher.webp';}catch{}
  function finish(){
   if(done)return;done=true;bar.style.width='100%';prog.setAttribute('aria-valuenow','100');
   el.classList.add('welcome');msg.textContent='أهلًا بعلماء المستقبل!';
