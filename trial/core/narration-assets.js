@@ -1877,8 +1877,8 @@ window.NarrationAssets = {
   },
   "reaction-post-5-question": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-5-question.mp3",
-    "text": "ما لون ماء الملفوف عند إضافته إلى القاعدة؟ الخيار الأول: أحمر. الخيار الثاني: أخضر.",
-    "duration": 10.7,
+    "text": "ما لون ماء الملفوف عند إضافته إلى القاعدة؟ الخيار الأول: أحمر. الخيار الثاني: أزرق مخضر إلى أخضر.",
+    "duration": 11.4,
     "lesson": "reaction",
     "page": 13,
     "voice": "Aoede",
@@ -1888,8 +1888,8 @@ window.NarrationAssets = {
   },
   "reaction-post-5-feedback": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-5-feedback.mp3",
-    "text": "أصبح لون كاشف الملفوف أخضر في الوسط القاعدي الذي عرضته المحاكاة.",
-    "duration": 7.8,
+    "text": "أصبح لون كاشف الملفوف أزرق مخضر إلى أخضر في الوسط القاعدي الذي عرضته المحاكاة.",
+    "duration": 8.7,
     "lesson": "reaction",
     "page": 13,
     "voice": "Aoede",
