@@ -1,5 +1,5 @@
 const LabGuide=(()=>{
- const art=()=>`<div class="lab-guide-art"><img data-guide-main src="assets/welcome-teacher.png" alt="المعلمة المرشدة بحجاب الكوفية الفلسطينية" width="1122" height="1402"><img class="guide-mouth" src="assets/welcome-teacher.png" alt="" aria-hidden="true" width="1122" height="1402"></div>`;
+ const art=()=>`<div class="lab-guide-art"><img data-guide-main src="assets/welcome-teacher.webp" alt="المعلمة المرشدة بحجاب الكوفية الفلسطينية" width="1122" height="1402"><img class="guide-mouth" src="assets/welcome-teacher.webp" alt="" aria-hidden="true" width="1122" height="1402"></div>`;
 
  let enabled=false,container=null,text='',lastContext='',timer=null,announcement=null;
  try{enabled=localStorage.getItem('lab-guide-enabled')==='yes';}catch{}

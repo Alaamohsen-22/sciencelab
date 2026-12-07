@@ -17,3 +17,9 @@
 
 /* Greeting with the student's name (shown under the site name) */
 .sx-hello{flex:1 0 100%;font-size:14px;font-weight:700;color:#126b48;margin:0}
+
+/* A11: keep the calm-motion button out of the cover title */
+body .cover>.p1-motion,body .p1-cover>.p1-motion{position:static!important;inset:auto!important;align-self:center;order:98;margin:4px auto 0}
+
+/* A12: on phones the fixed previous/next bar and the gear must not cover status and warning lines */
+@media(max-width:700px){html{scroll-padding-bottom:96px;scroll-padding-top:72px}#content{padding-bottom:96px}#content :is([role=status],.feedback,.safe,.lab-hint,.legend){scroll-margin-bottom:96px;scroll-margin-top:72px}}
