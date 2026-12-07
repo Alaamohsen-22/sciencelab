@@ -384,6 +384,9 @@ function attachAtomDiscovery(c){
  // Move the existing definition node intact; no copied or rewritten definition.
  const finalCard=document.createElement('article');finalCard.className='card hidden';finalCard.id='atom-definition-card';finalCard.append(definition);
  c.querySelector('#rust-question').after(section,finalCard);
+ const ctx=document.createElement('article');ctx.className='card hidden rust-context';ctx.innerHTML=`<span class="badge">من حياتنا في فلسطين</span><h3>أبواب حديدية قرب بحر غزة</h3><p>تصدأ الأبواب والنوافذ الحديدية قرب البحر أسرع من التي في أماكن جافة. ما الذي يساعد على الصدأ هناك؟</p><div class="choices"><button type="button" data-ctx="0" data-effect-silent>الرطوبة والهواء، والملح الذي يحمله هواء البحر</button><button type="button" data-ctx="1" data-effect-silent>الضوء فقط</button><button type="button" data-ctx="2" data-effect-silent>البرودة فقط</button></div><p class="ctx-note" role="status"></p><p class="legend">سؤال للتفكير، ولا يُحتسب في درجتك.</p>`;
+ finalCard.after(ctx);const cn=ctx.querySelector('.ctx-note');ctx.querySelectorAll('[data-ctx]').forEach(b=>b.onclick=()=>{const ok=b.dataset.ctx==='0';cn.className='ctx-note feedback '+(ok?'':'wrong');cn.textContent=(ok?'✓ ':'فكّر مرة أخرى؛ ')+'يتكوّن الصدأ بوجود الماء والأكسجين، والأملاح الذائبة في رطوبة البحر تجعل الماء ينقل الشحنات أسهل فيسرّع الصدأ. لذلك يُطلى الحديد أو يُغطّى لمنع وصول الماء والهواء إليه.';});
+ new MutationObserver(()=>{ctx.classList.toggle('hidden',finalCard.classList.contains('hidden'));}).observe(finalCard,{attributes:true,attributeFilter:['class']});
  const positions=Object.fromEntries(atoms.map(([id,,x,y])=>[id,[x,y]]));
  const middle={h0:[95,65],h1:[230,70],h2:[410,65],h3:[550,95],o0:[245,220],o1:[405,235]};
  const end={h0:[128,117],h1:[232,117],h2:[398,117],h3:[502,117],o0:[180,160],o1:[450,160]};
