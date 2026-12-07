@@ -11,3 +11,9 @@
 .cp-lab[data-motion=paused] .cp-bubble,.cp-lab[data-motion=paused] .cp-ion-moving,.cp-lab[data-motion=paused] .cp-flame,.cp-lab[data-motion=paused] .cp-current-flow,.cp-lab[data-motion=paused] .cp-crystal{animation-play-state:paused}
 
 .cp-cert{padding:34px 22px}.cp-cert .eyebrow{margin-top:8px}.cp-cert-missing{background:#fff6e5;border-radius:12px;padding:10px 16px}
+
+/* C5: long stations in short parts */
+.cp-step-off{display:none!important}
+.cp-stepper{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 16px}
+.cp-stepper .cp-step-label{grid-column:1/-1;order:-1;text-align:center;font-size:14px;color:#3f6b60}
+.cp-stepper button{min-height:44px}
