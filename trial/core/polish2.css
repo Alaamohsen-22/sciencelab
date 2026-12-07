@@ -23,3 +23,12 @@ body .cover>.p1-motion,body .p1-cover>.p1-motion{position:static!important;inset
 
 /* A12: on phones the fixed previous/next bar and the gear must not cover status and warning lines */
 @media(max-width:700px){html{scroll-padding-bottom:96px;scroll-padding-top:72px}#content{padding-bottom:96px}#content :is([role=status],.feedback,.safe,.lab-hint,.legend){scroll-margin-bottom:96px;scroll-margin-top:72px}}
+
+/* C2: compact top bar */
+.tb-more{position:relative;flex:0 0 auto}
+.tb-more>summary{list-style:none;cursor:pointer;min-height:40px;padding:6px 16px;border-radius:12px;background:#edf0f9;color:#285242;border:1px solid #a5bdad;font:inherit;display:inline-flex;align-items:center}
+.tb-more>summary::-webkit-details-marker{display:none}
+.tb-more .tb-panel{position:absolute;z-index:60;inset-inline-start:0;top:calc(100% + 6px);min-width:220px;max-width:min(86vw,280px);display:flex;flex-direction:column;gap:6px;padding:10px;background:#fff;border:1px solid #a5bdad;border-radius:14px;box-shadow:0 10px 30px #24344b30}
+.tb-panel .tb-item{position:static!important;width:100%!important;flex:none!important;margin:0!important;text-align:start}
+.tb-orig{display:none!important}
+.entry-navigation .tb-more{flex:0 0 auto}
