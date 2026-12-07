@@ -163,7 +163,8 @@ const LabAdaptive=(()=>{
   const form=el('form','adaptive-placement-form');form.noValidate=false;
   questions.forEach((q,i)=>{
    const field=el('fieldset','quiz-item'),legend=el('legend','',(i+1)+'. '+q.text);field.append(legend);
-   q.options.forEach((option,j)=>{const label=el('label'),input=document.createElement('input');input.type='radio';input.name='adaptive-place-'+i;input.value=String(j);input.required=true;label.append(input,document.createTextNode(' '+option));field.append(label);});
+   const order=q.options.map((o,j)=>j);for(let k=order.length-1;k>0;k--){const r=Math.floor(Math.random()*(k+1));[order[k],order[r]]=[order[r],order[k]];}if(order[0]===q.correct&&Math.random()<0.75){const k=1+Math.floor(Math.random()*(order.length-1));[order[0],order[k]]=[order[k],order[0]];}
+   order.forEach(j=>{const option=q.options[j];const label=el('label'),input=document.createElement('input');input.type='radio';input.name='adaptive-place-'+i;input.value=String(j);input.required=true;label.append(input,document.createTextNode(' '+option));field.append(label);});
    form.append(field);
   });
   const submit=el('button','action','حدّد نقطة انطلاقي');submit.type='submit';form.append(submit);

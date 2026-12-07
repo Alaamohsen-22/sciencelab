@@ -316,7 +316,7 @@ function renderMystery(c){
   introTimer=setTimeout(tick,800);
  };
  const atomDiscovery=attachAtomDiscovery(c);atomsCleanup=()=>atomDiscovery.dispose();
- c.querySelectorAll('[data-rust-answer]').forEach(b=>b.onclick=()=>{const ok=b.dataset.rustAnswer==='new',feedback=c.querySelector('#rust-feedback');feedback.className=`feedback ${ok?'':'wrong'}`;feedback.textContent=ok?'أحسنت الملاحظة! تكوّنت مادة جديدة هي الصدأ.':'محاولة جيدة! الطبقة البنية المحمرة تختلف عن الحديد اللامع؛ فكّر في تكوّن مادة جديدة ثم حاول مجددًا.';atomDiscovery.reveal(ok);LabAssessment.paint(c.querySelector('#rust-question .choices'),'[data-rust-answer]',b.dataset.rustAnswer==='new'?1:0,1,{retry:!ok});Effects.result(ok,'rust-answer',feedback);/* P2:start */if(ok&&p2rustManual)LabLearning.emit('experiment',{key:'rust',origin:feedback});/* P2:end */});
+ c.querySelectorAll('[data-rust-answer]').forEach(b=>b.onclick=()=>{const ok=b.dataset.rustAnswer==='new',feedback=c.querySelector('#rust-feedback');feedback.className=`feedback ${ok?'':'wrong'}`;feedback.textContent=ok?'أحسنت الملاحظة! تكوّنت مادة جديدة هي الصدأ.':'محاولة جيدة! الطبقة البنية المحمرة تختلف عن الحديد اللامع؛ فكّر في تكوّن مادة جديدة ثم حاول مجددًا.';atomDiscovery.reveal(ok);if(ok)LabAssessment.paint(c.querySelector('#rust-question .choices'),'[data-rust-answer]',1,1);else LabAssessment.paint(c.querySelector('#rust-question .choices'),'[data-rust-answer]',0,-1,{lock:false});Effects.result(ok,'rust-answer',feedback);/* P2:start */if(ok&&p2rustManual)LabLearning.emit('experiment',{key:'rust',origin:feedback});/* P2:end */});
  c.querySelector('#rust-reset').onclick=()=>{clearTimeout(introTimer);stopAudio();render();};c.querySelector('#discover').onclick=()=>go(3);
 }
 
