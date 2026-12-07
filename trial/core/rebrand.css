@@ -1,0 +1,7 @@
+/* Longer brand name: keep it on screen without changing the layout. */
+#sx-intro .ttl{font-size:clamp(30px,min(9vw,6.5dvh),64px)!important;line-height:1.3}
+.cover h1{font-size:clamp(32px,4.2vw,58px)!important}
+.cover h1 .tagline{font-size:.36em!important}
+.topbar .brand{font-size:clamp(15px,4.4vw,22px)!important;white-space:normal;line-height:1.3}
+.arcade-footer span,.guide-footer{overflow-wrap:anywhere}
+body main.cover.p1-cover .tagline{display:block!important;color:#126B48;margin-top:8px}

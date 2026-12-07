@@ -1,0 +1,23 @@
+/* Accessibility step 1 */
+.skip-link{position:fixed;top:-60px;inset-inline-start:8px;z-index:100000;padding:12px 18px;background:#fff;color:#12392a;border:3px solid #08794e;border-radius:12px;font-weight:bold;text-decoration:none}
+.skip-link:focus{top:8px}
+li:has(>.step-btn){position:relative;min-height:44px}
+li .step-btn{all:unset;display:contents;cursor:pointer;color:inherit;font:inherit;line-height:inherit}
+
+li:has(>.step-btn:focus-visible){outline:3px solid #08794e;outline-offset:3px}
+li .step-btn[aria-disabled="true"]{cursor:default}
+/* Contrast (AA 4.5:1) */
+.bond-diagram-toolbar>span{color:#4f5f74}
+select,.cp-lab select,.cp-lesson select,.ammonia-equation select{color:#33284a}
+.layout-current,.simulation-notes .layout-current{color:#134a30}
+.cp-neutral-equation span{color:#3d2a5c}
+.cp-use-card bdi,button[data-use] bdi{color:#33284a!important}
+.cp-prediction label,.cp-lab label{color:#2c3a33}
+/* Target size */
+.teacher-guide-entry,.science-game-entry,.p1-motion,summary,.entry-link,.nav button{min-height:44px}
+footer a,.teacher-guide-link,a.link,#app a{display:inline-block;min-height:44px;line-height:44px}
+input[type=radio],input[type=checkbox]{width:24px;height:24px}
+.cp-prediction label,.cp-post-options label,.quiz-item>label{min-height:44px;display:flex;align-items:center;gap:10px}
+
+.cp-neutral-meter span{color:#43525f}
+.cp-neutral-meter span.active{color:#1f4a6b}.cp-neutral-meter span:last-child.active{color:#7a2f4c}

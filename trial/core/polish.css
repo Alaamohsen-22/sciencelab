@@ -1,0 +1,38 @@
+/* Inline zoom: diagram grows in place, same screen; press again to shrink. */
+.bond-view.is-zoomed,.bond-practice-view.is-zoomed,.bond-hcl-view.is-zoomed,.cp-bench.cp-zoomed{overflow:auto!important;max-height:min(78dvh,640px)!important;direction:ltr;touch-action:pan-x pan-y pinch-zoom;-webkit-overflow-scrolling:touch;border:2px solid #14835a;box-shadow:inset 0 0 0 3px #fff,0 0 0 3px #14835a22}
+.bond-view.is-zoomed>.bond-diagram,.bond-practice-view.is-zoomed>.bond-diagram,.bond-hcl-view.is-zoomed>.bond-diagram{width:max(640px,200%)!important;min-width:max(640px,200%)!important;max-width:none!important;max-height:none!important}
+.cp-bench.cp-zoomed>.cp-svg{min-width:max(760px,200%)!important;width:max(760px,200%)!important;max-height:none!important}
+[data-zoom][aria-pressed="true"]::before,[data-zoom-practice][aria-pressed="true"]::before,[data-hcl-zoom][aria-pressed="true"]::before{content:"⤡"}
+/* Palestinian identity, softer shapes */
+:root{--tatreez:repeating-linear-gradient(90deg,#b9273e 0 10px,#fff 10px 14px,#08794e 14px 24px,#fff 24px 28px,#202923 28px 38px,#fff 38px 42px)}
+body button{border-radius:16px;padding:11px 24px;font-weight:700;letter-spacing:.2px;border:0;background:linear-gradient(160deg,#cf3a52,#a81e34);box-shadow:inset 0 1px 0 #ffffff55,0 4px 0 #7d1426,0 8px 14px #7d142633}
+body .secondary,body button.secondary{background:linear-gradient(#fff,#ecf6f0);color:#1f5638;border:2px solid #9fcbb0;box-shadow:inset 0 1px 0 #fff,0 3px 0 #a9cdb7,0 6px 12px #1f56381a}
+body button:active{transform:translateY(3px);box-shadow:0 1px 0 #7d1426}
+body .secondary:active{box-shadow:0 0 0 #a9cdb7}
+body button:disabled{opacity:.55;box-shadow:none}
+.bond-diagram-toolbar button,[data-zoom],[data-zoom-practice],[data-hcl-zoom]{display:inline-flex;align-items:center;gap:8px;min-height:46px}
+[data-zoom]::before,[data-zoom-practice]::before,[data-hcl-zoom]::before{content:"⤢";font-size:20px;line-height:1}
+.card,.lesson-card,.bond-map,.cp-map{border-radius:22px;position:relative;border-top:0!important}
+.card::before,.lesson-card::before{content:"";display:block;height:7px;margin:-1px -1px 12px;border-radius:22px 22px 0 0;background:var(--tatreez);opacity:.9}
+.card.bond-practice::before,.card.bond-check::before{height:6px}
+.topbar{border-bottom:0;position:relative}
+.topbar::before{content:"";position:absolute;inset-inline:0;bottom:0;height:6px;background:var(--tatreez)}
+.answer-tile{border-radius:18px!important}
+.nav button,.steps button{border-radius:16px}
+.steps button.active{box-shadow:0 4px 0 #801426,0 8px 14px #80142633}
+.badge{border-radius:999px}
+@media(max-width:700px){body button{padding:11px 18px}.zv-bar{gap:6px}}
+@media(prefers-reduced-motion:reduce){body button{transition:none}}
+
+/* Show the whole diagram at normal size (it was cropped on phones); zoom enlarges it in place. */
+.bond-view:not(.is-zoomed)>.bond-diagram,.bond-practice-view:not(.is-zoomed)>.bond-diagram,.bond-hcl-view:not(.is-zoomed)>.bond-diagram{min-width:0!important;width:100%!important}
+.bond-view:not(.is-zoomed),.bond-practice-view:not(.is-zoomed),.bond-hcl-view:not(.is-zoomed){direction:ltr}
+
+/* Lesson 3 (compounds): same inline zoom for molecule views and map figures; whole scene visible at normal size. */
+.zv-on{overflow:auto!important;max-height:min(78dvh,640px)!important;direction:ltr;touch-action:pan-x pan-y pinch-zoom;-webkit-overflow-scrolling:touch;border:2px solid #14835a;box-shadow:inset 0 0 0 3px #fff,0 0 0 3px #14835a22}
+.zv-on>svg{width:max(640px,200%)!important;min-width:max(640px,200%)!important;max-width:none!important;max-height:none!important}
+.zv-box{border-radius:18px}
+.zv-btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;margin:8px 0}
+.zv-btn::before{content:"⤢";font-size:20px;line-height:1}.zv-btn[aria-pressed="true"]::before{content:"⤡"}
+.p1-figure-zoom[aria-pressed="true"]{background:#e0f2e7!important}
+.cp-bench:not(.cp-zoomed)>.cp-svg,.cp-molecule-view:not(.zv-on)>.cp-svg{min-width:0!important;width:100%!important}

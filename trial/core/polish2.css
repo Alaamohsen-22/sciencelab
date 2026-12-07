@@ -1,0 +1,19 @@
+/* Mobile polish: compact lesson header, thinner bottom bar (2026-12-06, agreed with Alaa) */
+@media (max-width:700px){
+  .topbar{gap:6px!important;padding:8px 10px 12px!important;padding-inline-end:58px!important}
+  .topbar .brand{flex:1 0 100%!important;font-size:14px!important;line-height:1.25!important;margin:0!important}
+  .topbar{justify-content:flex-start!important}
+  .topbar button,.topbar a.teacher-guide-entry{flex:0 1 auto!important;width:auto!important;min-height:32px!important;height:auto!important;padding:4px 8px!important;font-size:12.5px!important;line-height:1.25!important;border-radius:10px!important;gap:5px!important}
+  .topbar a.teacher-guide-entry svg{width:16px!important;height:16px!important}
+  .topbar .p2-hud{flex:1 1 100%!important;flex-wrap:nowrap!important;margin:0!important;gap:5px!important;font-size:13px!important;justify-content:flex-start}
+  .topbar .p2-hud button{font-size:12.5px!important;min-height:32px!important;padding:4px 8px!important}
+  .topbar .p2-hud .p2-count{font-size:13px!important;padding:2px 8px!important}
+  .topbar .p2-hud progress,.topbar .p2-hud [role=progressbar]{width:40px!important;min-width:30px!important}
+  .nav{padding:5px 8px!important;gap:8px!important;bottom:0!important;border-radius:14px 14px 0 0!important;margin-bottom:0!important}
+  .nav button{min-height:40px!important;padding:5px 12px!important;font-size:16px!important}
+  #main-content,.shell{padding-bottom:96px!important}
+  .sx-gear{width:38px!important;height:38px!important;top:6px!important;left:8px!important}
+}
+
+/* Greeting with the student's name (shown under the site name) */
+.sx-hello{flex:1 0 100%;font-size:14px;font-weight:700;color:#126b48;margin:0}

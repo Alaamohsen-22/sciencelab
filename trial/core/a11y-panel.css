@@ -1,0 +1,77 @@
+/* Accessibility settings panel (step 2) */
+@font-face{font-family:"TajawalA11y";src:url(../assets/fonts/Tajawal-Medium.ttf) format("truetype");font-weight:400 600;font-display:swap}
+@font-face{font-family:"TajawalA11y";src:url(../assets/fonts/Tajawal-Bold.ttf) format("truetype");font-weight:700 900;font-display:swap}
+body .a11y-open{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:8px 16px;border-radius:16px;font-size:16px;font-weight:700;color:#fff;background:linear-gradient(160deg,#0e8a5c,#08794e)!important;box-shadow:0 3px 0 #05573a,0 6px 12px #05573a33!important;cursor:pointer}
+body .a11y-open .a11y-ico{font-size:22px;line-height:1}
+body .a11y-open.a11y-float{position:fixed;top:8px;inset-inline-start:8px;z-index:2400}
+.topbar .a11y-open{margin-inline-start:8px}
+.a11y-panel{position:fixed;z-index:2600;inset-inline:0;bottom:0;max-height:88dvh;overflow:auto;background:#fffdf6;color:#1f2d29;border-top:6px solid #08794e;border-radius:24px 24px 0 0;box-shadow:0 -12px 40px #0c2a1e55;padding:16px 16px 24px;direction:rtl;font-family:inherit;line-height:1.7}
+.a11y-panel[hidden]{display:none}
+@media(min-width:700px){.a11y-panel{inset-inline:auto;inset-inline-start:16px;bottom:16px;width:440px;border-radius:24px;border:3px solid #08794e}}
+.a11y-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.a11y-panel h2{margin:0;font-size:22px;color:#08794e}
+.a11y-panel h3{margin:16px 0 8px;font-size:17px;color:#b9273e}
+.a11y-note{margin:6px 0 12px;font-size:16px}
+.a11y-panel button{font-family:inherit;font-size:16px;font-weight:700;min-height:48px;border-radius:14px;border:2px solid #08794e!important;background:#fff!important;color:#14392a!important;box-shadow:0 3px 0 #bfd9cc!important;padding:8px 12px;cursor:pointer;letter-spacing:0}
+.a11y-panel button:focus-visible,.a11y-open:focus-visible{outline:4px solid #f4a300!important;outline-offset:3px}
+.a11y-panel button[aria-pressed="true"]{background:#08794e!important;color:#fff!important}
+.a11y-presets{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.a11y-preset{display:flex!important;flex-direction:column;align-items:center;gap:2px;font-size:15px!important}
+.a11y-ico{font-size:22px;line-height:1}
+.a11y-size{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.a11y-sz{display:flex!important;flex-direction:column;align-items:center}
+.a11y-sz0 .a11y-glyph{font-size:18px}.a11y-sz1 .a11y-glyph{font-size:24px}.a11y-sz2 .a11y-glyph{font-size:31px}
+.a11y-list{display:grid;gap:8px}
+.a11y-toggle{display:flex!important;align-items:center;gap:10px;text-align:start;width:100%}
+.a11y-toggle .a11y-ico{flex:0 0 32px;text-align:center}
+.a11y-toggle .a11y-t{flex:1}
+.a11y-toggle .a11y-state{flex:0 0 auto;font-size:14px;border-radius:999px;padding:2px 10px;background:#eef3f0;color:#14392a}
+.a11y-toggle[aria-pressed="true"] .a11y-state{background:#fff;color:#08794e}
+.a11y-read,.a11y-reset{width:100%;margin-top:12px}
+.a11y-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+body.a11y-panel-open{overflow:hidden}
+
+/* text size (scales the lesson content, not the panel) */
+body.a11y-size-1 #app{zoom:1.15}
+body.a11y-size-2 #app{zoom:1.3}
+/* spacing: no letter-spacing, it breaks Arabic joining */
+body.a11y-space #app,body.a11y-space #app :is(p,li,span,div,label,button,h1,h2,h3,h4){line-height:2.1!important;word-spacing:.18em}
+body.a11y-space #app :is(p,li){margin-block:.7em}
+/* readable font, bundled */
+body.a11y-font,body.a11y-font :is(button,input,select,textarea,h1,h2,h3,h4,p,li,span,div,label,summary,td,th):not(svg *){font-family:"TajawalA11y","Tajawal","Noto Sans Arabic",system-ui,sans-serif!important}
+body.a11y-font #app{font-weight:500}
+/* big touch targets */
+body.a11y-big #app :is(button,select,summary,a,.answer-tile){min-height:56px!important;min-width:56px;padding-block:12px}
+body.a11y-big #app :is(input[type=radio],input[type=checkbox]){width:32px;height:32px}
+body.a11y-big #app :is(button,.answer-tile)+:is(button,.answer-tile){margin-inline-start:6px}
+body.a11y-big #app :is(.steps button,.entry-navigation button){margin-block:4px}
+/* high contrast */
+body.a11y-hc,body.a11y-hc #app{background:#fff!important;color:#000!important}
+body.a11y-hc::before,body.a11y-hc::after,body.a11y-hc .topbar::after{display:none!important}
+body.a11y-hc #app :is(.card,.topbar,.shell,.welcome-card,section,article,main,header,nav,aside,details,dialog){background:#fff!important;color:#000!important;border:2px solid #000!important;box-shadow:none!important;background-image:none!important}
+body.a11y-hc #app :is(p,li,span,h1,h2,h3,h4,label,div,b,strong,summary,bdi){color:#000!important;text-shadow:none!important}
+body.a11y-hc #app :is(.badge,.meta,[class*=hint]){background:#fff!important;color:#000!important;border:1px solid #000!important}
+body.a11y-hc #app button,body.a11y-hc .a11y-open{background:#000!important;color:#fff!important;border:2px solid #000!important;box-shadow:none!important;text-shadow:none!important}
+body.a11y-hc #app button *{color:#fff!important}
+body.a11y-hc #app button.secondary:not([aria-pressed=true]){background:#fff!important;color:#000!important}
+body.a11y-hc #app button.secondary *{color:#000!important}
+body.a11y-hc #app :is(.current,.active,[aria-pressed=true],[aria-current]){outline:4px solid #000;outline-offset:-4px}
+body.a11y-hc #app :focus-visible{outline:5px solid #d10000!important;outline-offset:3px}
+body.a11y-hc #app svg{background:#fff!important}
+body.a11y-hc #app a{color:#00008b!important;text-decoration:underline}
+/* calm + focus: no animation, no floating rewards, no decorative backgrounds */
+body.a11y-calm *,body.a11y-calm *::before,body.a11y-calm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+body.a11y-calm :is(.p2-reward-toast,.p2-flying-star,.p2-gold-burst,.p2-station-medal,.fx-reward,#encourage-toast){display:none!important}
+body.a11y-focus::before,body.a11y-focus::after,body.a11y-focus .topbar::after{display:none!important}
+body.a11y-focus #app :is(.p1-map-intro,.teacher-coach .coach-portrait,.discovery-fact,.p2-hud .p2-badge){display:none!important}
+/* colour-blind safe: blue/orange palette + symbols, never colour alone */
+body.a11y-cb{--correct:#cfe3f7;--wrong:#ffe0b8}
+body.a11y-cb #app .answer-correct{background:#d6e8fb!important;color:#06274d!important;border:3px solid #0b4f9c!important}
+body.a11y-cb #app .answer-wrong{background:#ffe3c0!important;color:#4a2300!important;border:3px dashed #b85c00!important}
+body.a11y-cb #app .answer-correct::before{content:"✓ صحيح  ";font-weight:700}
+body.a11y-cb #app .answer-wrong::before{content:"✗ غير صحيح  ";font-weight:700}
+body.a11y-cb #app :is(.feedback-correct,.is-correct,.correct){border-inline-start:6px solid #0b4f9c}
+body.a11y-cb #app :is(.feedback-wrong,.is-wrong,.wrong){border-inline-start:6px dashed #b85c00}
+/* keep enlarged layouts inside the screen */
+html:has(body[class*="a11y-size-"]),body[class*="a11y-size-"],body.a11y-big,body.a11y-space{overflow-x:hidden}
+body[class*="a11y-size-"] #app{max-width:100%;overflow-x:clip}

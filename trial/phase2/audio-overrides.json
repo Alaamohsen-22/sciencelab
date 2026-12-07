@@ -1,0 +1,46 @@
+{
+  "cover-welcome": {
+    "file": "assets/audio/phase2/cover-welcome.mp3",
+    "text_sha256": "5ed7808a5514894dd50f93e98238b3e870911df34df85cdec2f0f63e7174d12c",
+    "voice_id": "EUojVLG1QfxaqqH4ce6s",
+    "voice_name": "Razan – Academic & Cultural Narration",
+    "model": "eleven_multilingual_v2",
+    "generation_id": "Sekq3Wq0n4QSqVtUsQwe",
+    "credits": 256,
+    "duration": 23.719184,
+    "bytes": 190005,
+    "sha256": "53c84933c12276802e48214409fef5c57ca2dde64f79ab924f9d32d0e62bed7c"
+  },
+  "reaction-result-cabbage": {
+    "file": "assets/audio/phase2/reaction-result-cabbage.mp3",
+    "text_sha256": "a869e2b21e67e86cedd89b4b7b9d38dfd08bb39f062330e034a6af181bdffe2f",
+    "voice_id": "EUojVLG1QfxaqqH4ce6s",
+    "voice_name": "Razan – Academic & Cultural Narration",
+    "model": "eleven_multilingual_v2",
+    "batch": "batch-final",
+    "duration": 11.582000000000008,
+    "bytes": 93247,
+    "sha256": "904b2690ac7f8c9e861e33888b2817effc8f30f33ba9333bbab1800e667690f1",
+    "alignment": 1.0,
+    "edit": "Removed duplicated spoken formula-name label; original written formula is unchanged."
+  },
+  "bonds-page-0": {
+    "file": "assets/audio/phase2/bonds-page-0.mp3",
+    "text_sha256": "d0e634860d89338ce1fd10dbb075e42114c14fec4e0b29ac43e466991e46c42a",
+    "voice_id": "EUojVLG1QfxaqqH4ce6s",
+    "voice_name": "Razan – Academic & Cultural Narration",
+    "model": "eleven_multilingual_v2",
+    "derived_from": [
+      "bond-goal-0",
+      "bond-goal-1",
+      "bond-goal-2",
+      "bond-goal-3",
+      "bond-goal-4",
+      "bond-goal-5"
+    ],
+    "duration": 18.050612,
+    "bytes": 144655,
+    "sha256": "8dc31d467440eb1fe3f68bb8a9915c656d7494ab9ba0f58c5b6283dfa302a9ed",
+    "credits": 0
+  }
+}

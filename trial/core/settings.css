@@ -1,0 +1,52 @@
+/* Settings gear + dialog (modelled on the reference book's settings panel). */
+@font-face{font-family:"TajawalSx";src:url(../assets/fonts/Tajawal-Medium.ttf) format("truetype");font-weight:400 600;font-display:swap}
+@font-face{font-family:"TajawalSx";src:url(../assets/fonts/Tajawal-Bold.ttf) format("truetype");font-weight:700 900;font-display:swap}
+.sx-gear{position:fixed;top:12px;left:12px;z-index:900;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;
+ border:1px solid rgba(18,107,72,.45);background:rgba(255,255,255,.88);color:#126B48;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+ box-shadow:0 4px 16px rgba(18,107,72,.18);transition:transform .25s,box-shadow .25s}
+.sx-gear:hover{transform:rotate(40deg);box-shadow:0 6px 20px rgba(18,107,72,.28)}
+.sx-gear svg{width:21px;height:21px}
+.sx-gear:focus-visible,.sx-card button:focus-visible,.sx-card input:focus-visible{outline:3px solid #7049b5;outline-offset:3px}
+.sx-ov{position:fixed;inset:0;z-index:3000;background:rgba(6,28,22,.62);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);
+ overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;display:none;align-items:flex-start;justify-content:center;padding:18px;
+ font-family:"TajawalSx",Tahoma,Arial,sans-serif;direction:rtl}
+.sx-ov.on{display:flex;animation:sx-fade .22s ease both}
+@keyframes sx-fade{from{opacity:0}to{opacity:1}}
+@keyframes sx-pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.sx-card{margin:auto;width:min(430px,94vw);background:linear-gradient(180deg,#fffef9,#f1fbf5);color:#24344b;
+ border:1px solid rgba(20,131,90,.5);border-radius:20px;padding:22px 22px 18px;box-shadow:0 30px 70px rgba(0,0,0,.4),inset 0 0 0 4px #fff;animation:sx-pop .28s ease both}
+.sx-card h3{font-size:25px;font-weight:800;color:#126B48;margin:0 0 6px;text-align:center;line-height:1.5}
+.sx-orn{display:block;width:120px;height:10px;margin:0 auto 10px;color:#c9a54a}
+.sx-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 2px;border-bottom:1px solid rgba(20,131,90,.16);min-height:50px}
+.sx-row label,.sx-lab{font-size:15px;font-weight:500;color:#24344b}
+.sx-row small{display:block;font-size:12px;color:#5d6e7e;font-weight:400}
+.sx-row input[type=range]{width:46%;min-width:120px;accent-color:#14835a;height:28px;margin:0}
+.sx-val{font-size:12px;color:#126B48;font-weight:700;min-width:38px;text-align:center}
+.sx-sw{width:52px;height:28px;min-height:0;min-width:0;box-sizing:border-box;border-radius:999px;border:1px solid rgba(20,131,90,.55);background:#e6efe9;position:relative;padding:0;flex:0 0 auto;transition:background .2s}
+.sx-sw,.sx-seg button,.sx-reset,.sx-seg button:hover,.sx-reset:hover,.sx-sw:hover{box-shadow:none}.sx-sw:hover{transform:none}
+.sx-sw span{position:absolute;top:3px;inset-inline-end:3px;width:20px;height:20px;border-radius:50%;background:#8b9a93;transition:.2s}
+.sx-sw.on{background:rgba(20,131,90,.28);border-color:#14835a}
+.sx-sw.on span{inset-inline-end:calc(100% - 23px);background:#14835a}
+.sx-theme{padding:12px 0 4px}
+.sx-theme .sx-lab{display:block;font-weight:700;color:#126B48;margin-bottom:8px}
+.sx-seg{display:flex;gap:8px}
+.sx-seg button{flex:1;padding:10px 8px;border-radius:12px;border:1px solid rgba(201,165,74,.7);background:#fff;color:#24344b;font-weight:600;font-size:14px;font-family:inherit}
+.sx-seg button:hover{transform:none;background:#f7f1de}
+.sx-seg button[aria-pressed=true]{background:linear-gradient(180deg,#f7e9b9,#ecd58d);border-color:#c9a54a;color:#4a3706}
+.sx-reset{display:block;width:100%;margin-top:12px;padding:10px;border-radius:12px;border:1px solid rgba(201,165,74,.7);background:#fffaf0;color:#4a3706;font-family:inherit;font-size:13.5px;font-weight:500}
+.sx-reset:hover{transform:none;background:#f7f1de}
+.sx-note{color:#5d6e7e;font-size:11.5px;margin:12px 0 0;line-height:1.8;text-align:center}
+.sx-close{display:block;margin:14px auto 0;border:0;border-radius:12px;padding:10px 34px;font-family:inherit;font-weight:700;font-size:15px;color:#fff;background:linear-gradient(180deg,#22a073,#126B48);box-shadow:0 6px 14px rgba(18,107,72,.3)}
+/* on the cover the left corner holds the teacher-guide button, so the gear moves to the right */
+body:has(main.cover) .sx-gear{left:auto;right:12px}
+@media(max-width:520px){body:has(main.cover) .sx-gear{right:8px}}
+/* dark theme: flip the page, keep pictures natural */
+html.sx-dark{filter:invert(.92) hue-rotate(180deg);background:#fff}
+html.sx-dark img,html.sx-dark video,html.sx-dark canvas,html.sx-dark picture{filter:invert(1) hue-rotate(180deg)}
+html.sx-dark .sx-ov,html.sx-dark #sx-intro{filter:none}
+html.sx-dark .sx-ov .sx-card{filter:none}
+/* reduce motion */
+html.sx-reduce *,html.sx-reduce *::before,html.sx-reduce *::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition:none!important;scroll-behavior:auto!important}
+html.sx-reduce .sx-gear:hover{transform:none}
+@media(max-width:520px){.sx-gear{top:8px;left:8px;width:42px;height:42px}.sx-card{padding:18px 16px 14px}.sx-row input[type=range]{width:42%}}
+@media print{.sx-gear,.sx-ov,#sx-intro{display:none!important}}

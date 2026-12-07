@@ -1,0 +1,49 @@
+.teacher-guide-home-bar {
+  display: flex;
+  justify-content: flex-end;
+  padding: .55rem max(1rem, calc((100vw - 1120px) / 2));
+  background: #f7fcf9;
+  border-bottom: 2px solid #b9273e;
+}
+.teacher-guide-entry {
+  display: inline-flex;
+  gap: .4rem;
+  align-items: center;
+  min-height: 42px;
+  padding: .18rem .75rem;
+  color: #174f37;
+  background: #f8fcf9;
+  border: 1px solid #b8d1c2;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: .95rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.teacher-guide-entry:hover { background: #e6f3e9; }
+.teacher-guide-entry svg { inline-size: 1.3rem; block-size: 1.3rem; }
+.teacher-guide-dialog {
+  width: min(1100px, calc(100% - 24px));
+  height: min(850px, calc(100% - 24px));
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  color: #20392d;
+  background: white;
+  border: 1px solid #b8d1c2;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.teacher-guide-dialog[open] { display: flex; flex-direction: column; }
+.teacher-guide-dialog::backdrop { background: #14271ee0; }
+.teacher-guide-dialog header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .65rem 1rem;
+  background: #ecf6ef;
+  border-bottom: 1px solid #c5dccd;
+}
+.teacher-guide-dialog header button { padding: .2rem 1rem; }
+.teacher-guide-dialog iframe { flex: 1; width: 100%; min-height: 0; border: 0; }
