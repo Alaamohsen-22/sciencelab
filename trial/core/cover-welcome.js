@@ -17,7 +17,6 @@
  function get(){if(!song){song=new Audio();song.preload='auto';song.src=SRC;song.dataset.discoverySong='';window.sxSong=song;}return song;}
  function stop(){if(song){try{song.pause();}catch{}}done=true;disarm();}
  function start(){
-  return; /* A14: the song no longer starts by itself; only the button starts it */
   if(done||intro()||!onCover())return;
   if(window.LabAudio&&LabAudio.muted){done=true;disarm();return;}
   const a=get();
