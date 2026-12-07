@@ -1774,7 +1774,7 @@ window.NarrationAssets = {
     "voice": "Aoede",
     "kind": "question",
     "gate": "visible",
-    "selector": "#quiz .quiz-item:nth-child(1)"
+    "selector": "#quiz .quiz-item[data-q=\"0\"]"
   },
   "reaction-post-0-feedback": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-0-feedback.mp3",
@@ -1785,7 +1785,7 @@ window.NarrationAssets = {
     "voice": "Aoede",
     "kind": "feedback",
     "gate": "graded",
-    "selector": "#quiz .quiz-item:nth-child(1)"
+    "selector": "#quiz .quiz-item[data-q=\"0\"]"
   },
   "reaction-post-1-question": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-1-question.mp3",
@@ -1796,7 +1796,7 @@ window.NarrationAssets = {
     "voice": "Aoede",
     "kind": "question",
     "gate": "visible",
-    "selector": "#quiz .quiz-item:nth-child(2)"
+    "selector": "#quiz .quiz-item[data-q=\"1\"]"
   },
   "reaction-post-1-feedback": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-1-feedback.mp3",
@@ -1807,7 +1807,7 @@ window.NarrationAssets = {
     "voice": "Aoede",
     "kind": "feedback",
     "gate": "graded",
-    "selector": "#quiz .quiz-item:nth-child(2)"
+    "selector": "#quiz .quiz-item[data-q=\"1\"]"
   },
   "reaction-post-2-question": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-2-question.mp3",
@@ -1818,7 +1818,7 @@ window.NarrationAssets = {
     "voice": "Aoede",
     "kind": "question",
     "gate": "visible",
-    "selector": "#quiz .quiz-item:nth-child(3)"
+    "selector": "#quiz .quiz-item[data-q=\"2\"]"
   },
   "reaction-post-2-feedback": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-2-feedback.mp3",
@@ -1829,7 +1829,7 @@ window.NarrationAssets = {
     "voice": "Aoede",
     "kind": "feedback",
     "gate": "graded",
-    "selector": "#quiz .quiz-item:nth-child(3)"
+    "selector": "#quiz .quiz-item[data-q=\"2\"]"
   },
   "reaction-post-3-question": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-3-question.mp3",
@@ -1840,7 +1840,7 @@ window.NarrationAssets = {
     "voice": "Aoede",
     "kind": "question",
     "gate": "visible",
-    "selector": "#quiz .quiz-item:nth-child(4)"
+    "selector": "#quiz .quiz-item[data-q=\"3\"]"
   },
   "reaction-post-3-feedback": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-3-feedback.mp3",
@@ -1851,7 +1851,7 @@ window.NarrationAssets = {
     "voice": "Aoede",
     "kind": "feedback",
     "gate": "graded",
-    "selector": "#quiz .quiz-item:nth-child(4)"
+    "selector": "#quiz .quiz-item[data-q=\"3\"]"
   },
   "reaction-post-4-question": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-4-question.mp3",
@@ -1862,7 +1862,7 @@ window.NarrationAssets = {
     "voice": "Aoede",
     "kind": "question",
     "gate": "visible",
-    "selector": "#quiz .quiz-item:nth-child(5)"
+    "selector": "#quiz .quiz-item[data-q=\"4\"]"
   },
   "reaction-post-4-feedback": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-4-feedback.mp3",
@@ -1873,7 +1873,7 @@ window.NarrationAssets = {
     "voice": "Aoede",
     "kind": "feedback",
     "gate": "graded",
-    "selector": "#quiz .quiz-item:nth-child(5)"
+    "selector": "#quiz .quiz-item[data-q=\"4\"]"
   },
   "reaction-post-5-question": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-5-question.mp3",
@@ -1884,7 +1884,7 @@ window.NarrationAssets = {
     "voice": "Aoede",
     "kind": "question",
     "gate": "visible",
-    "selector": "#quiz .quiz-item:nth-child(6)"
+    "selector": "#quiz .quiz-item[data-q=\"5\"]"
   },
   "reaction-post-5-feedback": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-5-feedback.mp3",
@@ -1895,7 +1895,7 @@ window.NarrationAssets = {
     "voice": "Aoede",
     "kind": "feedback",
     "gate": "graded",
-    "selector": "#quiz .quiz-item:nth-child(6)"
+    "selector": "#quiz .quiz-item[data-q=\"5\"]"
   },
   "reaction-post-6-question": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-6-question.mp3",
@@ -1906,7 +1906,7 @@ window.NarrationAssets = {
     "voice": "Aoede",
     "kind": "question",
     "gate": "visible",
-    "selector": "#quiz .quiz-item:nth-child(7)"
+    "selector": "#quiz .quiz-item[data-q=\"6\"]"
   },
   "reaction-post-6-feedback": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-6-feedback.mp3",
@@ -1917,7 +1917,7 @@ window.NarrationAssets = {
     "voice": "Aoede",
     "kind": "feedback",
     "gate": "graded",
-    "selector": "#quiz .quiz-item:nth-child(7)"
+    "selector": "#quiz .quiz-item[data-q=\"6\"]"
   },
   "compound-intro": {
     "file": "assets/audio/teacher/aoede-20261201/compound-intro.mp3",
