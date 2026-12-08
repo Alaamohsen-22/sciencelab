@@ -4,7 +4,7 @@
 const LabAdaptive=(()=>{
  const NAMES={1:'مبتدئ',2:'متوسط',3:'متقدم'};
  const LESSON_NAMES={bonds:'الروابط الكيميائية',reaction:'التفاعل الكيميائي ودلالاته',compounds:'أنواع المركبات الكيميائية'};
- const levels={},startLevels={},enriched={};
+ const levels={},startLevels={},enriched={},streaks={};
  let badge=null,sweepQueued=false;
 
  const PLACEMENT={
@@ -113,7 +113,7 @@ const LabAdaptive=(()=>{
   const content=document.querySelector('#content');if(!content||content.querySelector('.adaptive-reveal'))return;
   const card=el('article','card adaptive-reveal');
   card.append(el('span','badge','المسار المتكيّف'),el('h3','',first?'قيّمنا نقطة انطلاقك':'نقطة انطلاقك في هذا الدرس'),
-   el('p','','مستواك الآن: «'+levelName(lesson)+'». سيتابع المختبر إجاباتك في '+LESSON_NAMES[lesson]+': يبسّط الشرح عند الحاجة، ويتحداك بأسئلة أعمق عند التقدم.'),
+   el('p','','مستواك الآن: «'+levelName(lesson)+'». سيتابع المختبر إجاباتك في '+LESSON_NAMES[lesson]+': يقدّم مراجعة مبسطة عند الخطأ وتحدّيًا عند التقدم، ويتغير مستواك بعد ثلاث إجابات متتالية.'),
    el('p','adaptive-note','مستواك يتغير معك أثناء الدرس فقط، ولا يُحفظ شيء من إجاباتك بعد إغلاق الصفحة.'));
   const dismiss=el('button','secondary','لنبدأ الاكتشاف');dismiss.dataset.effectSilent='';dismiss.onclick=()=>card.remove();
   const actions=el('div','adaptive-actions');actions.append(dismiss);card.append(actions);
@@ -137,11 +137,13 @@ const LabAdaptive=(()=>{
  }
  function onAnswer(d){
   const lesson=d.lesson;if(!LESSON_NAMES[lesson]||!levels[lesson]||duplicate(d))return;
+  /* The level moves only after 3 answers in a row of the same kind; a review card still appears at every mistake. */
+  const run=streaks[lesson]=streaks[lesson]&&streaks[lesson].ok===!!d.ok?streaks[lesson]:{ok:!!d.ok,n:0};run.n++;
   if(d.ok){
-   setLevel(lesson,levels[lesson]+1);
+   if(run.n>=3){run.n=0;setLevel(lesson,levels[lesson]+1);}
    if(levels[lesson]===3&&!enriched[lesson]){enriched[lesson]=true;challengeCard(d);}
   }else{
-   setLevel(lesson,levels[lesson]-1);
+   if(run.n>=3){run.n=0;setLevel(lesson,levels[lesson]-1);}
    reviewCard(d);
   }
  }
@@ -159,7 +161,7 @@ const LabAdaptive=(()=>{
   const questions=PLACEMENT.bonds,answers=Array(questions.length).fill(null);
   const card=el('article','card adaptive-placement');
   card.append(el('span','badge','المسار المتكيّف · قياس نقطة الانطلاق'),el('h3','','ثلاثة أسئلة سريعة لنحدد من أين نبدأ معك'),
-   el('p','adaptive-note','الموقع يقيس مستواك أولًا، ثم يغيّر الشرح والأسئلة حسب إجاباتك أثناء الدرس. لا يُحتسب شيء من هذا في شهادتك، ولا يُحفظ شيء بعد إغلاق الصفحة.'));
+   el('p','adaptive-note','يقدّم الموقع مراجعة مبسطة عند الخطأ وتحدّيًا عند التقدم، ويتغير مستواك بعد ثلاث إجابات متتالية. لا يُحتسب شيء من هذا في شهادتك، ولا يُحفظ شيء بعد إغلاق الصفحة.'));
   const form=el('form','adaptive-placement-form');form.noValidate=false;
   questions.forEach((q,i)=>{
    const field=el('fieldset','quiz-item'),legend=el('legend','',(i+1)+'. '+q.text);field.append(legend);
