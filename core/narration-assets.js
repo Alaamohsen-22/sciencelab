@@ -1877,8 +1877,8 @@ window.NarrationAssets = {
   },
   "reaction-post-5-question": {
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-5-question.mp3",
-    "text": "ما لون ماء الملفوف عند إضافته إلى القاعدة؟ أحمر، أو أخضر، أو يبقى بنفسجيًا بلا تغيّر.",
-    "duration": 9.84,
+    "text": "ما لون ماء الملفوف عند إضافته إلى القاعدة؟ الخيار الأول: أحمر. الخيار الثاني: أخضر.",
+    "duration": 10.2,
     "lesson": "reaction",
     "page": 13,
     "voice": "Aoede",
