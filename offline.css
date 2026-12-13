@@ -1,0 +1,8 @@
+.ikt-offline { margin-block: .9rem .6rem; text-align: start; }
+.ikt-offline button { border: 1px solid #47725e; background: #f9fff9; color: #164e37; border-radius: .75rem; padding: .45rem .8rem; font-weight: 700; }
+.ikt-offline button:focus-visible { outline: 3px solid #196b49; outline-offset: 3px; }
+.ikt-offline button:disabled { opacity: .8; cursor: wait; }
+.ikt-offline p { margin: .25rem 0 0; font-size: .87rem; line-height: 1.65; color: #365347; }
+.ikt-offline [hidden] { display: none !important; }
+.ikt-offline { box-sizing: border-box; max-width: 100%; padding-inline: .5rem; }
+.ikt-offline button { max-width: 100%; white-space: normal; }
