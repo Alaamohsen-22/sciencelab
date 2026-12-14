@@ -4,7 +4,18 @@ const LabNarration=(()=>{
  let trackIndex=0,tracks=[],playbackVersion=0,guideScope='',activeTarget=null;
  // Teacher recordings start by explicit choice; existing laboratory effects are unchanged.
  const assets=()=>window.NarrationAssets||{};
- const tracksFor=id=>{if(id==='bonds-page-0'&&document.querySelector('.adaptive-placement'))id='bond-placement-intro';const a=assets()[id];return a?.playlist?a.playlist.map(key=>assets()[key]).filter(a=>a?.file):a?.file?[a]:[];};
+ const tracksFor=id=>{
+  if(id==='bonds-page-0'&&document.querySelector('.adaptive-placement'))id='bond-placement-intro';
+  const a=assets()[id];
+  if(a?.questionTrack?.file&&a.orderedChoices){
+   const question=document.querySelector('#app '+a.selector);
+   const order=[...(question?.querySelectorAll('input[type=radio]')||[])].map(input=>Number(input.value));
+   if(order.length!==a.orderedChoices.length||new Set(order).size!==order.length||!order.every(i=>a.orderedChoices[i]?.file))return [];
+   return [a.questionTrack,...order.map(i=>a.orderedChoices[i])];
+  }
+  return a?.playlist?a.playlist.map(key=>assets()[key]).filter(a=>a?.file):a?.file?[a]:[];
+ };
+
  const sourceFor=id=>tracksFor(id)[0]?.file||null;
  async function catalogue(){if(scripts)return scripts;request??=fetch('phase2/scripts.json').then(r=>{if(!r.ok)throw Error('Narration scripts unavailable');return r.json();}).then(c=>scripts=new Map(c.map(s=>[s.id,s]))).catch(()=>new Map());return request;}
  function context(){if(document.querySelector('.cover'))return {lesson:'cover',page:null};if(document.querySelector('#lesson-catalog'))return {lesson:'shared',page:null};return LabLearning.context();}
@@ -21,7 +32,7 @@ const LabNarration=(()=>{
   if(activeId===id&&player&&!player.ended){if(!player.paused){player.pause();clear();return true;}try{await player.play();updateButtons();return true;}catch{return false;}}
   stop();Effects.stop(false);LabAudio.stop();activeId=id;activeTarget=node;tracks=tracksFor(id);trackIndex=0;const version=playbackVersion;currentRoot=document.querySelector('#content,.cover,#lesson-catalog');player??=document.createElement('audio');player.hidden=true;player.preload='none';player.dataset.labNarration='';if(!player.isConnected)document.body.append(player);player.src=file;
   async function showCaption(){return;const local=tracks[trackIndex];const script=local?.text?local:(await catalogue()).get(id);if(version!==playbackVersion||activeId!==id||!script||player.paused)return;caption?.remove();caption=document.createElement('div');caption.className='p2-caption';caption.dataset.phase2Ui='';caption.setAttribute('role','status');caption.textContent=script.text;document.body.append(caption);const focus=local?.selector&&document.querySelector(local.selector);highlight(focus||node);const thisCaption=caption;setTimeout(()=>{if(caption===thisCaption)caption.remove();},Math.min(12000,3000+script.text.length*25));}
-  player.onended=()=>{if(version!==playbackVersion)return;if(trackIndex+1<tracks.length&&eligible(id)&&!LabAudio.muted&&LabAudio.volume>0&&currentRoot?.isConnected){trackIndex++;player.src=tracks[trackIndex].file;player.play().catch(()=>{clear();LabAudio.release('narration');});}else{clear();LabAudio.release('narration');}};player.onpause=()=>{document.querySelectorAll('.p2-voice-focus').forEach(n=>n.classList.remove('p2-voice-focus'));updateButtons();};player.onplay=()=>{highlight(node);updateButtons();showCaption();};player.ontimeupdate=()=>{const cue=tracks[trackIndex]?.cues?.find(c=>player.currentTime>=c.start&&player.currentTime<=c.end);if(caption&&cue)caption.textContent=cue.text;};player.onerror=()=>{clear();const button=document.querySelector(`[data-p2-voice-id="${id}"]`);if(button)button.title='تعذر تحميل التسجيل؛ اضغط للمحاولة مجددًا';};
+  player.onended=()=>{if(version!==playbackVersion)return;if(trackIndex+1<tracks.length&&eligible(id)&&!LabAudio.muted&&LabAudio.volume>0&&currentRoot?.isConnected&&(!assets()[id]?.orderedChoices||activeTarget?.isConnected)){trackIndex++;player.src=tracks[trackIndex].file;player.play().catch(()=>{clear();LabAudio.release('narration');});}else{clear();LabAudio.release('narration');}};player.onpause=()=>{document.querySelectorAll('.p2-voice-focus').forEach(n=>n.classList.remove('p2-voice-focus'));updateButtons();};player.onplay=()=>{highlight(node);updateButtons();showCaption();};player.ontimeupdate=()=>{const cue=tracks[trackIndex]?.cues?.find(c=>player.currentTime>=c.start&&player.currentTime<=c.end);if(caption&&cue)caption.textContent=cue.text;};player.onerror=()=>{clear();const button=document.querySelector(`[data-p2-voice-id="${id}"]`);if(button)button.title='تعذر تحميل التسجيل؛ اضغط للمحاولة مجددًا';};
   try{await player.play();return version===playbackVersion;}catch{clear();return false;}
  }
  function button(id,label,node){const b=document.createElement('button');b.type='button';b.className='welcome-toggle audio-listen';b.dataset.effectSilent='';b.dataset.phase2Ui='';b.dataset.p2VoiceId=id;b.setAttribute('aria-pressed','false');b.innerHTML='<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12H11L18 6V26L11 20H5Z" fill="currentColor"/><path d="M22 10q8 6 0 12" fill="none" stroke="currentColor" stroke-width="3"/></svg>';b.append(document.createTextNode(label));b.onclick=()=>play(id,node);return b;}

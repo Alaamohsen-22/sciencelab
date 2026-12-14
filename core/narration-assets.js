@@ -1766,6 +1766,8 @@ window.NarrationAssets = {
     "anchor": ".info-section-title"
   },
   "reaction-post-0-question": {
+    "questionTrack": {"file": "assets/audio/teacher/reaction-assessment-20261214/q1-0.mp3", "text": "ما المواد الناتجة في نشاط الميزان؟", "duration": 3.65},
+    "orderedChoices": [{"file": "assets/audio/teacher/reaction-assessment-20261214/q1-1.mp3", "text": "الماء.", "duration": 1.57}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q1-2.mp3", "text": "الهيدروجين والأكسجين.", "duration": 3.08}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q1-3.mp3", "text": "الماء والأكسجين.", "duration": 1.838}],
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-0-question.mp3",
     "text": "ما المواد الناتجة في نشاط الميزان؟ الماء، أو الهيدروجين والأكسجين، أو الماء والأكسجين.",
     "duration": 9.36,
@@ -1788,6 +1790,8 @@ window.NarrationAssets = {
     "selector": "#quiz .quiz-item[data-q=\"0\"]"
   },
   "reaction-post-1-question": {
+    "questionTrack": {"file": "assets/audio/teacher/reaction-assessment-20261214/q2-0.mp3", "text": "ما معاملا الكالسيوم وأكسيد الكالسيوم اللذان يوازنان المعادلة: كالسيوم زائد أكسجين، يُعطي أكسيد الكالسيوم؟", "duration": 10.98},
+    "orderedChoices": [{"file": "assets/audio/teacher/reaction-assessment-20261214/q2-1.mp3", "text": "واحد، واحد.", "duration": 2.57}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q2-2.mp3", "text": "اثنان، اثنان.", "duration": 2.75}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q2-3.mp3", "text": "اثنان، واحد.", "duration": 2.048}],
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-1-question.mp3",
     "text": "ما معاملا Ca وCaO اللذان يوازنان المعادلة؟ واحد وواحد، أو اثنان واثنان، أو اثنان وواحد.",
     "duration": 13.8,
@@ -1810,6 +1814,8 @@ window.NarrationAssets = {
     "selector": "#quiz .quiz-item[data-q=\"1\"]"
   },
   "reaction-post-2-question": {
+    "questionTrack": {"file": "assets/audio/teacher/reaction-assessment-20261214/q3-0.mp3", "text": "ما الغاز الناتج في نشاط الألمنيوم وحمض الكبريتيك؟", "duration": 5.05},
+    "orderedChoices": [{"file": "assets/audio/teacher/reaction-assessment-20261214/q3-1.mp3", "text": "الهيدروجين.", "duration": 1.89}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q3-2.mp3", "text": "الأكسجين.", "duration": 1.76}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q3-3.mp3", "text": "ثاني أكسيد الكربون.", "duration": 1.871}],
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-2-question.mp3",
     "text": "ما الغاز الناتج في نشاط الألمنيوم وحمض الكبريتيك؟ الهيدروجين، أو الأكسجين، أو ثاني أكسيد الكربون.",
     "duration": 11.24,
@@ -1832,6 +1838,8 @@ window.NarrationAssets = {
     "selector": "#quiz .quiz-item[data-q=\"2\"]"
   },
   "reaction-post-3-question": {
+    "questionTrack": {"file": "assets/audio/teacher/reaction-assessment-20261214/q4-0.mp3", "text": "ما لون الخبز بعد إضافة اليود؟", "duration": 4.22},
+    "orderedChoices": [{"file": "assets/audio/teacher/reaction-assessment-20261214/q4-1.mp3", "text": "أخضر.", "duration": 1.6}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q4-2.mp3", "text": "بنفسجي غامق مائل إلى الأسود.", "duration": 4.28}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q4-3.mp3", "text": "أصفر برتقالي.", "duration": 2.036}],
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-3-question.mp3",
     "text": "ما لون الخبز بعد إضافة اليود؟ أخضر، أو بنفسجي غامق مائل إلى الأسود، أو أصفر برتقالي.",
     "duration": 11.24,
@@ -1854,6 +1862,8 @@ window.NarrationAssets = {
     "selector": "#quiz .quiz-item[data-q=\"3\"]"
   },
   "reaction-post-4-question": {
+    "questionTrack": {"file": "assets/audio/teacher/reaction-assessment-20261214/q5-0.mp3", "text": "ما الراسب الناتج عند مزج محلولي نترات الفضة وملح الطعام؟", "duration": 6.26},
+    "orderedChoices": [{"file": "assets/audio/teacher/reaction-assessment-20261214/q5-1.mp3", "text": "كلوريد الفضة الأبيض.", "duration": 2.66}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q5-2.mp3", "text": "أكسيد الفضة.", "duration": 1.85}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q5-3.mp3", "text": "نترات الصوديوم.", "duration": 1.602}],
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-4-question.mp3",
     "text": "ما الراسب الناتج عند مزج محلولي نترات الفضة وملح الطعام؟ كلوريد الفضة الأبيض، أو أكسيد الفضة، أو نترات الصوديوم.",
     "duration": 10.76,
@@ -1876,6 +1886,8 @@ window.NarrationAssets = {
     "selector": "#quiz .quiz-item[data-q=\"4\"]"
   },
   "reaction-post-5-question": {
+    "questionTrack": {"file": "assets/audio/teacher/reaction-assessment-20261214/q6-0.mp3", "text": "ما لون ماء الملفوف عند إضافته إلى القاعدة؟", "duration": 5.07},
+    "orderedChoices": [{"file": "assets/audio/teacher/reaction-assessment-20261214/q6-1.mp3", "text": "أحمر.", "duration": 1.8}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q6-2.mp3", "text": "أخضر.", "duration": 1.78}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q6-3.mp3", "text": "يبقى بنفسجيًا بلا تغيّر.", "duration": 2.899}],
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-5-question.mp3",
     "text": "ما لون ماء الملفوف عند إضافته إلى القاعدة؟ أحمر، أو أخضر، أو يبقى بنفسجيًا بلا تغيّر.",
     "duration": 9.84,
@@ -1898,6 +1910,8 @@ window.NarrationAssets = {
     "selector": "#quiz .quiz-item[data-q=\"5\"]"
   },
   "reaction-post-6-question": {
+    "questionTrack": {"file": "assets/audio/teacher/reaction-assessment-20261214/q7-0.mp3", "text": "ما ناتج تفاعل المغنيسيوم مع الأكسجين؟", "duration": 3.94},
+    "orderedChoices": [{"file": "assets/audio/teacher/reaction-assessment-20261214/q7-1.mp3", "text": "أكسيد المغنيسيوم الأبيض.", "duration": 2.75}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q7-2.mp3", "text": "هيدروكسيد المغنيسيوم.", "duration": 2.72}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q7-3.mp3", "text": "كلوريد المغنيسيوم.", "duration": 1.514}],
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-6-question.mp3",
     "text": "ما ناتج تفاعل المغنيسيوم مع الأكسجين؟ أكسيد المغنيسيوم الأبيض، أو هيدروكسيد المغنيسيوم، أو كلوريد المغنيسيوم.",
     "duration": 10.8,
@@ -1920,6 +1934,8 @@ window.NarrationAssets = {
     "selector": "#quiz .quiz-item[data-q=\"6\"]"
   },
   "reaction-post-7-question": {
+    "questionTrack": {"file": "assets/audio/teacher/reaction-assessment-20261214/q8-0.mp3", "text": "أي العبارات تصف التفاعل الكيميائي؟", "duration": 4.84},
+    "orderedChoices": [{"file": "assets/audio/teacher/reaction-assessment-20261214/q8-1.mp3", "text": "تتحول مواد إلى مواد جديدة لها صفات مختلفة.", "duration": 6.15}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q8-2.mp3", "text": "يتغير شكل المادة أو حجمها فقط وتبقى صفاتها.", "duration": 6.18}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q8-3.mp3", "text": "تذوب مادة في الماء دون تكوّن مادة جديدة.", "duration": 4.855}],
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-7-question.mp3",
     "text": "أي العبارات تصف التفاعل الكيميائي؟ تتحول مواد إلى مواد جديدة لها صفات مختلفة، أو يتغير شكل المادة أو حجمها فقط وتبقى صفاتها، أو تذوب مادة في الماء دون تكوّن مادة جديدة.",
     "duration": 19.16,
@@ -1942,6 +1958,8 @@ window.NarrationAssets = {
     "selector": "#quiz .quiz-item[data-q=\"7\"]"
   },
   "reaction-post-8-question": {
+    "questionTrack": {"file": "assets/audio/teacher/reaction-assessment-20261214/q9-0.mp3", "text": "ما المعاملات التي توازن المعادلة: مغنيسيوم زائد أكسجين، يُعطي أكسيد المغنيسيوم؟ بالترتيب: المغنيسيوم، ثم الأكسجين، ثم أكسيد المغنيسيوم.", "duration": 15.9},
+    "orderedChoices": [{"file": "assets/audio/teacher/reaction-assessment-20261214/q9-1.mp3", "text": "واحد، واحد، واحد.", "duration": 3.74}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q9-2.mp3", "text": "اثنان، واحد، اثنان.", "duration": 3.55}, {"file": "assets/audio/teacher/reaction-assessment-20261214/q9-3.mp3", "text": "واحد، واحد، اثنان.", "duration": 2.912}],
     "file": "assets/audio/teacher/aoede-20261201/reaction-post-8-question.mp3",
     "text": "ما المعاملات التي توازن المعادلة ماغنيسيوم زائد أكسجين يعطي أكسيد المغنيسيوم؟ واحد، واحد، واحد، أو اثنان، واحد، اثنان، أو واحد، واحد، اثنان.",
     "duration": 20.0,
