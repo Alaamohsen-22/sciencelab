@@ -16,6 +16,6 @@
 .adaptive-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
 .adaptive-challenge-feedback{margin:10px 0 0;font-size:17px;line-height:1.8}
 .adaptive-placement-form{display:grid;gap:6px}
-@media(max-width:700px){.adaptive-badge{font-size:15px;padding:6px 12px;inset-inline-start:10px;inset-block-end:calc(62px + env(safe-area-inset-bottom, 0px))}}
+@media(max-width:700px){.adaptive-badge{position:static;width:max-content;max-width:100%;margin:0 0 .75rem;font-size:15px;padding:6px 12px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){.adaptive-pulse{animation:none}}
 @media print{.adaptive-badge{display:none!important}}

@@ -70,9 +70,14 @@ const LabAdaptive=(()=>{
  function paintBadge(lesson,changed=''){
   mountBadge();
   if(!lesson||!levels[lesson]||!lessonActive(lesson)){badge.hidden=true;return;}
-  badge.hidden=false;badge.dataset.level=String(levels[lesson]);
-  badge.textContent='';badge.append(el('span','adaptive-badge-dot'),el('span','adaptive-badge-text','مستواك الآن: '+levelName(lesson)));
-  if(changed){const note=el('span','adaptive-badge-change',changed);badge.append(note);badge.classList.remove('adaptive-pulse');void badge.offsetWidth;badge.classList.add('adaptive-pulse');}
+  const content=document.querySelector('#app #content');
+  if(content&&badge.parentElement!==content.parentElement)content.before(badge);
+  badge.hidden=false;const level=String(levels[lesson]);
+  if(badge.dataset.level!==level||!badge.querySelector('.adaptive-badge-text')||changed){
+   badge.dataset.level=level;
+   badge.replaceChildren(el('span','adaptive-badge-dot'),el('span','adaptive-badge-text','مستواك الآن: '+levelName(lesson)));
+   if(changed){const note=el('span','adaptive-badge-change',changed);badge.append(note);badge.classList.remove('adaptive-pulse');void badge.offsetWidth;badge.classList.add('adaptive-pulse');}
+  }
  }
  function currentLesson(){if(typeof LabLearning==='undefined')return null;const c=LabLearning.context();return LESSON_NAMES[c.lesson]?c.lesson:null;}
 
