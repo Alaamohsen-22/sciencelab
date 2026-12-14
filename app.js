@@ -39,7 +39,7 @@ function journeyIcon(index){
  return index<3?`<svg class="journey-icon" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${paths[index]}</svg>`:'';
 }
 function stopAudio(){if(currentAudio){currentAudio.pause();currentAudio=null}}
-function go(n){LabAudio.stop();Bonds.close();clearTimeout(quizTransition);if(n>=0&&!student.trim())n=-1;Effects.stop(false);clearTimeout(introTimer);stopAudio();page=Math.max(-1,Math.min(titles.length-1,n));render();window.scrollTo(0,0)}
+function go(n){if(page===0&&n>0&&preScore===null){const form=document.querySelector('#pretest');if(form){const start=form.querySelector('[type=submit]');if(!start.disabled)start.click();else{document.querySelector('#pre-result').textContent='أجب عن الأسئلة الأربعة أولًا حتى نختار مسارك.';form.querySelector('input:not(:disabled)')?.focus();}return;}}LabAudio.stop();Bonds.close();clearTimeout(quizTransition);if(n>=0&&!student.trim())n=-1;Effects.stop(false);clearTimeout(introTimer);stopAudio();page=Math.max(-1,Math.min(titles.length-1,n));render();window.scrollTo(0,0)}
 function render(){
  celebrationCleanup();
  Effects.stop(false);
@@ -186,13 +186,24 @@ const preQuestions=[
  ['لماذا نوازن المعادلة الكيميائية؟',['لجعل أسماء المواد متشابهة.','لزيادة عدد المواد الناتجة.','لتحقيق تساوي عدد ذرات كل عنصر في طرفي المعادلة.'],2,'الموازنة تحقق تساوي عدد ذرات كل عنصر في الطرفين.']
 ];
 function renderPretest(c){
- c.innerHTML=`<article class="card"><span class="badge">اختبار قبلي · نقطة انطلاقك</span><p>لنكتشف ما تعرفه! هذا الاختبار للتعلّم فقط، ولا تُحتسب نتيجته في شهادة الإنجاز. يمكنك متابعة الدرس مهما كانت النتيجة.</p><form id="pretest">${preQuestions.map((q,i)=>`<fieldset class="quiz-item"><legend>${i+1}. ${q[0]}</legend>${q[1].map((a,j)=>`<label><input type="radio" required name="pre${i}" value="${j}" ${preAnswers[i]===j?'checked':''}> ${a}</label>`).join('')}<div id="pre-feedback-${i}" aria-live="polite"></div></fieldset>`).join('')}<button class="action" type="submit">اكتشف نتيجتك</button></form><div id="pre-result" role="status"></div><button id="pre-continue" class="secondary action">لنبدأ التعلّم ←</button></article>`;
- const gradePre=(i,award=false)=>{const item=document.querySelectorAll('#pretest .quiz-item')[i],el=document.querySelector(`#pre-feedback-${i}`),ok=preAnswers[i]===preQuestions[i][2];LabAssessment.paint(item,'input',preAnswers[i],preQuestions[i][2]);el.className='feedback '+(ok?'':'wrong');el.textContent=(ok?'✓ ':'✗ ')+preQuestions[i][3];if(award){Effects.result(ok,'pre-'+i,item,el);if(ok)LabAssessment.hold(document.querySelector('#pretest'),n=>preAnswers[+n.name.slice(3)]!==undefined);}};
- const results=()=>{document.querySelector('#pretest').querySelectorAll('input,button[type=submit]').forEach(n=>n.disabled=true);preQuestions.forEach((q,i)=>{LabAssessment.paint(document.querySelectorAll('#pretest .quiz-item')[i],'input',preAnswers[i],q[2]);const ok=preAnswers[i]===q[2],el=document.querySelector(`#pre-feedback-${i}`);el.className=`feedback ${ok?'':'wrong'}`;el.textContent=(ok?'✓ أحسنت! ':'فرصة لنتعلّم: ')+q[3];});document.querySelector('#pre-result').className='feedback';document.querySelector('#pre-result').textContent=`نتيجتك ${preScore} من 4. ${preScore===4?'بداية رائعة!':'هذه نقطة انطلاقك، وستكتشف الإجابات خلال الرحلة.'} تابع الدرس بثقة؛ هذه النتيجة لا تؤثر في شهادتك.`;};
- if(preScore!==null)results();else preQuestions.forEach((q,i)=>{if(preAnswers[i]!==undefined)gradePre(i);});
- document.querySelector('#pretest').onchange=e=>{if(!e.target.matches('input[type=radio]'))return;const i=+e.target.name.slice(3);if(preAnswers[i]!==undefined)return;preAnswers[i]=+e.target.value;gradePre(i,true);};
- document.querySelector('#pretest').onsubmit=e=>{e.preventDefault();if(preScore!==null||!preQuestions.every((q,i)=>preAnswers[i]!==undefined))return;preScore=preQuestions.reduce((sum,q,i)=>sum+(preAnswers[i]===q[2]?1:0),0);/* P2:start */LabLearning.emit('test',{key:'pre',score:preScore,total:preQuestions.length,pass:preQuestions.length+1});/* P2:end */results();};
- const retry=document.createElement('button');retry.type='button';retry.className='secondary';retry.id='pre-retry';retry.textContent='إعادة الاختبار القبلي';c.querySelector('#pre-result').after(retry);retry.onclick=()=>{preAnswers={};preScore=null;go(0);};document.querySelector('#pre-continue').onclick=()=>go(1);
+ c.innerHTML=`<article class="card"><span class="badge">اختبار قبلي · نقطة انطلاقك</span><p>أجب عن الأسئلة الأربعة ليختار المختبر الشرح الأنسب لك. هذا الاختبار للتعلّم فقط ولا يؤثر في شهادة الإنجاز.</p><form id="pretest">${preQuestions.map((q,i)=>`<fieldset class="quiz-item"><legend>${i+1}. ${q[0]}</legend>${q[1].map((a,j)=>`<label><input type="radio" required name="pre${i}" value="${j}" ${preAnswers[i]===j?'checked':''}> ${a}</label>`).join('')}<div id="pre-feedback-${i}" aria-live="polite"></div></fieldset>`).join('')}<button class="action" type="submit">ابدأ مسار التعلّم ←</button></form><div id="pre-result" role="status"></div><button id="pre-continue" class="secondary action" type="button" hidden>تابع إلى أهداف الدرس ←</button></article>`;
+ const form=c.querySelector('#pretest'), finish=form.querySelector('[type=submit]'), next=c.querySelector('#pre-continue');
+ const hints=['فكّر في التغيّر الذي تتكوّن فيه مادة جديدة.','فكّر في اسم المواد التي نبدأ بها قبل أن تظهر مادة جديدة.','لاحظ ما ظهر أثناء خلط المادتين، وفكّر فيما يدل عليه.','قارن عدد الذرات قبل التفاعل وبعده.'];
+ const answered=()=>preQuestions.every((_,i)=>preAnswers[i]!==undefined);
+ const refresh=()=>{finish.disabled=!answered()||preScore!==null;next.hidden=preScore===null;};
+ function gradePre(i,award=false){
+  const item=form.querySelectorAll('.quiz-item')[i],el=item.querySelector(`#pre-feedback-${i}`),ok=preAnswers[i]===preQuestions[i][2];
+  LabAssessment.paint(item,'input',preAnswers[i],ok?preQuestions[i][2]:-1);
+  el.className='feedback '+(ok?'':'wrong');el.textContent=ok?'أحسنت! '+preQuestions[i][3]:'فكّر: '+hints[i];
+  if(award)Effects.result(ok,'pre-'+i,item,el);
+ }
+ if(preScore!==null)c.querySelector('#pre-result').textContent='جهّزنا مسار التعلّم. تابع إلى أهداف الدرس.';
+ preQuestions.forEach((_,i)=>{if(preAnswers[i]!==undefined)gradePre(i);});
+ refresh();
+ form.onchange=e=>{if(!e.target.matches('input[type=radio]'))return;const i=+e.target.name.slice(3);if(preAnswers[i]!==undefined)return;preAnswers[i]=+e.target.value;gradePre(i,true);refresh();};
+ function finishPre(){if(preScore!==null||!answered())return;preScore=preQuestions.reduce((sum,q,i)=>sum+(preAnswers[i]===q[2]?1:0),0);/* P2:start */LabLearning.emit('test',{key:'pre',score:preScore,total:preQuestions.length,pass:preQuestions.length+1});/* P2:end */c.querySelector('#pre-result').textContent='جهّزنا مسار التعلّم. تابع إلى أهداف الدرس.';refresh();next.focus();}
+ form.onsubmit=e=>{e.preventDefault();finishPre();};
+ next.onclick=()=>go(1);
 }
 function renderGoals(c){c.innerHTML=`<article class="card"><span class="badge">خريطة اكتشافاتنا</span><h3>في نهاية الدرس، يُتوقع من الطالب أن يكون قادرًا على أن:</h3><ol class="goals"><li>يميّز بين المواد المتفاعلة والمواد الناتجة.</li><li>يُعرّف التفاعل الكيميائي.</li><li>يوازن معادلة كيميائية بسيطة.</li><li>يُعدّد دلالات حدوث التفاعل الكيميائي.</li><li>يُحاكي تجربة كيميائية باستخدام المختبر الرقمي.</li></ol><p>سنبدأ بالشرح والأنشطة بالترتيب، ثم نراجع اكتشافاتنا في الاختبار البعدي ونصدر شهادة الإنجاز.</p></article>`;}
 

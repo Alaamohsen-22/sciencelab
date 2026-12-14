@@ -136,7 +136,7 @@ const LabAdaptive=(()=>{
   return now-last<800;
  }
  function onAnswer(d){
-  const lesson=d.lesson;if(!LESSON_NAMES[lesson]||!levels[lesson]||duplicate(d))return;
+  const lesson=d.lesson;if(!LESSON_NAMES[lesson]||!levels[lesson]||(lesson==='reaction'&&d.page===0)||duplicate(d))return;
   /* The level moves only after 3 answers in a row of the same kind; a review card still appears at every mistake. */
   const run=streaks[lesson]=streaks[lesson]&&streaks[lesson].ok===!!d.ok?streaks[lesson]:{ok:!!d.ok,n:0};run.n++;
   if(d.ok){

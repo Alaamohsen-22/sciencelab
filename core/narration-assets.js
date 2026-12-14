@@ -560,7 +560,7 @@ window.NarrationAssets = {
     "lesson": "bonds",
     "page": 8,
     "gate": "page",
-    "selector": ".bond-quiz-item",
+    "selector": ".bond-quiz-card",
     "file": "assets/audio/teacher/bonds-20261130/g8-bonds-page-8.mp3",
     "duration": 25.008
   },
