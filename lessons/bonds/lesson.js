@@ -24,11 +24,11 @@ const Bonds=(()=>{
   if(p===0)intro(c);else if(p<=5)example(c,BondData.models[p-1]);else if(p===6)comparison(c);else if(p===7)BondMap.render(c,()=>show(8));else if(p===8)quiz(c);else certificate(c);
   window.scrollTo(0,0);
  }
- function choices(host,key,q){LabAssessment.choices(host,q,{solved:state.done.has(key),onCorrect:()=>state.done.add(key),onAnswer:ok=>feedback(ok,key,host,q.hint,q.explain)});}
+ function choices(host,key,q){LabAssessment.choices(host,q,{solved:state.done.has(key),onCorrect:()=>state.done.add(key),onAnswer:(ok,_i,hint)=>feedback(ok,key,host,hint,q.explain)});}
 
  function intro(c){
   c.innerHTML=`<article class="card"><span class="badge">ماذا سنكتشف؟</span><h3>الأهداف التعليمية</h3><ol class="goals">${BondData.goals.map(g=>`<li>${g}</li>`).join('')}</ol></article><article class="card bond-intro"><div><span class="badge">سؤال البداية</span><h3>كيف ترتبط الذرات مع بعضها لتكوّن المواد؟</h3><p>الرابطة الكيميائية قوة تربط الذرات أو الأيونات في المواد. سنكتشف في هذا الدرس نوعين: الرابطة الأيونية والرابطة التساهمية.</p><p>ابدأ بالمفهوم، ثم شاهد المثال وجرّبه بنفسك.</p></div><svg viewBox="0 0 280 190" role="img" aria-label="ذرات مرتبطة تمثيل توضيحي"><path d="M74 95H207M140 95L175 36" stroke="#b0a0cc" stroke-width="12"/><circle cx="70" cy="95" r="42" fill="#bceaf0"/><circle cx="211" cy="95" r="34" fill="#d7c6ed"/><circle cx="175" cy="36" r="24" fill="#ead9a5"/><circle cx="57" cy="81" r="10" fill="#fff9"/></svg></article><article class="card bond-check" id="bond-intro-check"></article><p class="bond-note">المؤثرات الصوتية تعليمية وتوضيحية؛ لا تعني أن الإلكترونات أو الروابط تصدر هذه الأصوات في الواقع.</p>`;
-  choices(c.querySelector('#bond-intro-check'),'intro-check',{text:'ما الذي سنفسّره باستخدام الروابط الكيميائية؟',options:['كيف ترتبط الذرات أو الأيونات لتكوين المواد','كيف تختفي الذرات','كيف تتغير أسماء العناصر'],correct:0,hint:'الرابطة قوة تجمع الجسيمات ولا تغيّر اسم العنصر.',explain:'الرابطة تفسّر ارتباط الذرات أو الأيونات في المواد.'});
+  choices(c.querySelector('#bond-intro-check'),'intro-check',{text:'ما الذي سنفسّره باستخدام الروابط الكيميائية؟',options:['كيف ترتبط الذرات أو الأيونات لتكوين المواد','كيف تختفي الذرات','كيف تتغير أسماء العناصر'],correct:0,practiceHint:'انظر إلى الرسم أعلى السؤال: قارن أسماء الجسيمات ومواقعها.',explain:'الرابطة تفسّر ارتباط الذرات أو الأيونات في المواد.'});
  }
  function example(c,m){
   const first=m.id==='lif'||m.id==='h2';

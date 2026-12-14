@@ -84,7 +84,8 @@ const LabAdaptive=(()=>{
 
  function reviewCard(d){
   document.querySelectorAll('.adaptive-review').forEach(n=>n.remove());
-  const map=REMEDIAL[d.lesson]||{},text=map[d.page]||map.default;if(!text)return;
+  const isTest=(d.lesson==='reaction'&&d.page===13)||(d.lesson==='bonds'&&d.page===8)||(d.lesson==='compounds'&&(d.page===0||d.page===6));
+  const map=REMEDIAL[d.lesson]||{},text=isTest?map[d.page]||map.default:({reaction:'ارجع لآخر ملاحظة وسجّل ما تغيّر وما بقي كما هو. قارن ملاحظتك بالخيارات.',bonds:'ارجع إلى الرسم، وتتبع ما يحدث لكل إلكترون قبل تكوّن الرابطة وبعدها.',compounds:'ارجع إلى الدليل في المحطة. قارن الاختيارات بأثر المادة في التجربة أو بصيغتها.'}[d.lesson]);if(!text)return;
   const card=el('article','card adaptive-review');
   card.append(el('span','badge','مراجعة مبسطة · المسار المتكيّف'),el('h3','','خلينا نراجع بشكل أبسط'),el('p','',text));
   const dismiss=el('button','secondary','فهمت، أكمل');dismiss.dataset.effectSilent='';dismiss.onclick=()=>card.remove();
@@ -103,8 +104,8 @@ const LabAdaptive=(()=>{
   let locked=false;
   box.querySelectorAll('[data-ad-choice]').forEach(b=>b.onclick=()=>{
    if(locked)return;locked=true;const i=+b.dataset.adChoice,ok=i===q.correct;
-   LabAssessment.paint(card,'[data-ad-choice]',i,q.correct,{lock:true});
-   feedback.textContent=(ok?'✓ أحسنت، تحدٍّ ناجح! ':'✗ فرصة للمراجعة: ')+q.explain;
+   LabAssessment.practicePaint(box,'[data-ad-choice]',i,q.correct,{retry:!ok,onRetry:()=>{locked=false;feedback.textContent='';}});
+   feedback.textContent=ok?'✓ أحسنت، تحدٍّ ناجح! '+q.explain:'✗ راجع المعطيات في السؤال وقارنها بكل خيار، ثم حاول مرة أخرى.';
    if(ok)Effects.result(true,'adaptive-challenge-'+d.lesson,card);
   });
   insertAfter(d.origin,card);
