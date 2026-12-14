@@ -110,9 +110,10 @@ const LabNarration=(()=>{
    if(!feedback)return;
    const previous=document.querySelector('[data-shared-feedback-voice]');
    if(previous){if(activeId===previous.dataset.p2VoiceId)stop();previous.remove();}
-   const id=d.ok?'shared-correct':'shared-retry';
+   if(d.ok)return;
+   const id='shared-retry';
    if(!sourceFor(id))return;
-   const listen=button(id,d.ok?'استمع إلى التعزيز':'استمع إلى إرشاد إعادة المحاولة',d.origin);
+   const listen=button(id,'استمع إلى إرشاد إعادة المحاولة',d.origin);
    listen.dataset.sharedFeedbackVoice='';
    d.origin.dataset.sharedFeedbackHost='';
    feedback.after(listen);
