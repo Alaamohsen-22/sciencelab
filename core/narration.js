@@ -18,7 +18,7 @@ const LabNarration=(()=>{
 
  const sourceFor=id=>tracksFor(id)[0]?.file||null;
  async function catalogue(){if(scripts)return scripts;request??=fetch('phase2/scripts.json').then(r=>{if(!r.ok)throw Error('Narration scripts unavailable');return r.json();}).then(c=>scripts=new Map(c.map(s=>[s.id,s]))).catch(()=>new Map());return request;}
- function context(){if(document.querySelector('.cover'))return {lesson:'cover',page:null};if(document.querySelector('#lesson-catalog'))return {lesson:'shared',page:null};return LabLearning.context();}
+ function context(){if(document.querySelector('#app .cover'))return {lesson:'cover',page:null};if(document.querySelector('#app #lesson-catalog'))return {lesson:'shared',page:null};return LabLearning.context();}
  function pageId(){const c=context();return c.lesson==='cover'?'cover-welcome':c.lesson==='shared'?'shared-lab-welcome':c.lesson+'-page-'+c.page;}
  function quizIndex(){return +(document.querySelector('.bond-quiz-item>p')?.textContent.match(/السؤال\s+(\d+)/)?.[1]||0)-1;}
  function quizOutcome(){const result=document.querySelector('#bond-quiz-result');if(!result)return '';return result.querySelector('p')?.textContent.includes('حققت درجة النجاح')?'bond-post-pass':'bond-post-retry';}

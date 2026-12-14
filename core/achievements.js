@@ -53,6 +53,7 @@ const LabAchievements = (() => {
   }
   const privatePlacement = t => t.lesson==='reaction' && t.key==='pre';
   function test(d){
+    if(privatePlacement(d))return; // placement only; adaptive routing consumes the original event separately
     if(!Number.isInteger(d.score)||!Number.isInteger(d.total)||d.score<0||d.score>d.total)return;
     ledger.tests.push({id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),lesson:d.lesson,key:d.key,score:d.score,total:d.total,date:new Date().toISOString()});ledger.tests=ledger.tests.slice(-60);save();
     if(d.key==='post'&&d.score>=d.pass)award('mastery:'+d.lesson,'mastery',d.lesson,'الإتقان في '+LESSONS[d.lesson],d.origin);

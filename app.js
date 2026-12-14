@@ -186,21 +186,14 @@ const preQuestions=[
  ['لماذا نوازن المعادلة الكيميائية؟',['لجعل أسماء المواد متشابهة.','لزيادة عدد المواد الناتجة.','لتحقيق تساوي عدد ذرات كل عنصر في طرفي المعادلة.'],2,'الموازنة تحقق تساوي عدد ذرات كل عنصر في الطرفين.']
 ];
 function renderPretest(c){
- c.innerHTML=`<article class="card"><span class="badge">اختبار قبلي · نقطة انطلاقك</span><p>أجب عن الأسئلة الأربعة ليختار المختبر الشرح الأنسب لك. هذا الاختبار للتعلّم فقط ولا يؤثر في شهادة الإنجاز.</p><form id="pretest">${preQuestions.map((q,i)=>`<fieldset class="quiz-item"><legend>${i+1}. ${q[0]}</legend>${q[1].map((a,j)=>`<label><input type="radio" required name="pre${i}" value="${j}" ${preAnswers[i]===j?'checked':''}> ${a}</label>`).join('')}<div id="pre-feedback-${i}" aria-live="polite"></div></fieldset>`).join('')}<button class="action" type="submit">ابدأ مسار التعلّم ←</button></form><div id="pre-result" role="status"></div><button id="pre-continue" class="secondary action" type="button" hidden>تابع إلى أهداف الدرس ←</button></article>`;
+ c.innerHTML=`<article class="card"><span class="badge">اختبار قبلي · نقطة انطلاقك</span><p>أجب عن الأسئلة الأربعة ليختار المختبر الشرح الأنسب لك. هذا الاختبار للتعلّم فقط ولا يؤثر في شهادة الإنجاز.</p><form id="pretest">${preQuestions.map((q,i)=>`<fieldset class="quiz-item"><legend>${i+1}. ${q[0]}</legend>${q[1].map((a,j)=>`<label><input type="radio" required name="pre${i}" value="${j}" ${preAnswers[i]===j?'checked':''}> ${a}</label>`).join('')}</fieldset>`).join('')}<button class="action" type="submit">ابدأ مسار التعلّم ←</button></form><div id="pre-result" role="status"></div><button id="pre-continue" class="secondary action" type="button" hidden>تابع إلى أهداف الدرس ←</button></article>`;
  const form=c.querySelector('#pretest'), finish=form.querySelector('[type=submit]'), next=c.querySelector('#pre-continue');
- const hints=['فكّر في التغيّر الذي تتكوّن فيه مادة جديدة.','فكّر في اسم المواد التي نبدأ بها قبل أن تظهر مادة جديدة.','لاحظ ما ظهر أثناء خلط المادتين، وفكّر فيما يدل عليه.','قارن عدد الذرات قبل التفاعل وبعده.'];
+ form.querySelectorAll('.quiz-item').forEach((item,i)=>{const voice=LabNarration.button('reaction-pre-'+i+'-question','استمع إلى السؤال',item);voice.classList.add('question-listen');item.append(voice);});
  const answered=()=>preQuestions.every((_,i)=>preAnswers[i]!==undefined);
- const refresh=()=>{finish.disabled=!answered()||preScore!==null;next.hidden=preScore===null;};
- function gradePre(i,award=false){
-  const item=form.querySelectorAll('.quiz-item')[i],el=item.querySelector(`#pre-feedback-${i}`),ok=preAnswers[i]===preQuestions[i][2];
-  LabAssessment.paint(item,'input',preAnswers[i],ok?preQuestions[i][2]:-1);
-  el.className='feedback '+(ok?'':'wrong');el.textContent=ok?'أحسنت! '+preQuestions[i][3]:'فكّر: '+hints[i];
-  if(award)Effects.result(ok,'pre-'+i,item,el);
- }
+ const refresh=()=>{finish.disabled=!answered()||preScore!==null;next.hidden=preScore===null;form.querySelectorAll('input[type=radio]').forEach(input=>input.disabled=preScore!==null);};
  if(preScore!==null)c.querySelector('#pre-result').textContent='جهّزنا مسار التعلّم. تابع إلى أهداف الدرس.';
- preQuestions.forEach((_,i)=>{if(preAnswers[i]!==undefined)gradePre(i);});
  refresh();
- form.onchange=e=>{if(!e.target.matches('input[type=radio]'))return;const i=+e.target.name.slice(3);if(preAnswers[i]!==undefined)return;preAnswers[i]=+e.target.value;gradePre(i,true);refresh();};
+ form.onchange=e=>{if(!e.target.matches('input[type=radio]'))return;const i=+e.target.name.slice(3);if(preAnswers[i]!==undefined)return;preAnswers[i]=+e.target.value;refresh();};
  function finishPre(){if(preScore!==null||!answered())return;preScore=preQuestions.reduce((sum,q,i)=>sum+(preAnswers[i]===q[2]?1:0),0);/* P2:start */LabLearning.emit('test',{key:'pre',score:preScore,total:preQuestions.length,pass:preQuestions.length+1});/* P2:end */c.querySelector('#pre-result').textContent='جهّزنا مسار التعلّم. تابع إلى أهداف الدرس.';refresh();next.focus();}
  form.onsubmit=e=>{e.preventDefault();finishPre();};
  next.onclick=()=>go(1);
