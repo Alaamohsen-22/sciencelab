@@ -87,6 +87,38 @@ const LabAchievements = (() => {
     return `<svg viewBox="0 0 120 136" aria-hidden="true"><defs><linearGradient id="badge-g${n}" x2=".8" y2="1"><stop stop-color="#fff1a6"/><stop offset=".45" stop-color="#f4c34f"/><stop offset="1" stop-color="#ad7020"/></linearGradient></defs><path d="m29 85-6 45 37-17 37 17-6-45" fill="${n%2?'#126b48':'#ce303c'}"/><path d="m60 5 46 26v54l-46 27-46-27V31Z" fill="url(#badge-g${n})" stroke="#bc892e" stroke-width="3"/><path d="m60 15 36 22v42l-36 22-36-22V37Z" fill="#fff8e9" stroke="#126b48" stroke-width="3"/>${icons[n%6]}<path d="M31 75q6 17 22 18m36-18q-6 17-22 18" fill="none" stroke="#126b48" stroke-width="4"/></svg>`;
   };
   function element(tag,cls,text){const n=document.createElement(tag);n.className=cls||'';if(text!==undefined)n.textContent=text;n.dataset.phase2Ui='';return n;}
+  function resultDownload(visibleTests){
+    const latest = new Map();
+    for (const test of visibleTests) if (test.key === 'post' && LESSONS[test.lesson]) latest.set(test.lesson,test);
+    if (!latest.size) return null;
+    const panel = element('div','p2-result-download');
+    const button = element('button','secondary','تنزيل ملخص النتائج');
+    button.type = 'button';
+    button.dataset.effectSilent = '';
+    const note = element('p','','الملخص يعرض آخر نتيجة بعدية لكل درس مكتمل، دون اسم أو إجابات. يُنزّل على جهازك فقط، وأنت تختار إن كنت تريد مشاركته مع المعلم.');
+    note.id = 'p2-result-download-note';
+    button.setAttribute('aria-describedby',note.id);
+    button.onclick = () => {
+      const lines = ['اكتشف: مختبر التصوّر العلمي','ملخص نتائج الاختبارات البعدية',''];
+      for (const [lesson,title] of Object.entries(LESSONS)) {
+        const result = latest.get(lesson);
+        if (!result) continue;
+        const format = new Intl.NumberFormat('ar',{numberingSystem:'arab'});
+        lines.push(`${title}: ${format.format(result.score)} من ${format.format(result.total)}`);
+      }
+      const file = new Blob(['\uFEFF', lines.join('\r\n')+'\r\n'],{type:'text/plain;charset=utf-8'});
+      const url = URL.createObjectURL(file);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'iktashif-results.txt';
+      panel.append(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(url),60000);
+    };
+    panel.append(button,note);
+    return panel;
+  }
   function openBag(){
     load();LabAudio.stop();const dialog=element('dialog','p2-bag');dialog.setAttribute('aria-labelledby','p2-bag-title');
     const head=element('header','p2-bag-head'),title=element('h2','','رحلتي العلمية – حقيبة إنجازاتي');title.id='p2-bag-title';const close=element('button','secondary','إغلاق والعودة');close.dataset.effectSilent='';close.onclick=()=>dialog.close();head.append(title,close);dialog.append(head);
@@ -99,7 +131,7 @@ const LabAchievements = (() => {
     if(earned.size&&LabNarration.sourceFor('shared-medal'))badgesBox.after(LabNarration.button('shared-medal','استمع إلى تهنئة الوسام',badgesBox));
     if(list.some(x=>x.kind==='lesson')&&LabNarration.sourceFor('shared-lesson'))journey.append(LabNarration.button('shared-lesson','استمع إلى تهنئة إكمال الدرس',journey));
     const experiments=element('details','p2-history');experiments.append(element('summary','','تجاربي ومهماتي المنجزة'));const ul=element('ul');list.filter(x=>!['mastery','lesson'].includes(x.kind)).forEach(a=>ul.append(element('li','',`${a.label} · ${a.value} نجمة`)));if(!ul.children.length)ul.append(element('li','','تنتظرك أولى اكتشافاتك.'));experiments.append(ul);dialog.append(experiments);
-    const tests=element('section','p2-tests');const visibleTests=ledger.tests.filter(t=>!privatePlacement(t));tests.append(element('h3','','نتائج الاختبارات'));if(!visibleTests.length)tests.append(element('p','','تظهر نتائجك هنا بعد تصحيح الاختبار.'));visibleTests.slice(-12).reverse().forEach(t=>tests.append(element('p','',`${LESSONS[t.lesson]} · ${t.key==='post'?'بعدي':'قبلي'}: ${t.score} / ${t.total} · ${new Date(t.date).toLocaleDateString('ar-PS')}`)));dialog.append(tests);
+    const tests=element('section','p2-tests');const visibleTests=ledger.tests.filter(t=>!privatePlacement(t));tests.append(element('h3','','نتائج الاختبارات'));if(!visibleTests.length)tests.append(element('p','','تظهر نتائجك هنا بعد تصحيح الاختبار.'));visibleTests.slice(-12).reverse().forEach(t=>tests.append(element('p','',`${LESSONS[t.lesson]} · ${t.key==='post'?'بعدي':'قبلي'}: ${t.score} / ${t.total} · ${new Date(t.date).toLocaleDateString('ar-PS')}`)));const resultFile=resultDownload(visibleTests);if(resultFile)tests.append(resultFile);dialog.append(tests);
     const certificates=element('section','p2-certificates');certificates.append(element('h3','','شهاداتي المحفوظة'));Object.values(ledger.certificates).forEach(cert=>{const b=element('button','secondary','عرض شهادة '+LESSONS[cert.lesson]);b.dataset.effectSilent='';b.onclick=()=>showCertificate(cert);certificates.append(b);});if(!Object.keys(ledger.certificates).length)certificates.append(element('p','','تُحفظ الشهادة بعد استحقاقها وظهورها وفق شروط الدرس الأصلية.'));dialog.append(certificates);
     const settings=element('details','p2-preferences');settings.append(element('summary','','تفضيلات الاستماع والحركة'));const fx=element('button','secondary',LabAudio.muted?'تشغيل الأصوات':'كتم الأصوات');fx.setAttribute('aria-pressed',String(LabAudio.muted));fx.dataset.effectSilent='';fx.onclick=()=>{LabAudio.setMuted(!LabAudio.muted);fx.textContent=LabAudio.muted?'تشغيل الأصوات':'كتم الأصوات';fx.setAttribute('aria-pressed',String(LabAudio.muted));};settings.append(fx);const sfx=element('button','secondary',LabAudio.effectsMuted?'تشغيل المؤثرات فقط':'إيقاف المؤثرات فقط');sfx.dataset.effectSilent='';sfx.setAttribute('aria-pressed',String(LabAudio.effectsMuted));sfx.onclick=()=>{LabAudio.setEffectsMuted(!LabAudio.effectsMuted);sfx.textContent=LabAudio.effectsMuted?'تشغيل المؤثرات فقط':'إيقاف المؤثرات فقط';sfx.setAttribute('aria-pressed',String(LabAudio.effectsMuted));};settings.append(sfx);if(typeof LabNarration!=='undefined')settings.append(LabNarration.preferences());settings.append(element('small','','تبقى جميع المهمات والدرجات متاحة عند كتم الصوت.'));dialog.append(settings);
     if(saveWarning)dialog.append(element('p','p2-storage-warning','المتصفح منع التخزين؛ تبقى الإنجازات في هذه الجلسة فقط. اسمح بتخزين بيانات الموقع للاحتفاظ بها.'));
