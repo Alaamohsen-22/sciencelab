@@ -42,10 +42,12 @@ const Bonds=(()=>{
   if(m.id==='h2'){
    const extra=document.createElement('article');extra.className='card bond-hcl-example';c.append(extra);
    stopSupplement=BondHCl.mount(extra,{saved:state.hcl??={},pauseWatching:()=>pauseCurrent(),onFeedback:(ok,key,host,hint='',explain='')=>feedback(ok,key,host,hint,explain,{visualOnly:ok}),onVerified:host=>{state.done.add('hcl-practice');feedback(true,'hcl-verified',host,'','زوج مشترك واحد يكوّن رابطة تساهمية أحادية H–Cl.');},onReset:()=>state.done.delete('hcl-practice')});
+   lessonLocalExample(extra,'hcl');
    choices(extra.querySelector('.bond-hcl-check'),'hcl-check',{text:'لماذا تُعد الرابطة في جزيء HCl تساهمية؟',options:['لأن الذرتين تتشاركان بزوج إلكتروني','لأن H يفقد إلكترونه بالكامل للكلور','لأن الذرتين تصبحان أيونين موجبين'],correct:0,hint:'تتبّع الإلكترونين بين الذرتين: هل يشتركان أم ينتقل أحدهما بالكامل؟',explain:'تتشارك H وCl بزوج واحد في رابطة تساهمية أحادية، رغم اختلاف العنصرين.'});
   }
   dispose=()=>{stopView();stopPractice();stopSupplement();};
   choices(c.querySelector('.bond-check'),m.id+'-check',m.question);
+  lessonLocalExample(c,m.id);
   if(m.id==='mgcl2')choices(c.querySelector('.bond-book-question'),'ionic-extra',BondData.extras.ionic);
   if(m.id==='ch4')choices(c.querySelector('.bond-book-question'),'covalent-extra',BondData.extras.covalent);
  }

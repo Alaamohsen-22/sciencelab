@@ -747,6 +747,9 @@ body .cover>.p1-motion,body .p1-cover>.p1-motion{position:static!important;inset
 .ik-sim-note summary{cursor:pointer;align-content:center;font-weight:700;min-block-size:44px}
 .ik-sim-note p{margin:.15rem 0 .4rem;padding-inline-start:.85rem}
 
+.ik-local-example summary{cursor:pointer;align-content:center;min-block-size:44px;color:#14543a;font-weight:700}
+.ik-local-example p{margin:.2rem 0 .5rem}
+
 /* core/reaction-stations.css */
 /* Compact navigation for the reaction lesson. Other lesson navigators stay as they are. */
 .reaction-stations{margin:12px 0 8px;border:1px solid #b6cfbc;border-radius:15px;background:#fffdf5;box-shadow:0 3px 0 #b7cdbfc0;color:#173d2d}

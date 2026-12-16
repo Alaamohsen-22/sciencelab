@@ -70,3 +70,6 @@ body .cover>.p1-motion,body .p1-cover>.p1-motion{position:static!important;inset
 /* The safety sentence is always visible; operating hints can be expanded. */
 .ik-sim-note summary{cursor:pointer;align-content:center;font-weight:700;min-block-size:44px}
 .ik-sim-note p{margin:.15rem 0 .4rem;padding-inline-start:.85rem}
+
+.ik-local-example summary{cursor:pointer;align-content:center;min-block-size:44px;color:#14543a;font-weight:700}
+.ik-local-example p{margin:.2rem 0 .5rem}
