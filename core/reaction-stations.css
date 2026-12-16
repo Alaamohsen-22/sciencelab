@@ -1,0 +1,17 @@
+/* Compact navigation for the reaction lesson. Other lesson navigators stay as they are. */
+.reaction-stations{margin:12px 0 8px;border:1px solid #b6cfbc;border-radius:15px;background:#fffdf5;box-shadow:0 3px 0 #b7cdbfc0;color:#173d2d}
+.reaction-stations>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 12px;border-radius:14px;font-weight:700}
+.reaction-stations>summary::-webkit-details-marker{display:none}
+.reaction-stations>summary:focus-visible,.reaction-stations .reaction-stations-list>button:focus-visible{outline:3px solid #14613f;outline-offset:-4px}
+.reaction-stations-label{flex:none;font-weight:800;color:#14613f}
+.reaction-stations-current{border-inline-start:1px solid #d6e2d8;padding-inline-start:10px;line-height:1.5;flex:1;min-width:0;overflow-wrap:anywhere}
+.reaction-stations-arrow{font-size:1.25em;line-height:1;color:#14613f}
+.reaction-stations[open] .reaction-stations-arrow{transform:rotate(180deg)}
+.reaction-stations>.steps.reaction-stations-list{display:block!important;position:static;max-height:min(16rem,45vh);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#628d75 #f1f7f1;border-top:1px solid #d6e2d8;padding:5px 8px;margin:0}
+.reaction-stations>.reaction-stations-list::before,.reaction-stations>.reaction-stations-list>button.active::after{display:none}
+.reaction-stations>.reaction-stations-list>button{display:block;width:100%;max-width:none;min-width:0;min-height:44px;text-align:start;white-space:normal;border:0;border-radius:8px;margin:3px 0;padding:7px 10px;box-shadow:none;background:#f2f7f2;color:#214838;font-size:1rem;scroll-snap-align:none}
+.reaction-stations>.reaction-stations-list>button.active{background:#a92137;color:white}
+.reaction-stations>.reaction-stations-list>button span{display:inline;font:inherit}
+.reaction-stations-hint{border-top:1px solid #d6e2d8;padding:5px 10px;margin:0;text-align:center;font-size:.85rem;color:#315646}
+@media(max-width:700px){.reaction-stations>summary{font-size:.9rem}}
+@media print{.reaction-stations{display:none!important}}
