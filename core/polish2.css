@@ -21,8 +21,13 @@
 /* A11: keep the calm-motion button out of the cover title */
 body .cover>.p1-motion,body .p1-cover>.p1-motion{position:static!important;inset:auto!important;align-self:center;order:98;margin:4px auto 0}
 
-/* A12: on phones the fixed previous/next bar and the gear must not cover status and warning lines */
-@media(max-width:700px){html{scroll-padding-bottom:96px;scroll-padding-top:72px}#content{padding-bottom:96px}#content :is([role=status],.feedback,.safe,.lab-hint,.legend){scroll-margin-bottom:96px;scroll-margin-top:72px}}
+/* Keep lesson content and navigation in document order on narrow viewports. */
+@media(max-width:700px){
+ html{scroll-padding-top:72px}
+ #content :is([role=status],.feedback,.safe,.lab-hint,.legend){scroll-margin-top:1rem}
+ .shell>.nav{position:static;padding-bottom:max(5px,env(safe-area-inset-bottom))!important}
+ .shell>.nav button{min-height:44px!important}
+}
 
 /* C2: compact top bar */
 .tb-more{position:relative;flex:0 0 auto}
