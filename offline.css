@@ -6,3 +6,6 @@
 .ikt-offline [hidden] { display: none !important; }
 .ikt-offline { box-sizing: border-box; max-width: 100%; padding-inline: .5rem; }
 .ikt-offline button { max-width: 100%; white-space: normal; }
+.ikt-offline-packs { margin-block: 1rem .25rem; padding: .4rem .85rem; border: 1px solid #a5c4b7; border-radius: 1rem; background: #f7fcf8; }
+.ikt-offline-packs summary { cursor: pointer; min-height: 44px; align-content: center; color: #164e37; font-weight: 700; }
+.ikt-offline-packs[hidden] { display: none; }
