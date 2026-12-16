@@ -95,7 +95,7 @@ const LabAchievements = (() => {
     const button = element('button','secondary','تنزيل ملخص النتائج');
     button.type = 'button';
     button.dataset.effectSilent = '';
-    const note = element('p','','الملخص يعرض آخر نتيجة بعدية لكل درس مكتمل، دون اسم أو إجابات. يُنزّل على جهازك فقط، وأنت تختار إن كنت تريد مشاركته مع المعلم.');
+    const note = element('p','','الملخص يعرض آخر نتيجة لكل اختبار بعدي أتممته، دون اسم أو إجابات. يُنزّل على جهازك فقط، وأنت تختار إن كنت تريد مشاركته مع المعلم.');
     note.id = 'p2-result-download-note';
     button.setAttribute('aria-describedby',note.id);
     button.onclick = () => {
