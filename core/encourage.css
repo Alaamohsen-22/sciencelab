@@ -24,3 +24,10 @@ body::after{bottom:10%;inset-inline-end:5%;animation-delay:-6s;font-size:70px}
 @media (prefers-reduced-motion:reduce){#content .card,.fx-reward,body::before,body::after{animation:none}#encourage-toast.enc-show{animation-duration:.01s}.enc-spark{display:none}}
 
 .p2-flying-star b{direction:ltr;unicode-bidi:isolate;left:50%;transform:translateX(-50%);top:78px;white-space:nowrap}
+
+/* Default reward text stays readable without bouncing or sparks. */
+body:not(.ikt-full-celebrations) #encourage-toast.enc-show{animation:ikt-enc-fade 1.9s ease both}
+body:not(.ikt-full-celebrations) #encourage-toast .enc-text{font-size:clamp(16px,4vw,20px);padding:.35em .85em}
+body:not(.ikt-full-celebrations) .fx-reward{animation:none}
+@keyframes ikt-enc-fade{0%,100%{opacity:0}12%,85%{opacity:1}}
+@media(prefers-reduced-motion:reduce){body:not(.ikt-full-celebrations) #encourage-toast.enc-show{animation:none;opacity:1}}

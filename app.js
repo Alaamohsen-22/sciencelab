@@ -156,7 +156,7 @@ function renderQuiz(c){
 let certificateDate=null,celebrationCleanup=()=>{};
 const certificateText='تقديرًا لاجتيازه/اجتيازها بنجاح رحلة التعلّم التفاعلي في درس التفاعل الكيميائي ودلالاته، وإظهاره/إظهارها مهارات الملاحظة والاستكشاف والتفكير العلمي';
 function celebrateCertificate(){
- if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ if(!LabCelebration.allowsMotion())return;
  const layer=document.createElement('div');layer.className='certificate-stars';layer.setAttribute('aria-hidden','true');
  for(let i=0;i<48;i++){const star=document.createElement('span');star.textContent=i%3?'✦':'★';star.style.cssText=`--x:${Math.random()*100}vw;--drift:${(Math.random()-.5)*24}vw;--size:${12+Math.random()*25}px;--delay:${Math.random()*1.8}s;--duration:${2.8+Math.random()*1.2}s`;layer.append(star);}
  document.body.append(layer);const timer=setTimeout(()=>layer.remove(),6500);

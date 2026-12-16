@@ -10,7 +10,7 @@
   if(ok){let i;do{i=Math.floor(Math.random()*praise.length);}while(i===last&&praise.length>1);last=i;text=praise[i][0];clip=praise[i][1];}else{let i;do{i=Math.floor(Math.random()*RETRY.length);}while(i===lastRetry&&RETRY.length>1);lastRetry=i;text=RETRY[i][0];clip=RETRY[i][1];}
   h.className='';void h.offsetWidth;h.textContent='';
   const t=document.createElement('span');t.className='enc-text';t.textContent=(ok?'⭐ ':'💪 ')+text;h.append(t);
-  if(ok)for(let k=0;k<8;k++){const s=document.createElement('i');s.className='enc-spark';s.style.setProperty('--a',(k*45)+'deg');h.append(s);}
+  if(ok&&LabCelebration.allowsMotion())for(let k=0;k<8;k++){const s=document.createElement('i');s.className='enc-spark';s.style.setProperty('--a',(k*45)+'deg');h.append(s);}
   h.className=ok?'enc-show enc-ok':'enc-show enc-try';
   speak(clip);
   clearTimeout(timer);timer=setTimeout(()=>{h.className='';},1900);
