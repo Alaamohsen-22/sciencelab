@@ -66,3 +66,7 @@ body .cover>.p1-motion,body .p1-cover>.p1-motion{position:static!important;inset
 
 /* Hide only the redundant global shortcut in phone lesson headers. */
 @media(max-width:700px){.topbar[data-phone-lesson-header]>[data-audio-access]{display:none!important}}
+
+/* The safety sentence is always visible; operating hints can be expanded. */
+.ik-sim-note summary{cursor:pointer;align-content:center;font-weight:700;min-block-size:44px}
+.ik-sim-note p{margin:.15rem 0 .4rem;padding-inline-start:.85rem}

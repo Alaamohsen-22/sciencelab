@@ -743,6 +743,10 @@ body .cover>.p1-motion,body .p1-cover>.p1-motion{position:static!important;inset
 /* Hide only the redundant global shortcut in phone lesson headers. */
 @media(max-width:700px){.topbar[data-phone-lesson-header]>[data-audio-access]{display:none!important}}
 
+/* The safety sentence is always visible; operating hints can be expanded. */
+.ik-sim-note summary{cursor:pointer;align-content:center;font-weight:700;min-block-size:44px}
+.ik-sim-note p{margin:.15rem 0 .4rem;padding-inline-start:.85rem}
+
 /* core/reaction-stations.css */
 /* Compact navigation for the reaction lesson. Other lesson navigators stay as they are. */
 .reaction-stations{margin:12px 0 8px;border:1px solid #b6cfbc;border-radius:15px;background:#fffdf5;box-shadow:0 3px 0 #b7cdbfc0;color:#173d2d}
