@@ -41,6 +41,15 @@ function journeyIcon(index){
 function stopAudio(){if(currentAudio){currentAudio.pause();currentAudio=null}}
 function go(n){if(page===0&&n>0&&preScore===null){const form=document.querySelector('#pretest');if(form){const start=form.querySelector('[type=submit]');if(!start.disabled)start.click();else{document.querySelector('#pre-result').textContent='أجب عن الأسئلة الأربعة أولًا حتى نختار مسارك.';form.querySelector('input:not(:disabled)')?.focus();}return;}}LabAudio.stop();Bonds.close();clearTimeout(quizTransition);if(n>=0&&!student.trim())n=-1;Effects.stop(false);clearTimeout(introTimer);stopAudio();page=Math.max(-1,Math.min(titles.length-1,n));render();window.scrollTo(0,0)}
 const stationNumber=n=>n.toLocaleString('ar-EG');
+function renderCompactLessonStations(titles,current,dataName,navLabel){
+ return `<details class="reaction-stations"><summary><span class="reaction-stations-label">محطات الدرس</span><span class="reaction-stations-current"><bdi>${stationNumber(current+1)} من ${stationNumber(titles.length)}</bdi>: ${titles[current]}</span><span class="reaction-stations-arrow" aria-hidden="true">⌄</span></summary><nav class="steps reaction-stations-list" aria-label="${navLabel}">${titles.map((title,i)=>`<button type="button" ${dataName}="${i}" data-effect-silent class="${i===current?'active':''}" ${i===current?'aria-current="step"':''}><span>${stationNumber(i+1)}. ${title}</span></button>`).join('')}</nav><p class="reaction-stations-hint">مرّر لعرض المحطات الـ${stationNumber(titles.length)}</p></details>`;
+}
+function bindCompactLessonStations(dataName,show,headingSelector){
+ const root=document.querySelector('#app'),stations=root.querySelector('.reaction-stations');
+ stations.addEventListener('keydown',e=>{if(e.key==='Escape'&&stations.open){e.preventDefault();stations.open=false;stations.querySelector('summary').focus();}});
+ stations.querySelectorAll(`[${dataName}]`).forEach(button=>button.onclick=e=>{stations.open=false;show(Number(button.getAttribute(dataName)));if(e.detail===0){const heading=root.querySelector(headingSelector);heading?.setAttribute('tabindex','-1');heading?.focus({preventScroll:true});}});
+}
+
 function render(){
  celebrationCleanup();
  Effects.stop(false);
