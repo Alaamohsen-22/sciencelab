@@ -58,3 +58,6 @@ body .cover>.p1-motion,body .p1-cover>.p1-motion{position:static!important;inset
  .topbar[data-phone-lesson-header] [data-audio-access]::before{content:'🔊' / '';font-size:19px;line-height:1}
  .topbar[data-phone-lesson-header] [data-audio-access][aria-pressed=false]::before{content:'🔇' / ''}
 }
+
+/* Hide only the redundant global shortcut in phone lesson headers. */
+@media(max-width:700px){.topbar[data-phone-lesson-header]>[data-audio-access]{display:none!important}}
