@@ -10,8 +10,8 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = ('index.html', 'games/index.html', 'teacher-guide/index.html')
 CODE = {'.css', '.js', '.html'}
-MEDIA = {'.mp3', '.mpeg', '.m4a', '.wav', '.woff', '.webp', '.pdf'}
-files = {p for p in (ROOT / d for d in ('app.js', 'style.css', 'effects.js', 'cover.css', 'lessons.js', 'offline.js', 'offline.css'))}
+MEDIA = {'.mp3', '.mpeg', '.m4a', '.wav', '.woff', '.woff2', '.ttf', '.webp', '.pdf'}
+files = {p for p in (ROOT / d for d in ('app.js', 'site.css', 'effects.js', 'lessons.js', 'offline.js'))}
 files.update(ROOT / p for p in PAGES)
 for folder in ('core', 'lessons', 'games', 'teacher-guide', 'assets'):
     files.update(p for p in (ROOT / folder).rglob('*') if p.is_file() and p.suffix in CODE | MEDIA and not (p.parent.name.startswith(('bonds-', 'reaction-')) and p.name.startswith('source')))
@@ -19,6 +19,15 @@ files.update(ROOT / path for path in ('assets/audio/rewards/manifest.json', 'pha
 # Old welcome takes are retained online as archival source, not used by the site.
 files.difference_update(ROOT / f'assets/audio/{name}' for name in ('welcome-alaa.mp3', 'welcome-alaa-clear.mp3'))
 paths = {p.relative_to(ROOT).as_posix(): p for p in sorted(files)}
+# The main page uses the bundle. Keep component styles that standalone pages load.
+bundled = set(json.loads((ROOT / 'scripts/site-styles.json').read_text()))
+standalone = [p for p in PAGES if p != 'index.html']
+keep = set()
+for page in standalone:
+    html = (ROOT / page).read_text()
+    for href in re.findall(r'href="([^"]+\.css)(?:\?[^"]*)?"', html):
+        keep.add(posixpath.normpath(posixpath.join(posixpath.dirname(page), href)))
+paths = {name: file for name, file in paths.items() if name not in bundled or name in keep}
 refs = {}
 
 def ref(base, address):
