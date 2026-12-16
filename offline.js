@@ -53,10 +53,10 @@
       button.textContent = ready ? `تحديث ${name} دون إنترنت` : `حفظ ${name} للاستخدام دون إنترنت`;
       if (pending === id) continue;
       note.textContent = current || (ready && !available)
-        ? (id === 'full' ? 'المختبر جاهز دون إنترنت على هذا المتصفح.' : 'هذا الدرس جاهز دون إنترنت على هذا المتصفح.')
+        ? (id === 'full' ? 'المختبر جاهز دون إنترنت على هذا المتصفح.' : `الدرس جاهز دون إنترنت: ${name}.`)
         : available
           ? `${ready ? 'النسخة السابقة محفوظة. ' : ''}حوالي ${number.format(Math.ceil(bytes / 1e6))} م.ب. يُفضّل الاتصال بالواي فاي. انتظر رسالة الجاهزية قبل قطع الإنترنت.`
-          : 'لم يُحفظ بعد. اتصل بالإنترنت لحفظه.';
+          : (id === 'full' ? 'المختبر غير محفوظ. اتصل بالإنترنت لحفظه.' : `لم يُحفظ درس ${name}. اتصل بالإنترنت لحفظه.`);
     }
     for (const id of Object.keys(lessons)) {
       const button = app.querySelector(`[data-lesson="${id}"]`);
