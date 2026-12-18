@@ -61,7 +61,9 @@
     for (const id of Object.keys(lessons)) {
       const button = app.querySelector(`[data-lesson="${id}"]`);
       if (!button) continue;
+      const resume = app.querySelector(`[data-resume-lesson="${id}"]`);
       const unavailable = !navigator.onLine && last.state && (state.full.ready || Object.values(state).some(x => x.ready)) && !state[id]?.ready;
+      if (resume) resume.disabled=!!unavailable;
       if (unavailable && !button.disabled) {
         button.disabled = true;
         button.dataset.offlineUnavailable = '';

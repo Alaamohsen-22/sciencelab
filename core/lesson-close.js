@@ -5,6 +5,19 @@ const LessonClose = (() => {
     bonds: 'ارسم مثالًا يوضّح الفرق بين انتقال الإلكترونات ومشاركتها، ثم اشرح رسمك.',
     compounds: 'اختر نوعين من المركّبات. ارسم أو اشرح كيف ميّزت بينهما في تجربة رقمية.'
   };
+  const criterion = {
+    reaction:'ذكرتُ دليلًا من التجربة وبيّنتُ كيف يدلّ على تكوّن مادة جديدة.',
+    bonds:'ميّزتُ بين انتقال الإلكترونات ومشاركتها.',
+    compounds:'ذكرتُ دليلًا يميّز بين نوعين من المركّبات.'
+  };
+  function rubricKey(){
+    const name=(typeof student==='string'?student:'').trim().normalize('NFKC');
+    if(!name)return null;
+    let hash=2166136261;for(const c of name){hash^=c.codePointAt(0);hash=Math.imul(hash,16777619);}
+    return 'iktashif-lesson-close-rubric-v1-'+(hash>>>0).toString(16);
+  }
+  function rubricRead(){const key=rubricKey();try{return key?JSON.parse(localStorage.getItem(key)||'{}'):{}}catch{return {}};}
+  function rubricSave(lesson){const key=rubricKey();if(!key)return false;try{const data=rubricRead()||{};data[lesson]=true;localStorage.setItem(key,JSON.stringify(data));return true;}catch{return false;}}
   const icon = '<svg viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="24" height="18" rx="3"/><path d="M9 27h14M16 23v4M10 18l4-4 3 3 5-7"/></svg>';
   const MIME = {audio:['audio/mp4;codecs=mp4a.40.2','audio/webm;codecs=opus','audio/webm','audio/mp4','audio/ogg;codecs=opus'],video:['video/mp4;codecs=avc1.42001E,mp4a.40.2','video/webm;codecs=vp8,opus','video/webm','video/mp4']};
   const fileExt = (type, mode) => type.includes('png')?'png':type.includes('mp4')?(mode==='audio'?'m4a':'mp4'):type.includes('ogg')?'ogg':'webm';
@@ -32,7 +45,7 @@ const LessonClose = (() => {
   }
   function mount(host, lesson) {
     const section=document.createElement('section');section.className='ik-close-entry';
-    section.innerHTML=`<div><span class="ik-close-kicker">نشاط ختامي اختياري</span><h3>غلق الدرس</h3><p>اشرح الفكرة بكلماتك وارسم ما يساعدك على توضيحها.</p></div><button type="button" aria-haspopup="dialog" data-ik-close-open data-effect-silent>${icon}غلق الدرس</button>`;
+    section.innerHTML=`<div><span class="ik-close-kicker">نشاط ختامي اختياري</span><h3>غلق الدرس</h3><p>اشرح الفكرة بكلماتك وارسم ما يساعدك على توضيحها.</p><p class="ik-close-complete" data-close-complete ${rubricRead()?.[lesson]===true?'':'hidden'}>✓ اكتمل المقوّم الذاتي</p></div><button type="button" aria-haspopup="dialog" data-ik-close-open data-effect-silent>${icon}غلق الدرس</button>`;
     host.append(section);
     const opener=section.querySelector('button');opener.addEventListener('click',()=>open(lesson,opener));
   }
@@ -47,7 +60,9 @@ const LessonClose = (() => {
       <button type="button" class="secondary" data-board-save data-effect-silent disabled>تنزيل صورة السبورة</button></section>
       <section class="ik-close-record"><h3>سجّل شرحك</h3><p>الفيديو يصوّر السبورة مع صوتك. مدة التسجيل دقيقتان كحد أقصى.</p><div class="ik-close-tools">
       <button type="button" data-mode="audio" data-effect-silent>سجّل صوتًا</button><button type="button" data-mode="video" data-effect-silent>سجّل فيديو للسبورة</button><button type="button" class="secondary" data-stop data-effect-silent disabled>أوقف التسجيل</button><span data-timer aria-hidden="true"></span></div>
-      <p class="ik-close-status" data-status role="status">يمكنك الرسم دون تشغيل الميكروفون.</p><div data-preview></div><button type="button" class="secondary" data-clip-save data-effect-silent hidden>تنزيل التسجيل</button></section>`;
+      <p class="ik-close-status" data-status role="status">يمكنك الرسم دون تشغيل الميكروفون.</p><div data-preview></div><button type="button" class="secondary" data-clip-save data-effect-silent hidden>تنزيل التسجيل</button><p data-rubric-hint hidden>استمع إلى تسجيلك حتى النهاية، ثم قيّم شرحك بنفسك.</p></section>
+      <section class="ik-close-rubric" data-close-rubric aria-labelledby="ik-rubric-title" hidden><h3 id="ik-rubric-title">المقوّم الذاتي</h3><p>راجع شرحك بصدق. هذا النشاط لا يغيّر علامة الاختبار أو الشهادة.</p>
+      <form data-rubric-form>${[criterion[lesson],'شرحتُ بكلماتي وبطريقة بسيطة.','كان صوتي واضحًا وأمكن سماع الشرح.'].map((text,i)=>`<fieldset><legend>${text}</legend><label><input type="radio" name="check${i}" value="yes"> نعم</label><label><input type="radio" name="check${i}" value="no"> لا، سأحسّنها</label></fieldset>`).join('')}<button type="submit" data-rubric-check data-effect-silent disabled>تحقّق من مراجعتي</button><p data-rubric-result role="status"></p></form></section>`;
     document.body.append(dlg);
     const q = s=>dlg.querySelector(s), canvas=q('canvas'), ctx=canvas.getContext('2d',{alpha:false});
     const lines=[];let drawing=null, pointer=null;
@@ -68,8 +83,25 @@ const LessonClose = (() => {
     q('[data-clear]').onclick=()=>{if(pointer===null){lines.length=0;paint();}};
     let recorder=null,mic=null,board=null,clock=null,frame=null,clip=null,clipMode='',previewUrl=null,active=false,closed=false,request=0;
     const status=text=>q('[data-status]').textContent=text;
+    const form=q('[data-rubric-form]');let rubricReady=false;
+    const rubricResult=q('[data-rubric-result]');
+    function rubricAnswers(){return [...form.querySelectorAll('input:checked')];}
+    form.onchange=()=>{q('[data-rubric-check]').disabled=rubricAnswers().length!==3;rubricResult.textContent='';rubricResult.className='';};
+    form.onsubmit=e=>{
+      e.preventDefault();const answers=rubricAnswers();if(!rubricReady||answers.length!==3)return;
+      const done=answers.every(a=>a.value==='yes');
+      if(done){
+        const saved=rubricSave(lesson);const badge=opener.parentElement.querySelector('[data-close-complete]');if(badge)badge.hidden=false;
+        rubricResult.className='ik-rubric-ok';rubricResult.textContent=saved?'✓ صح! أكملتَ النشاط بحسب مراجعتك الذاتية.':'✓ صح! أكملتَ النشاط بحسب مراجعتك الذاتية. لم تُحفظ النتيجة بعد الإغلاق.';
+      }else{rubricResult.className='ik-rubric-retry';rubricResult.textContent='لم تكتمل هذه المحاولة. راجع البنود التي اخترت لها «لا»، ثم سجّل مجددًا إن أحببت.';}
+      rubricResult.scrollIntoView({block:'nearest',behavior:'auto'});
+    };
+    function resetRubric(player){
+      rubricReady=false;form.reset();q('[data-rubric-check]').disabled=true;rubricResult.textContent='';rubricResult.className='';q('[data-close-rubric]').hidden=true;q('[data-rubric-hint]').hidden=false;
+      player.addEventListener('ended',()=>{if(player!==q('[data-preview]').firstChild||closed||active)return;rubricReady=true;q('[data-rubric-hint]').hidden=true;q('[data-close-rubric]').hidden=false;});
+    }
     function release(){clearInterval(clock);clock=null;if(frame!==null)cancelAnimationFrame(frame);frame=null;stopTracks(mic);stopTracks(board);mic=board=null;}
-    function buttons(){q('[data-stop]').disabled=!active||!recorder||recorder.state!=='recording';for(const b of dlg.querySelectorAll('[data-mode]'))b.disabled=active;q('[data-preview]').hidden=active;q('[data-clip-save]').hidden=active||!clip;}
+    function buttons(){q('[data-stop]').disabled=!active||!recorder||recorder.state!=='recording';for(const b of dlg.querySelectorAll('[data-mode]'))b.disabled=active;q('[data-preview]').hidden=active;q('[data-clip-save]').hidden=active||!clip;q('[data-close-rubric]').hidden=active||!rubricReady;q('[data-rubric-hint]').hidden=active||!clip||rubricReady;}
     function stop(){if(recorder?.state==='recording'){recorder.stop();release();buttons();}}
     const background=()=>{if(document.hidden){request++;stop();if(!recorder){active=false;buttons();status('توقّف طلب التسجيل عند مغادرة الصفحة. يمكنك المحاولة من جديد.');}}};
     const pagehide=()=>{request++;stop();release();};
@@ -98,7 +130,7 @@ const LessonClose = (() => {
           release();recorder=null;active=false;buttons();if(closed||failed)return;if(!bytes){status('لم يُحفظ تسجيل. حاول مرة أخرى.');return;}
           if(previewUrl)URL.revokeObjectURL(previewUrl);
           clip=new Blob(chunks,{type:current.mimeType||mime||chunks[0].type});clipMode=mode;previewUrl=URL.createObjectURL(clip);
-          const player=document.createElement(mode);player.controls=true;player.preload='metadata';player.src=previewUrl;player.setAttribute('playsinline','');q('[data-preview]').replaceChildren(player);q('[data-clip-save]').hidden=false;
+          const player=document.createElement(mode);player.controls=true;player.preload='metadata';player.src=previewUrl;player.setAttribute('playsinline','');q('[data-preview]').replaceChildren(player);q('[data-clip-save]').hidden=false;resetRubric(player);
           status('التسجيل جاهز للمعاينة والتنزيل.');
         };
         q('[data-preview] audio,[data-preview] video')?.pause();

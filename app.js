@@ -40,6 +40,11 @@ function journeyIcon(index){
  return index<3?`<svg class="journey-icon" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${paths[index]}</svg>`:'';
 }
 function stopAudio(){if(currentAudio){currentAudio.pause();currentAudio=null}}
+let reactionStudent='';
+function openReaction(station){
+ if(reactionStudent!==student){reactionStudent=student;observed={};obsOk={};answers={};score=null;preAnswers={};preScore=null;certificateDate=null;certificateRewarded=false;shuffleQuiz();}
+ go(station??0);
+}
 function go(n){if(page===0&&n>0&&preScore===null){const form=document.querySelector('#pretest');if(form){const start=form.querySelector('[type=submit]');if(!start.disabled)start.click();else{document.querySelector('#pre-result').textContent='أجب عن الأسئلة الأربعة أولًا حتى نختار مسارك.';form.querySelector('input:not(:disabled)')?.focus();}return;}}LabAudio.stop();Bonds.close();clearTimeout(quizTransition);if(n>=0&&!student.trim())n=-1;Effects.stop(false);clearTimeout(introTimer);stopAudio();page=Math.max(-1,Math.min(titles.length-1,n));render();window.scrollTo(0,0)}
 const stationNumber=n=>n.toLocaleString('ar-EG');
 function renderCompactLessonStations(titles,current,dataName,navLabel,order=titles.map((_,i)=>i)){
@@ -107,6 +112,7 @@ if(page===-1){app.innerHTML=`${TeacherGuideEntry.home()}<main class="cover"><div
  nameInput.oninput=()=>{nameInput.setCustomValidity('');student=nameInput.value.trim();try{sessionStorage.setItem('lab-student',student);}catch{}};
  document.querySelector('#entry-form').onsubmit=e=>{e.preventDefault();student=nameInput.value.trim();if(!student){nameInput.setCustomValidity('اكتب اسمك يا مبدع قبل بدء المختبر');nameInput.reportValidity();return;}try{sessionStorage.setItem('lab-student',student);}catch{}Lessons.choose(true);};attachAudio();return;}
 const stationIndex=reactionStations.indexOf(page);
+LessonResume.mark(student,'reaction',page);
 app.innerHTML=`<header class="topbar"><span class="brand">◈ اكتشف: مختبر التصوّر العلمي</span><div class="entry-navigation"><button class="secondary" id="reaction-lessons">العودة إلى الدروس</button><button class="secondary" id="home">العودة إلى الصفحة الرئيسية</button>${TeacherGuideEntry.lesson('reaction')}${ScienceGamesEntry.lesson('reaction')}</div></header><main class="shell">${renderCompactLessonStations(titles,page,'data-page','محطات الدرس',reactionStations)}<div class="meta">محطة ${stationIndex+1} من ${titles.length} · التفاعل الكيميائي ودلالاته</div><progress class="journey-progress" max="${titles.length}" value="${stationIndex+1}" aria-label="تقدم الرحلة التعليمية"></progress><h2>${titles[page]}</h2><div id="content"></div><nav class="nav"><button class="secondary" id="prev">→ السابق</button><button id="next" ${stationIndex===titles.length-1?'disabled':''}>التالي ←</button></nav><footer>المصدر العلمي: صفحات الدرس المرفقة، الترقيم المطبوع ٨–١٤ · محاكاة تعليمية</footer></main>`;
 document.querySelector('#home').onclick=Lessons.home;document.querySelector('#reaction-lessons').onclick=Lessons.back;document.querySelector('#prev').onclick=()=>page===0?Lessons.back():go(reactionStations[stationIndex-1]);document.querySelector('#next').onclick=()=>{if(stationIndex<reactionStations.length-1)go(reactionStations[stationIndex+1]);};const stations=document.querySelector('.reaction-stations');
 stations.addEventListener('keydown',e=>{if(e.key==='Escape'&&stations.open){e.preventDefault();stations.open=false;stations.querySelector('summary').focus();}});
