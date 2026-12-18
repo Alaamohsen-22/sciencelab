@@ -1,0 +1,17 @@
+/* Optional hands-on close, separate from assessment and certificate progress. */
+.ik-close-entry{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:1rem 0;padding:1.05rem 1.25rem;border:1px solid #bfdbc9;border-inline-start:5px solid #126b48;border-radius:20px;background:#f6fcf3;color:#194934}
+.ik-close-entry h3,.ik-close-head h2,.ik-close-board h3,.ik-close-record h3{margin:0}.ik-close-entry p,.ik-close-record p{margin:.25rem 0}
+.ik-close-kicker{color:#456751;font-size:.84rem;font-weight:700}
+.ik-close-entry button{display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:46px;border-radius:14px}
+.ik-close-dialog{box-sizing:border-box;padding:1rem;inline-size:min(94vw,790px);max-inline-size:none;max-block-size:92dvh;overflow:auto;overscroll-behavior:contain;border:1px solid #bad3c3;border-radius:20px;background:#fffef8;color:#142b20;text-align:start;font:inherit;direction:rtl}
+.ik-close-dialog::backdrop{background:#09251cc7}.ik-close-head,.ik-close-board-head{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem;flex-wrap:wrap}
+.ik-close-prompt,.ik-close-privacy{margin:.6rem 0;padding:.6rem .8rem;border-radius:12px;background:#eaf6ed}.ik-close-privacy{background:#fff2d7;color:#563c18;font-size:.93rem}
+.ik-close-board,.ik-close-record{margin-block:.8rem 0;padding:.8rem;border:1px solid #c8e0d0;border-radius:16px;background:#fbfdf9}
+.ik-close-dialog button{min-height:44px;padding:.45rem .72rem;font:inherit;font-weight:700}.ik-close-tools{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}.ik-close-tools label{display:flex;align-items:center;gap:.3rem;font-size:.9rem}
+.ik-close-tools select{min-height:44px;max-inline-size:100%;border:1px solid #92b6a1;border-radius:10px;background:#fff;color:#17392a;font:inherit;padding-inline:.45rem}
+.ik-close-board canvas{display:block;width:100%;height:auto;margin:.7rem 0;border:1px solid #92b6a1;border-radius:10px;touch-action:none;cursor:crosshair}.ik-close-dialog audio,.ik-close-dialog video{display:block;max-inline-size:100%;margin:.65rem 0}.ik-close-dialog video{max-block-size:33vh;border:1px solid #92b6a1;border-radius:12px}
+.ik-close-status{min-block-size:1.6em;color:#24533c}.ik-close-dialog [data-timer]{direction:ltr;font-variant-numeric:tabular-nums}
+.ik-close-dialog [hidden]{display:none!important}
+@media(max-width:450px){.ik-close-entry{padding:.9rem}.ik-close-entry button{width:100%}.ik-close-dialog{padding:.65rem}.ik-close-board,.ik-close-record{padding:.55rem}}
+.ik-close-map-row{margin-block:1rem}.ik-close-after-map{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:44px}.ik-close-after-map svg{flex:none}
+.ik-close-head{position:sticky;inset-block-start:0;z-index:2;background:#fffef8;padding-block:.25rem .45rem}.ik-close-dialog button,.ik-close-dialog select{touch-action:manipulation}.ik-close-dialog :is(button,canvas){scroll-margin-block:5rem 1rem}

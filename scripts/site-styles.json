@@ -23,5 +23,6 @@
   "core/cairo.css",
   "core/polish2.css",
   "core/reaction-stations.css",
-  "offline.css"
+  "offline.css",
+  "core/lesson-close.css"
 ]
