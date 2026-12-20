@@ -106,37 +106,89 @@ const LessonClose = (() => {
     const background=()=>{if(document.hidden){request++;stop();if(!recorder){active=false;buttons();status('توقّف طلب التسجيل عند مغادرة الصفحة. يمكنك المحاولة من جديد.');}}};
     const pagehide=()=>{request++;stop();release();};
     document.addEventListener('visibilitychange',background);addEventListener('pagehide',pagehide);
-    let mime='';
+    function finishClip(current, chunks, mode, mime){
+      if(!chunks.length){status('لم يصل صوت أو فيديو للتسجيل. حاول مرة أخرى.');return;}
+      if(previewUrl)URL.revokeObjectURL(previewUrl);
+      clip=new Blob(chunks,{type:current.mimeType||chunks[0].type||mime});clipMode=mode;previewUrl=URL.createObjectURL(clip);
+      const player=document.createElement(mode);player.controls=true;player.preload='metadata';player.src=previewUrl;player.setAttribute('playsinline','');q('[data-preview]').replaceChildren(player);q('[data-clip-save]').hidden=false;resetRubric(player);
+      status('التسجيل جاهز للمعاينة والتنزيل.');
+    }
+    function encoderMessage(mode, interrupted){
+      return interrupted?'توقّف الترميز أثناء التسجيل ولم يكتمل الملف. أعد التسجيل.':mode==='video'?'تعذّر تشغيل ترميز فيديو السبورة على هذا الجهاز. جرّب تسجيل الصوت وتنزيل صورة السبورة.':'تعذّر تشغيل ترميز الصوت على هذا الجهاز. جرّب تحديث المتصفح أو فتح الموقع في Chrome.';
+    }
+    function startRecorder(input, mode, turn){
+      // A format reported as supported can still fail to open on this device.
+      // Try defaults too. Bitrate hints are optional and deliberately not forced.
+      const candidates=[...new Set([...MIME[mode].filter(type=>{
+        try{return typeof MediaRecorder.isTypeSupported!=='function'||MediaRecorder.isTypeSupported(type);}catch{return false;}
+      }),''])];
+      const started=performance.now();
+      const message=mode==='audio'?'يُسجَّل الصوت الآن.':'يُسجَّل صوتك وما ترسمه على السبورة الآن.';
+      function conclude(text){release();recorder=null;active=false;buttons();if(!closed)status(text);}
+      function next(){
+        if(closed||turn!==request||!active){conclude('توقّف التسجيل.');return;}
+        while(candidates.length){
+          const mime=candidates.shift();let current;
+          try{current=mime?new MediaRecorder(input,{mimeType:mime}):new MediaRecorder(input);}catch{continue;}
+          const chunks=[];let bytes=0;
+          current.ondataavailable=e=>{
+            if(recorder!==current||!e.data.size)return;
+            bytes+=e.data.size;chunks.push(e.data);if(bytes>12*1024*1024&&current.state==='recording')stop();
+          };
+          current.onerror=()=>{
+            if(recorder!==current)return;
+            current.ondataavailable=current.onstop=current.onerror=null;
+            recorder=null;
+            if(current.state==='recording'){try{current.stop();}catch{}}
+            if(closed||turn!==request||!active){conclude('توقّف التسجيل.');return;}
+            // Retry only a failure before any data. Never discard a working recording for a new one.
+            if(!bytes&&performance.now()-started<8000){status('نجرب صيغة تسجيل أخرى…');next();return;}
+            conclude(encoderMessage(mode,true));
+          };
+          current.onstop=()=>{
+            if(recorder!==current)return;
+            release();recorder=null;active=false;buttons();if(!closed)finishClip(current,chunks,mode,mime);
+          };
+          recorder=current;
+          try{current.start(1000);}catch{recorder=null;current.ondataavailable=current.onstop=current.onerror=null;continue;}
+          buttons();status(message);
+          if(clock===null){q('[data-timer]').textContent='0:00';clock=setInterval(()=>{
+            const seconds=Math.floor((performance.now()-started)/1000);q('[data-timer]').textContent=`${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`;if(seconds>=120)stop();
+          },250);}
+          return;
+        }
+        conclude(encoderMessage(mode,false));
+      }
+      next();
+    }
     async function record(mode){
       if(active)return;
-      if(!globalThis.MediaRecorder||!navigator.mediaDevices?.getUserMedia){status('التسجيل غير متاح في هذا المتصفح. يمكنك الرسم وتنزيل السبورة.');return;}
-      if(mode==='video'&&!canvas.captureStream){status('فيديو السبورة غير متاح هنا. جرّب تسجيل الصوت وتنزيل صورة السبورة.');return;}
+      if(!navigator.mediaDevices?.getUserMedia){status('الميكروفون غير متاح هنا. افتح الموقع في Chrome، أو ارسم ونزّل صورة السبورة.');return;}
+      if(!globalThis.MediaRecorder){status(encoderMessage(mode,false));return;}
+      if(mode==='video'&&typeof canvas.captureStream!=='function'){status('التقاط صورة السبورة للفيديو غير متاح هنا. جرّب تسجيل الصوت وتنزيل صورة السبورة.');return;}
       LabAudio.stop();q('[data-preview] audio,[data-preview] video')?.pause();active=true;buttons();status('اسمح باستخدام الميكروفون عند ظهور الطلب.');
       const turn=++request;
+      function fail(text){if(closed||turn!==request)return;release();recorder=null;active=false;buttons();status(text);}
       try{
-        const source=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true},video:false});
+        const source=await navigator.mediaDevices.getUserMedia({audio:true,video:false});
         if(closed||turn!==request){stopTracks(source);return;}
-        mic=source;let input=mic;
-        if(mode==='video'){
-          board=canvas.captureStream(12);input=new MediaStream([...board.getVideoTracks(),...mic.getAudioTracks()]);
+        mic=source;
+        if(!mic.getAudioTracks().some(t=>t.readyState==='live')){fail('الميكروفون لم يرسل صوتًا للتسجيل. راجع إذنه ثم حاول مجددًا.');return;}
+      }catch(e){
+        const message=e.name==='NotAllowedError'||e.name==='SecurityError'?'لم يُسمح باستخدام الميكروفون. اسمح له من الإعدادات ثم حاول مجددًا.':e.name==='NotFoundError'?'لم يعثر الجهاز على ميكروفون. يمكنك تنزيل صورة السبورة.':'تعذّر تشغيل الميكروفون. تأكّد من تشغيل وصول الميكروفون وأغلق أي تطبيق آخر يستخدمه، ثم حاول مجددًا.';
+        fail(message);return;
+      }
+      let input=mic;
+      if(mode==='video'){
+        try{
+          board=canvas.captureStream(12);
+          const video=board.getVideoTracks().filter(t=>t.readyState==='live');
+          if(!video.length)throw new Error('canvas-track');
+          input=new MediaStream([...video,...mic.getAudioTracks()]);
           let prev=0;const refresh=t=>{if(t-prev>115){ctx.fillStyle='#fffef9';ctx.fillRect(0,0,1,1);prev=t;}frame=requestAnimationFrame(refresh);};frame=requestAnimationFrame(refresh);
-        }
-        mime=MIME[mode].find(type=>MediaRecorder.isTypeSupported(type))||'';
-        const options={audioBitsPerSecond:40000,...(mode==='video'?{videoBitsPerSecond:450000}:{})};if(mime)options.mimeType=mime;
-        const current=new MediaRecorder(input,options);recorder=current;const chunks=[];let bytes=0,failed=false;
-        current.ondataavailable=e=>{if(e.data.size){bytes+=e.data.size;chunks.push(e.data);if(bytes>12*1024*1024&&current.state==='recording')stop();}};
-        current.onerror=()=>{failed=true;release();status('تعذّر تسجيل الشرح. يمكنك المحاولة من جديد أو تنزيل السبورة.');};
-        current.onstop=()=>{
-          release();recorder=null;active=false;buttons();if(closed||failed)return;if(!bytes){status('لم يُحفظ تسجيل. حاول مرة أخرى.');return;}
-          if(previewUrl)URL.revokeObjectURL(previewUrl);
-          clip=new Blob(chunks,{type:current.mimeType||mime||chunks[0].type});clipMode=mode;previewUrl=URL.createObjectURL(clip);
-          const player=document.createElement(mode);player.controls=true;player.preload='metadata';player.src=previewUrl;player.setAttribute('playsinline','');q('[data-preview]').replaceChildren(player);q('[data-clip-save]').hidden=false;resetRubric(player);
-          status('التسجيل جاهز للمعاينة والتنزيل.');
-        };
-        q('[data-preview] audio,[data-preview] video')?.pause();
-        current.start(1000);const start=performance.now();buttons();q('[data-timer]').textContent='0:00';status(mode==='audio'?'يُسجَّل الصوت الآن.':'يُسجَّل صوتك وما ترسمه على السبورة الآن.');
-        clock=setInterval(()=>{const seconds=Math.floor((performance.now()-start)/1000);q('[data-timer]').textContent=`${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`;if(seconds>=120)stop();},250);
-      }catch(e){if(closed||turn!==request)return;release();recorder=null;active=false;buttons();status(e.name==='NotAllowedError'?'لم يُسمح باستخدام الميكروفون. يمكنك السماح من إعدادات الموقع أو الرسم فقط.':'لم يبدأ التسجيل. تأكّد من الميكروفون أو جرّب التسجيل الصوتي.');}
+        }catch{fail('تعذّر التقاط صورة السبورة للفيديو على هذا الجهاز. سجّل الصوت ونزّل صورة السبورة بدلًا من ذلك.');return;}
+      }
+      startRecorder(input,mode,turn);
     }
     for(const b of dlg.querySelectorAll('[data-mode]'))b.onclick=()=>record(b.dataset.mode);
     q('[data-stop]').onclick=stop;
